@@ -1,0 +1,1493 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="only light">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Biodata Peserta KLHR 2026 · Menuju KLHN 2027</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+
+/* Layout: peta level di kiri (strip horizontal di HP), kartu misi di tengah; ruang fasilitator = halaman terpisah dalam file yang sama */
+:root{
+  --bg:#FDF0E6; --paper:#FFFFFF; --paper-2:#FFF8F2; --ink:#1A1A1A; --muted:#5E5752; --line:#F0DDD0;
+  --brand:#D4161D; --brand-ink:#A50F15; --amber:#D4161D; --gold:#F3E3D3; --soft:#FCE4E2; --soft-amber:#FBEDE3;
+  --ok:#2F7A55; --ok-soft:#E3F2EA; --warn:#A35F00; --warn-soft:#FDF0DA; --shadow:0 1px 2px rgba(60,20,15,.06),0 8px 28px rgba(60,20,15,.07);
+  --f-display:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --f-body:"Source Sans 3","Segoe UI",system-ui,-apple-system,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --r:18px; --rs:11px;
+}
+
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--f-body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--brand-ink)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.15}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* ── Header band ── */
+.band{background:#D4161D;color:#FDF0E6;position:relative;overflow:hidden}
+.band::after{content:"";position:absolute;right:-60px;top:-80px;width:340px;height:340px;border-radius:50%;border:44px solid rgba(255,255,255,.06)}
+.band .wrap{padding-block:22px 26px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;position:relative;z-index:1}
+.logo{background:#fff;border-radius:14px;padding:6px 10px;display:grid;place-items:center;flex:none;box-shadow:0 4px 16px rgba(0,0,0,.18)}
+.logo img{height:46px;width:auto;display:block}
+.band .tt{flex:1;min-width:220px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.85}
+.band h1{font-size:clamp(26px,4.4vw,40px);font-weight:800;margin-top:2px;letter-spacing:-.02em;color:#FDF0E6}
+.band p{margin:4px 0 0;opacity:.9;font-size:15px}
+.band-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
+.pill-glass{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff}
+.pill-glass .dot{width:8px;height:8px;border-radius:50%;background:#7CF0B0;box-shadow:0 0 0 3px rgba(124,240,176,.25)}
+.btn-ghost-w{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
+.btn-ghost-w:hover{background:rgba(255,255,255,.12)}
+
+/* ── XP bar ── */
+.xp{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+.xp .wrap{padding-block:10px;display:flex;gap:14px;align-items:center}
+.xp-track{flex:1;height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.xp-fill{height:100%;width:0;border-radius:99px;background:var(--brand);transition:width .5s cubic-bezier(.3,1.3,.6,1)}
+.xp-num{font:600 13px var(--f-mono);color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.xp-badge{font-family:var(--f-display);font-weight:800;font-size:14px;color:var(--brand);white-space:nowrap}
+
+/* ── Main layout ── */
+.main{display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;padding-block:28px 60px}
+@media (max-width:860px){.main{grid-template-columns:minmax(0,1fr);gap:16px;padding-block:16px 48px}}
+.map{display:flex;flex-direction:column;gap:8px;position:sticky;top:76px;align-self:start}
+.map-h{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--muted);margin:0 0 4px 4px}
+.lvl{display:flex;gap:12px;align-items:center;text-align:left;width:100%;background:transparent;border:1px solid transparent;border-radius:14px;padding:10px 12px}
+.lvl:hover:not([disabled]){background:var(--paper)}
+.lvl .ic{width:38px;height:38px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--paper);border:1px solid var(--line);color:var(--muted);font:800 15px var(--f-display)}
+.lvl .ic svg{width:18px;height:18px}
+.lvl .lb{min-width:0}
+.lvl .lb b{display:block;font-size:15px;line-height:1.2}
+.lvl .lb small{color:var(--muted);font-size:12.5px}
+.lvl[disabled]{opacity:.55;cursor:not-allowed}
+.lvl.done .ic{background:var(--ok-soft);color:var(--ok);border-color:transparent}
+.lvl.cur{background:var(--paper);border-color:var(--line);box-shadow:var(--shadow)}
+.lvl.cur .ic{background:var(--brand);color:#fff;border-color:transparent}
+.map-note{margin-top:10px;font-size:13px;color:var(--muted);padding:12px 14px;border-radius:14px;background:var(--soft-amber)}
+@media (max-width:860px){
+  .map{position:static;flex-direction:row;overflow-x:auto;gap:6px;padding-bottom:4px;scrollbar-width:none}
+  .map::-webkit-scrollbar{display:none}
+  .map-h,.map-note{display:none}
+  .lvl{flex:none;width:auto;padding:6px 10px 6px 6px}
+  .lvl .lb small{display:none}
+  .lvl .lb b{font-size:13.5px}
+  .lvl .ic{width:30px;height:30px;border-radius:9px;font-size:13px}
+}
+
+/* ── Mission card ── */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);min-width:0}
+.card-h{padding:26px 28px 18px;border-bottom:1px dashed var(--line);display:flex;gap:16px;align-items:flex-start}
+.card-h .num{font:800 13px var(--f-mono);color:var(--brand);background:var(--soft);border-radius:8px;padding:4px 8px;white-space:nowrap}
+.card-h h2{font-size:clamp(22px,3vw,30px);font-weight:800}
+.card-h p{margin:6px 0 0;color:var(--muted);max-width:62ch}
+.card-b{padding:22px 28px 8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 22px}
+.card-f{padding:18px 28px 24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+@media (max-width:640px){.card-h,.card-b,.card-f{padding-left:18px;padding-right:18px}.card-b{grid-template-columns:minmax(0,1fr)}}
+.f{display:flex;flex-direction:column;gap:7px;min-width:0}
+.f.full{grid-column:1/-1}
+.f > label,.f .lbl{font-weight:600;font-size:15px;line-height:1.35}
+.f .req{color:var(--brand);margin-left:3px}
+.f .hint{font-size:13px;color:var(--muted);margin-top:-3px}
+.in{width:100%;border:1.5px solid var(--line);background:var(--paper-2);border-radius:var(--rs);padding:11px 13px;transition:border-color .15s,box-shadow .15s}
+.in:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 4px color-mix(in srgb,var(--amber) 22%,transparent);background:var(--paper)}
+textarea.in{min-height:96px;resize:vertical;line-height:1.5}
+.f.err .in,.f.err .chips,.f.err .scale{border-color:var(--brand)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 18%,transparent);border-radius:var(--rs)}
+.f.err .lbl,.f.err > label{color:var(--brand)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;border:1.5px solid transparent}
+.chip{border:1.5px solid var(--line);background:var(--paper-2);border-radius:999px;padding:7px 14px;font-size:14.5px;font-weight:500;transition:transform .12s,background .15s}
+.chip:hover{border-color:var(--amber)}
+.chip:active{transform:scale(.96)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.scale{display:flex;gap:6px;flex-wrap:wrap;border:1.5px solid transparent}
+.sc{width:40px;height:40px;border-radius:11px;border:1.5px solid var(--line);background:var(--paper-2);font:700 15px var(--f-mono);font-variant-numeric:tabular-nums}
+.sc:hover{border-color:var(--amber)}
+.sc.on{background:var(--brand);color:#fff;border-color:transparent}
+.sc-ends{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);max-width:470px}
+.mission{border:1.5px solid var(--line);background:var(--paper-2);border-radius:16px;padding:16px}
+.mission.star{background:var(--paper-2);border-color:#D4161D}
+.mission .tag{display:inline-block;font:700 11px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--amber);margin-bottom:2px}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:15px;padding:14px;border-radius:14px;background:var(--paper-2);border:1.5px solid var(--line)}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--brand);flex:none}
+
+/* repeater */
+.rep{display:flex;flex-direction:column;gap:10px}
+.rep-row{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr)) 36px;gap:8px;align-items:start;padding:12px;border-radius:14px;background:var(--paper-2);border:1px solid var(--line)}
+.rep-row .in{background:var(--paper);padding:9px 11px;font-size:15px}
+.rep-row .wide{grid-column:1/-2}
+.rep-row .x{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--muted);font-size:18px;line-height:1}
+.rep-row .x:hover{color:var(--brand);border-color:var(--brand)}
+.rep-add{align-self:flex-start;border:1.5px dashed var(--amber);color:var(--warn);background:transparent;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px}
+.rep-add:hover{background:var(--soft-amber)}
+@media (max-width:640px){.rep-row{grid-template-columns:minmax(0,1fr) 36px}.rep-row > :not(.x){grid-column:1}.rep-row .x{grid-column:2;grid-row:1}}
+
+.btn{border:0;border-radius:999px;padding:12px 22px;font-weight:700;font-size:15.5px;display:inline-flex;align-items:center;gap:8px;transition:transform .12s,filter .15s}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--brand);color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--brand) 30%,transparent)}
+.btn-p:hover{filter:brightness(1.07)}
+.btn-s{background:var(--paper-2);border:1.5px solid var(--line);color:var(--ink)}
+.btn-s:hover{border-color:var(--amber)}
+.btn-ok{background:var(--ok);color:#fff}
+.btn-sm{padding:8px 14px;font-size:14px}
+.btn-danger{background:transparent;border:1.5px solid var(--line);color:var(--brand)}
+.btn-danger.arm{background:var(--brand);color:#fff;border-color:var(--brand)}
+.foot-note{font-size:13px;color:var(--muted)}
+
+/* unlock overlay */
+.unlock{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none;z-index:40}
+.unlock .u{background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:20px;padding:18px 24px;display:flex;gap:14px;align-items:center;transform:scale(.7);opacity:0;transition:transform .35s cubic-bezier(.3,1.5,.6,1),opacity .25s}
+.unlock.show .u{transform:scale(1);opacity:1}
+.unlock .u .ic{width:46px;height:46px;border-radius:14px;background:var(--brand);display:grid;place-items:center;color:#fff}
+.unlock .u b{font-family:var(--f-display);font-size:19px;display:block}
+.unlock .u small{color:var(--muted)}
+
+/* done */
+.donecard{padding:34px 28px;text-align:left;display:grid;gap:18px}
+@media (max-width:640px){.donecard{padding:24px 18px}}
+.donecard h2{font-size:clamp(26px,4vw,38px)}
+.codebox{font:500 12.5px/1.5 var(--f-mono);width:100%;min-height:120px;word-break:break-all;border:1.5px dashed var(--amber);background:var(--soft-amber);border-radius:14px;padding:14px;resize:vertical;color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.bdg{display:inline-flex;gap:6px;align-items:center;padding:6px 12px;border-radius:999px;background:var(--ok-soft);color:var(--ok);font-weight:700;font-size:13.5px}
+.bdg svg{width:14px;height:14px}
+
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--ink);color:var(--paper);padding:11px 18px;border-radius:999px;font-weight:600;font-size:14.5px;opacity:0;transition:.25s;z-index:50;max-width:calc(100% - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:45}
+
+/* ── Facilitator room ── */
+.dash{padding-block:26px 60px;display:grid;gap:20px}
+.gate{max-width:420px;margin:30px auto;padding:28px;display:grid;gap:14px}
+.dash-top{display:flex;gap:14px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+.dash-top h2{font-size:clamp(24px,3.4vw,32px);font-weight:800}
+.dash-top p{margin:4px 0 0;color:var(--muted)}
+.import{padding:18px;display:grid;gap:10px}
+.import textarea{min-height:76px;font:500 13px var(--f-mono)}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat{padding:14px 16px;border-radius:14px;background:var(--paper);border:1px solid var(--line)}
+.stat b{font:800 26px var(--f-display);display:block;font-variant-numeric:tabular-nums}
+.stat small{color:var(--muted);font-size:13px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.filters .in{max-width:260px;padding:8px 12px}
+.plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.pc{padding:16px;display:grid;gap:10px;text-align:left;cursor:pointer;transition:transform .15s,border-color .15s}
+.pc:hover{transform:translateY(-2px);border-color:var(--amber)}
+.pc-top{display:flex;gap:10px;align-items:center}
+.av{width:42px;height:42px;border-radius:13px;flex:none;display:grid;place-items:center;font:800 16px var(--f-display);color:#fff;background:var(--brand)}
+.pc-top b{display:block;font-size:16px;line-height:1.2}
+.pc-top small{color:var(--muted);font-size:13px}
+.kat{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:700;background:var(--soft);color:var(--brand-ink)}
+.pc q{font-style:italic;color:var(--muted);font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.flags{display:flex;gap:6px;flex-wrap:wrap}
+.fl{font-size:12px;font-weight:700;padding:3px 8px;border-radius:7px;background:var(--warn-soft);color:var(--warn)}
+.fl.g{background:var(--ok-soft);color:var(--ok)}
+.empty{padding:36px 24px;text-align:center;display:grid;gap:10px;justify-items:center;color:var(--muted)}
+.empty b{color:var(--ink);font-family:var(--f-display);font-size:20px}
+
+/* detail */
+.det-h{padding:24px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.det-h .av{width:64px;height:64px;font-size:24px;border-radius:18px}
+.det-h h2{font-size:clamp(22px,3vw,30px)}
+.det-h .meta{color:var(--muted);font-size:14.5px}
+.hl{display:grid;grid-template-columns:1.3fr 1fr;gap:14px}
+@media (max-width:820px){.hl{grid-template-columns:minmax(0,1fr)}}
+.hl .card{padding:20px}
+.hl h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-family:var(--f-body);font-weight:700;margin-bottom:10px}
+.sp{font-family:var(--f-display);font-size:clamp(20px,2.6vw,26px);font-weight:800;line-height:1.2;color:var(--brand)}
+.sp-why{margin-top:6px;color:var(--ink)}
+.kv{display:grid;gap:12px;margin-top:14px}
+.kv div small{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.meter{display:grid;grid-template-columns:150px minmax(0,1fr) 44px;gap:10px;align-items:center;font-size:14px;margin-bottom:9px}
+.meter .t{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.meter .t i{display:block;height:100%;border-radius:99px;background:var(--brand)}
+.meter .t i.low{background:var(--warn)}
+.meter span{font:600 13px var(--f-mono);text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+.sec{padding:20px 24px}
+.sec h3{font-size:19px;margin-bottom:12px;display:flex;gap:10px;align-items:center}
+.sec h3 .num{font:800 12px var(--f-mono);color:var(--brand);background:var(--soft);border-radius:7px;padding:3px 7px}
+.qa{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:4px 18px;padding:10px 0;border-top:1px solid var(--line)}
+.qa:first-of-type{border-top:0}
+.qa dt{color:var(--muted);font-size:14px}
+.qa dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.qa dd.nil{color:var(--muted)}
+@media (max-width:640px){.qa{grid-template-columns:minmax(0,1fr)}}
+.tbl-wrap{overflow-x:auto}
+table.mini{border-collapse:collapse;font-size:14px;width:100%;min-width:420px}
+table.mini th{text-align:left;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:4px 8px 6px 0;font-weight:700}
+table.mini td{padding:6px 8px 6px 0;border-top:1px solid var(--line);vertical-align:top}
+.probe{padding:20px 24px;background:var(--soft);border:1px solid var(--line);border-radius:var(--r)}
+.probe h3{font-size:19px;margin-bottom:6px}
+.probe ul{margin:8px 0 0;padding-left:20px;display:grid;gap:6px}
+/* kode tersimpan & pemulihan */
+.codebanner{display:flex;gap:10px 14px;align-items:center;flex-wrap:wrap;padding:12px 16px;margin-bottom:14px;border-radius:14px;background:var(--ok-soft);border:1px solid color-mix(in srgb,var(--ok) 35%,transparent);font-size:14.5px}
+.codebanner b{color:var(--ok)}
+.codebanner span{flex:1;min-width:200px}
+.savednote{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:600;color:var(--ok);background:var(--ok-soft);border-radius:12px;padding:10px 14px}
+.savednote.bad{color:var(--warn);background:var(--warn-soft)}
+.savednote svg{width:16px;height:16px;flex:none}
+.restore{margin-top:14px;font-size:14.5px;color:var(--muted);display:grid;gap:10px}
+.restore textarea{min-height:80px;font:500 13px var(--f-mono)}
+.linkbtn{background:none;border:0;padding:0;color:var(--brand);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.pwrow{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--muted)}
+.pwrow input{accent-color:var(--brand);width:16px;height:16px}
+/* footer: © GOOL Talent Lab (tautan ke landing page) + gembok samar di kanan bawah */
+.sitefoot{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;color:var(--muted);font-size:13.5px;padding-block:8px 28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.sitefoot .copy{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.brandlink{display:inline-flex;align-items:center;gap:7px;padding:7px 14px 7px 9px;border-radius:999px;background:#121724;border:1px solid #334059;color:#EAEEF6;font:600 14px var(--f-body);box-shadow:0 4px 14px rgba(10,13,20,.18);transition:transform .15s,box-shadow .15s,border-color .15s}
+.brandlink b{font:800 15px var(--f-display);letter-spacing:.04em;color:#F4C15C}
+.brandlink svg{width:20px;height:20px;flex:none}
+.brandlink:hover{transform:translateY(-2px);border-color:#D89A3E;box-shadow:0 8px 22px rgba(216,154,62,.28)}
+.roomlink{justify-self:end;background:none;border:0;padding:6px;border-radius:8px;color:var(--muted);opacity:.35;display:grid;place-items:center}
+.roomlink:hover,.roomlink:focus-visible{opacity:1}
+.roomlink svg{width:14px;height:14px}
+/* landing page GOOL di layar penuh */
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ── tambahan KLHR ── */
+.logo.txt{padding:8px 12px;font:800 15px/1.05 var(--f-display);color:#8F1018;text-align:center}
+.logo.txt small{display:block;font:700 10px var(--f-body);letter-spacing:.12em;color:#C2410C}
+.cnt{font-size:12.5px;color:var(--muted);margin-top:-2px}
+.cnt.ok{color:var(--ok);font-weight:600}
+.prs{display:grid;gap:8px}
+.pr{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:stretch}
+.pr-o{border:1.5px solid var(--line);background:var(--paper-2);border-radius:14px;padding:11px 13px;text-align:left;font-size:14.5px;line-height:1.35;transition:transform .12s,background .15s,border-color .15s}
+.pr-o:hover{border-color:var(--amber)}
+.pr-o:active{transform:scale(.98)}
+.pr-o.on{background:var(--brand);border-color:transparent;color:#fff;box-shadow:0 6px 16px color-mix(in srgb,var(--brand) 25%,transparent)}
+.pr-x{align-self:center;font:700 11px var(--f-mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+@media (max-width:560px){.pr{grid-template-columns:minmax(0,1fr)}.pr-x{justify-self:center}}
+.rk{display:grid;gap:8px}
+.rk-o{display:flex;gap:10px;align-items:center;text-align:left;border:1.5px solid var(--line);background:var(--paper-2);border-radius:14px;padding:10px 12px;font-size:14.5px;line-height:1.35}
+.rk-o:hover{border-color:var(--amber)}
+.rk-o .no{width:30px;height:30px;flex:none;border-radius:10px;display:grid;place-items:center;font:800 14px var(--f-mono);background:var(--paper);border:1.5px dashed var(--line);color:var(--muted)}
+.rk-o.on{border-color:var(--brand);background:var(--soft)}
+.rk-o.on .no{background:var(--brand);border:0;color:#fff}
+.mx{display:grid;gap:8px}
+.mx-r{padding:10px 12px;border-radius:14px;background:var(--paper-2);border:1px solid var(--line)}
+.mx-r.done{border-color:color-mix(in srgb,var(--ok) 40%,var(--line))}
+.mx-t{font-weight:600;font-size:14.5px;margin-bottom:7px;display:block}
+.mx-b{display:flex;flex-wrap:wrap;gap:6px}
+.mx-b .chip{padding:5px 11px;font-size:13.5px}
+.gd{overflow-x:auto}
+.gd table{border-collapse:separate;border-spacing:5px;min-width:330px}
+.gd th{font:700 12px var(--f-mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.gd td button{width:44px;height:38px;border-radius:10px;border:1.5px solid var(--line);background:var(--paper-2);font-size:16px}
+.gd td button.on{background:var(--brand);border-color:transparent;color:#fff}
+.gd th.rh{text-align:left;padding-right:6px}
+.scene{border-left:0;background:var(--paper-2);border:1.5px dashed var(--line);border-radius:14px;padding:12px 14px;font-size:15px;margin-bottom:4px}
+.f.scen .chips{flex-direction:column;align-items:stretch}
+.f.scen .chip{border-radius:14px;text-align:left;padding:10px 14px}
+.trust{font-size:13.5px;color:var(--ok);background:var(--ok-soft);border-radius:12px;padding:10px 14px;margin:0 28px 4px}
+@media (max-width:640px){.trust{margin:0 18px 4px}}
+.jcard{border-radius:20px;padding:22px;color:#FFF6F0;background:#D4161D;display:grid;gap:8px;box-shadow:0 14px 34px rgba(94,10,16,.28)}
+.jcard small{opacity:.8;letter-spacing:.14em;text-transform:uppercase;font-weight:700;font-size:11.5px}
+.jcard h3{font-size:26px;color:#fff}
+.jcard q{font-style:italic;font-size:16px;opacity:.95}
+.jcard .jt{display:flex;flex-wrap:wrap;gap:6px}
+.jcard .jt span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:600}
+/* gate di ruang fasilitator */
+.gt{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:12.5px;padding:4px 10px;border-radius:999px}
+.gt.H{background:var(--ok-soft);color:var(--ok)}
+.gt.K{background:var(--warn-soft);color:var(--warn)}
+.gt.M{background:var(--soft);color:var(--brand)}
+.gi{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+.gi:first-of-type{border-top:0}
+.gi .d{width:22px;height:22px;border-radius:50%;margin-top:2px;background:var(--ok-soft);border:2px solid var(--ok)}
+.gi .d.on{background:var(--brand);border-color:var(--brand)}
+.gi small{display:block;color:var(--muted);font-size:13px}
+.pill-s{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--paper-2);border:1px solid var(--line)}
+/* daftar pertanyaan / cetak */
+.dp{max-width:980px;margin:0 auto;padding:26px 16px 60px;display:grid;gap:18px}
+.dp h2{font-size:28px}
+.dp h3{font-size:20px;margin:6px 0}
+.dp p{margin:0}
+.dp table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--paper)}
+.dp th{background:#D4161D;color:#fff;text-align:left;padding:7px 8px;font-size:12.5px}
+.dp td{border-bottom:1px solid var(--line);padding:7px 8px;vertical-align:top}
+.dp .lvh{background:var(--soft);font-weight:800;font-family:var(--f-display);font-size:15px;color:var(--brand-ink)}
+.dp .asp{font:700 11.5px var(--f-mono);color:var(--brand);white-space:nowrap}
+.dp .opt{color:var(--muted);font-size:12.5px;display:block;margin-top:3px}
+.dp .box{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.dp ul,.dp ol{margin:6px 0 0;padding-left:20px}
+.dp li{margin:3px 0}
+.noprint{}
+@media print{
+  @page{size:A4;margin:14mm 12mm}
+  body{background:#fff;font-size:12px}
+  body:not(.pr-detail) .band,body:not(.pr-detail) .sitefoot,.noprint,#vForm,#vDone{display:none!important}
+  body.pr-list #vRoom{display:none!important}
+  .dp{padding:0;max-width:none}
+  .dp table{font-size:10.5px}
+  .dp tr{break-inside:avoid}
+  .dp h2,.dp h3{break-after:avoid}
+  .dp .box{break-inside:avoid}
+}
+
+
+/* ── logo & foto ── */
+.logos{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:6px 12px;box-shadow:0 4px 16px rgba(0,0,0,.18);flex:none}
+.logos i{width:1px;height:34px;background:#E7DED9}.logos .l-d{height:28px}.logos .l-j{height:44px}.logos .l-s{height:46px}
+@media (max-width:520px){.logos{gap:7px;padding:5px 9px}.logos .l-d{height:20px}.logos .l-j{height:32px}.logos .l-s{height:34px}.logos i{height:26px}}
+.phx{border:1.5px dashed color-mix(in srgb,var(--amber) 55%,var(--line));border-radius:16px;padding:14px;background:var(--paper-2)}
+.phx.over{border-color:var(--brand);background:var(--soft)}
+.ph-empty,.ph-saved,.ph-edit{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:start}
+.ph-edit{grid-template-columns:minmax(0,260px) minmax(0,1fr)}
+@media (max-width:560px){.ph-empty,.ph-saved,.ph-edit{grid-template-columns:minmax(0,1fr)}.ph-empty .ph-ex{max-width:120px}.ph-saved .ph-big{max-width:170px}}
+.ph-ex{position:relative;aspect-ratio:4/5;border-radius:14px;background:var(--paper);border:1px solid var(--line);overflow:hidden;display:grid;place-items:center}
+.ph-ex svg{position:absolute;inset:0;width:100%;height:100%}.ph-ex span{font-size:44px;margin-top:-18%}
+.ph-side{display:grid;gap:10px;min-width:0}.ph-side small{color:var(--muted);font-size:13px;line-height:1.45}
+.ph-tips{display:flex;flex-wrap:wrap;gap:6px}.ph-tips span{font-size:13px;font-weight:600;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.ph-btns{display:flex;flex-wrap:wrap;gap:10px}.ph-btns .btn{flex:1 1 180px;justify-content:center;padding:14px 18px;font-size:16px}
+.ph-btns.sm .btn{flex:0 1 auto;padding:8px 14px;font-size:14px}
+.ph-pick{position:relative;overflow:hidden;cursor:pointer}.ph-pick input{position:absolute;inset:0;opacity:0;cursor:pointer;font-size:0;width:100%}
+.ph-big{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;box-shadow:var(--shadow);display:block}
+.ph-ok{display:flex;gap:7px;align-items:center;color:var(--ok);font-size:15.5px}.ph-ok svg{width:18px;height:18px}
+.ph-stage{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;touch-action:none;cursor:grab;background:#222;box-shadow:var(--shadow)}
+.ph-stage canvas,.ph-stage .ph-guide{position:absolute;inset:0;width:100%;height:100%;display:block}.ph-guide{pointer-events:none}
+.ph-zoom{display:flex;gap:10px;align-items:center;font-size:13.5px;font-weight:600;color:var(--muted)}.ph-zoom input{flex:1;accent-color:var(--brand)}
+.ph-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ph-q{display:flex;flex-wrap:wrap;gap:6px}.ph-q span{font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--ok-soft);color:var(--ok)}.ph-q span.w{background:var(--warn-soft);color:var(--warn)}
+.ph-busy{display:flex;gap:10px;align-items:center;justify-content:center;padding:34px;font-weight:600;color:var(--muted)}
+.spin{width:22px;height:22px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--brand);animation:sp 1s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.ph-err{font-size:14px;font-weight:600;color:var(--brand);background:var(--soft);border-radius:10px;padding:9px 12px}
+.skipbtn{align-self:flex-start;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600;color:var(--muted)}
+.skipbtn:hover{border-color:var(--amber);color:var(--ink)}
+.jcard{grid-template-columns:auto minmax(0,1fr);align-items:center;column-gap:18px}.jcard .jph{grid-row:1/span 4;width:96px;aspect-ratio:4/5;object-fit:cover;border-radius:14px;border:3px solid rgba(255,255,255,.6)}
+.jcard>*:not(.jph){grid-column:2}
+.hdrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--muted)}
+.pc-top img.av,.det-h img.av{object-fit:cover;padding:0;background:var(--line)}
+.crisis{background:var(--brand);color:#fff;border-radius:14px;padding:12px 16px;font-weight:600}
+.keybox{display:grid;gap:8px}
+@media print{.toast,canvas#fx{display:none!important}}
+.cnote{margin:0 0 8px;font-size:14px;line-height:1.5;color:var(--muted);background:var(--ok-soft);border-radius:12px;padding:11px 14px}
+
+.lg-btn{border:0;background:none;padding:0;margin:0;cursor:pointer;display:grid;place-items:center;border-radius:8px}.lg-btn:focus-visible{outline:3px solid var(--brand)}
+.anl .narasi{margin:0 0 12px;line-height:1.6}.anlt td{font-size:13.5px}.anlt ul{margin:0;padding-left:16px}.ind{display:inline-block;color:#fff;font:800 11px var(--f-mono);letter-spacing:.06em;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.small-m{font-size:12.5px;color:var(--muted);margin:10px 0 0}.pr-head,.pronly,.pronly2{display:none}
+.abs{display:grid;gap:10px}.ab{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--paper-2);break-inside:avoid}
+.ab-h{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px}.ab-h b{font:800 16px var(--f-display)}.ab-h .sk{margin-left:auto;font-size:13px;color:var(--muted)}
+.ab-g{display:grid;grid-template-columns:1.35fr 1fr 1.15fr;gap:14px;font-size:14px;line-height:1.5}.ab-g small{display:block;font:700 11px var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}.ab-g ul{margin:0;padding-left:16px}
+@media (max-width:760px){.ab-g{grid-template-columns:1fr}}
+.ab-n{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;min-height:46px;font-size:12.5px;color:var(--muted)}
+@media print{
+ body.pr-detail .band,body.pr-detail .sitefoot,body.pr-detail .noprint,body.pr-detail #vForm,body.pr-detail #vDone,body.pr-detail #vList,body.pr-detail .toast{display:none!important}
+ body.pr-detail #vRoom{display:block!important}body.pr-detail .dash{padding:0;gap:10px}
+ body.pr-detail .pr-head{display:flex;gap:16px;align-items:center;border-bottom:3px solid #D4161D;padding-bottom:8px;margin-bottom:6px}
+ body.pr-detail .pr-head .logos{box-shadow:none;padding:0}body.pr-detail .pr-head b{display:block;font:800 17px var(--f-display)}body.pr-detail .pr-head small{color:#5E5752}
+ body.pr-detail .pronly{display:table-cell;width:70px;border-left:1px dashed #ccc}body.pr-detail .pronly2{display:block}body.pr-detail .ab-h .sk{display:inline}body.pr-detail .ab-g{font-size:12.5px}
+ body.pr-detail .card{box-shadow:none;break-inside:avoid}body.pr-detail .sec{break-inside:auto}body.pr-detail .qa{break-inside:avoid}
+ body.pr-detail tr{break-inside:avoid}body.pr-detail .hl{grid-template-columns:1fr 1fr}
+ body.pr-list #vRoom{display:none!important}
+ body.pr-detail{font-size:12px}body.pr-detail .sec,body.pr-detail .hl .card,body.pr-detail .card.sec{break-inside:auto;padding:12px 14px}
+ body.pr-detail .qa{grid-template-columns:40% 60%;padding:4px 0;font-size:11px;gap:2px 12px}body.pr-detail .qa dt{font-size:11px}
+ body.pr-detail .ab{padding:9px 11px}body.pr-detail .ab-g{font-size:11px;gap:10px}body.pr-detail .ab-h b{font-size:14px}body.pr-detail .ab-n{min-height:34px}
+ body.pr-detail .kv{font-size:11.5px;gap:6px;margin-top:8px}body.pr-detail .hl h3{margin-bottom:4px}body.pr-detail .det-h{padding:14px}body.pr-detail .gi{padding:6px 0}body.pr-detail .anl .narasi{font-size:12px}
+}
+body{margin:0}
+.sitefoot{grid-template-columns:1fr auto;text-align:left}.sitefoot>span:first-child{display:none}.sitefoot .copy{white-space:normal}
+.tag{display:inline-block;font:700 11px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--brand);margin-bottom:2px}
+.chip,.skipbtn{min-height:44px}.skipbtn{padding:8px 14px}
+.pr{border:1px solid var(--line);border-radius:14px;padding:10px;background:var(--paper)}.pr-n{grid-column:1/-1;font:700 11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.mx-b{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.mx-b .chip{text-align:center}
+.gd table{min-width:0;width:100%;max-width:420px}.gd td button{width:100%;min-width:52px;height:44px}.gd th.rh{font-size:13px;padding-right:8px}
+.ph-saved .ph-ex{max-width:110px}
+ol.steps{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15.5px}
+[hidden]{display:none!important}
+.sendopts{display:grid;gap:12px}@media(min-width:720px){.sendopts{grid-template-columns:1fr 1fr}}
+.so{border:1.5px solid var(--line);background:var(--paper-2);border-radius:16px;padding:14px 16px;display:grid;gap:8px;align-content:start}
+.so p{margin:0;font-size:15px;color:var(--muted)}
+.so-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:16px}.so-h small{color:var(--muted);font-weight:500}
+.so-n{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--grad-s,#D4161D);color:#fff;font:800 14px var(--f-display)}
+.so .btn{width:100%;justify-content:center}
+.btn-wa{background:#1FA855;color:#fff;box-shadow:0 8px 20px rgba(31,168,85,.30)}
+.backup{display:grid;gap:8px;font-size:14.5px;color:var(--muted);border:1.5px dashed var(--line);border-radius:14px;padding:12px 14px}
+.bk-row{display:flex;flex-wrap:wrap;gap:8px}
+.sentrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:14px;color:var(--muted)}
+.cpmodal{position:fixed;inset:0;background:rgba(26,10,10,.55);display:grid;place-items:center;padding:16px;z-index:60}
+.cpbox{background:var(--paper);border-radius:20px;padding:20px;max-width:560px;width:100%;display:grid;gap:10px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.cpbox h3{margin:0}.cpbox p{margin:0;color:var(--muted)}.cpbox .codebox{min-height:120px;user-select:text;-webkit-user-select:text}
+.openhint{border:1.5px solid #F26B21;background:#FFF1E2;border-radius:14px;padding:10px 14px;font-size:14.5px;margin-bottom:12px}
+.openhint.warn{border-color:var(--brand);background:var(--soft);font-weight:600}
+@media print{.cpmodal,.openhint{display:none!important}}
+:root{color-scheme:only light}html,body{background-color:#FFF3E8}/* ═ TEMA GRADASI: marun → merah → jingga (meriah, tetap elegan) ═ */
+:root{--grad:linear-gradient(118deg,#6A0A14 0%,#A50F15 26%,#D4161D 56%,#EE4A22 80%,#F7882F 100%);
+--grad-s:linear-gradient(118deg,#8A0F1A,#D4161D 60%,#EE5A24);
+--amber:#F26B21;--gold:#FFC76B;--soft:#FDE3DC;--soft-amber:#FFEBD6;--bg:#FFF3E8}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{background:radial-gradient(900px 420px at 88% -80px,rgba(247,136,47,.20),transparent 70%),radial-gradient(700px 380px at -10% 0,rgba(165,15,21,.10),transparent 70%),#FFF3E8!important}
+.band,.jcard{background:var(--grad)!important;color:#FFF6EC;box-shadow:0 14px 34px rgba(106,10,20,.28)}
+.band::after{border-color:rgba(255,199,107,.20)!important}
+.band::before{content:"";position:absolute;left:-40px;bottom:-90px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(255,199,107,.28),transparent 68%);pointer-events:none}
+.btn-p,.btn.btn-p{background:var(--grad-s)!important;box-shadow:0 8px 20px rgba(212,22,29,.32)!important}
+.xp-fill,.meter .t i{background:linear-gradient(90deg,#A50F15,#D4161D 55%,#F7882F)!important}
+.chip.on,.sc.on,.pr-o.on,.gd td button.on,.gi .d.on,.lvl.cur .ic,.av,.rk-o.on .no{background:var(--grad-s)!important;border-color:transparent!important}
+.dp th{background:linear-gradient(90deg,#7A0C16,#D4161D)!important}
+h2{border-bottom-color:var(--amber)!important}
+.mission.star{background:linear-gradient(135deg,#FFF1E2,#FFE4D2)!important;border-color:#F26B21!important}
+.mission .tag{color:#E0560F!important}
+.card,.mission{box-shadow:0 6px 22px rgba(165,15,21,.07)}
+.badge,.bdg{border-color:#F9C9A8}
+</style>
+</head>
+<body>
+<noscript><p style="padding:16px;margin:0;background:#FDF0DA;font:16px sans-serif">Halaman ini perlu dibuka di Chrome atau Safari (bukan pratinjau WA). Ketuk menu ⋮ atau Bagikan, lalu pilih Buka di Chrome/Safari.</p></noscript>
+<div id="app">
+  <header class="band">
+    <div class="wrap">
+      <div class="logos"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAATUAAABaCAMAAADuFDENAAABgFBMVEWXTlbhWVTVZxj4sMJ7ESTtaoGSKUKzm53pECbulFzcy83Ygj18QzxzVlibER6xYB6yb4GYg1j+HkLgj6D/wX3////2axHpJDXRJDX+6M3oGy+zFyn+5uvPGS3QaSiyJjX+9Nb0chjscyb71rH2p7H9x87ytov919TUh1D+9vLSdDPtpXHXZxvvh5P3yqn+2uSzN0f+47r1mqb3xJfPZ3L2trXLN0j8usXNWGjpbCOyeE23RVLteIjKR1XKeUbTl2q1aDPpKELtlJrjklflmmixDCTTeISuChnRKkOSJjToa3jmi1K0hFTVho/UqIvXtJKwMzquExz2snvXkVrmcnuWGCm1iGbUt6/Qc3nUo3eyK0LRlpTKU1rsq4jMiWTpMke2WGa3ZnHoW2qSChi1cTvNS2HIDCbLMTyRNUS4VlrTmqPRp6q2bkOSNDmvd3fwhTXXxK+0h4zXbIP60pmYCyOaa0maeVWVeWm3eIXmMzt1PENzQkqWY2i7lXLECxrPExzuGXrRAAAAgHRSTlP///////////////////////////8A/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////wdjY5kAABcMSURBVHja7Z2JX9ro1sfb2e7ce9/9fZHEJCSShLAIBEhIZBcFQQW3urdq7d5O29n35V9/f+dJUKkiaNW57TSfTssSlnw5+znPM7cC7/Ih/uPP+dxb7zS1zR8+ULv48eKXD9Qufjz/xfhA7cLH7s/6B2oXPdI/PnVu/EP19LtOrdm2b9hp651fN99xaobV1m5WzpLmJ83Au0+tfpMflzR35PXsu05NP2g3b5KZIEn5ov3OUyu2t8QbYtYpypI0zTWSxrtOzSnK1o1QM0plMJOC3P669s5HHo65cxPU9KS705CCwfEgJ1vGO0/NNmX32qk5pUc7Agdm48E/uAfZdz/K1Zblu+I1x2fJR0JDmoacjQMbZzrvATVZLqevk5mTLK9AzjiOmI2P54Vk+r2gVry+9D2NmHaF+4lUk/RzfHpaeKq/B3lo9hqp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" alt="MPM Distributor Honda" class="l-d"><i></i><img src="data:image/png;base64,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" alt="MPM Juara" class="l-j"><i></i><button type="button" class="lg-btn" id="btnAsesor" title="Prof. Suryanto Sport Psychology Team"><img src="data:image/png;base64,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" alt="Prof. Suryanto Sport Psychology Team" class="l-s"></button></div>
+      <div class="tt">
+        <div class="eyebrow">Asesmen Non Teknis KLHR 2026 · Menuju KLHN 2027</div>
+        <h1 id="hTitle">Peta Perjalanan Juara</h1>
+      </div>
+      <div class="band-actions">
+        <span class="pill pill-glass" id="savePill"><span class="dot"></span><span id="saveTxt">Tersimpan otomatis</span></span>
+        <button class="btn-ghost-w" id="btnRoomBack" type="button" hidden>← Kembali ke biodata</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="vForm">
+    <div class="xp"><div class="wrap">
+      <span class="xp-badge" id="xpBadge">Level 1</span>
+      <div class="xp-track" aria-hidden="true"><div class="xp-fill" id="xpFill"></div></div>
+      <span class="xp-num" id="xpNum">0% · 0 XP</span>
+    </div></div>
+    <div class="wrap main">
+      <nav class="map" id="map" aria-label="Level"></nav>
+      <div style="min-width:0">
+        <div class="openhint" id="openHint">📌 <b>Supaya jawaban tidak hilang:</b> buka file ini di <b>Chrome</b> (Android) atau <b>Safari</b> (iPhone), bukan di pratinjau WhatsApp. Jawaban tersimpan otomatis di browser itu; bila tertutup, buka lagi file yang sama di browser yang sama.</div>
+<div id="codeBanner" hidden></div>
+        <form class="card" id="card" novalidate></form>
+        
+      </div>
+    </div>
+  </section>
+
+  <section id="vDone" hidden>
+    <div class="wrap" style="padding-block:28px 60px;max-width:820px">
+      <div class="card donecard">
+        <span class="eyebrow" style="color:var(--amber)">Semua pos terlewati</span>
+        <h2 id="doneTitle">Mantap! Peta perjalanan Anda sudah lengkap.</h2>
+        <div class="jcard" id="jcard"></div>
+        <p style="margin:0;color:var(--muted)"><b>Langkah terakhir:</b> kirim kode hasil ke <b>Asesor Khansa</b> (WA 0858 4006 8229). Pilih salah satu cara:</p>
+        <div class="sendopts">
+          <div class="so"><div class="so-h"><span class="so-n">1</span><b>Kirim lewat WhatsApp</b> <small>(paling mudah)</small></div>
+            <p>WhatsApp terbuka di chat Asesor Khansa dan <b>kode langsung ada di kolom pesan</b>, tanpa salin-tempel. Pastikan ujung pesan bertuliskan <b>#SELESAI#</b>, lalu tekan <b>Kirim</b>. Kalau kolom pesan kosong atau tidak ada #SELESAI#, kembali ke halaman ini dan pakai cara 2.</p>
+            <button class="btn btn-wa" type="button" id="btnWA">💬 Kirim lewat WhatsApp</button></div>
+          <div class="so"><div class="so-h"><span class="so-n">2</span><b>Salin kode, kirim manual</b></div>
+            <p>Salin kode, buka WhatsApp sendiri, cari <b>chat pribadi Asesor Khansa</b> (0858 4006 8229, bukan grup), tempel, lalu kirim.</p>
+            <button class="btn btn-p" type="button" id="btnCopy">Salin kode</button></div>
+        </div>
+        <div class="savednote" id="copyStat" hidden></div>
+        <div class="backup"><span><b>Tempel tidak berhasil?</b> Pakai cara cadangan, tanpa salin-tempel:</span>
+          <div class="bk-row"><button class="btn btn-s btn-sm" type="button" id="btnShare" hidden>📤 Bagikan kode ke WhatsApp</button><button class="btn btn-s btn-sm" type="button" id="btnFile">💾 Simpan kode sebagai file, lalu kirim filenya</button></div></div>
+        <p style="margin:0;color:var(--muted)">Kodenya memang panjang; pastikan terkirim utuh. Bila foto belum ada, kirim 1 selfie di chat yang sama. Kode hanya bisa dibuka tim asesor.</p>
+        <div class="sentrow" id="sentRow" hidden><button class="btn btn-ok" type="button" id="btnSent">✅ Kode sudah masuk di chat Khansa</button><span>Ketuk ini setelah Anda melihat kode benar-benar terkirim di WhatsApp.</span></div>
+        <div class="cpmodal" id="cpModal" hidden><div class="cpbox"><h3>Salin manual dulu, ya</h3>
+          <p id="cpMsg">Aplikasi yang Anda pakai tidak mengizinkan salin otomatis. Caranya: <b>tekan lama</b> kotak di bawah → <b>Pilih semua</b> → <b>Salin</b>.</p>
+          <textarea class="codebox" id="cpBox" readonly></textarea>
+          <div class="bk-row"><button class="btn btn-wa" type="button" id="cpWA">Sudah tersalin, buka WhatsApp Khansa</button><button class="btn btn-s" type="button" id="cpClose">Tutup</button></div></div></div>
+        <div class="badges" id="doneBadges"></div>
+        <div class="savednote bad" id="fotoNanti" hidden><span>📩 <b>Jangan lupa:</b> kirim 1 foto wajah Anda (selfie biasa) ke Asesor Khansa lewat WA (<a href="https://wa.me/6285840068229" target="_blank" rel="noopener"><b>0858 4006 8229</b></a>), bersamaan dengan kode hasil di bawah.</span></div>
+        <div class="savednote" id="savedNote"></div>
+        <textarea class="codebox" id="codeBox" readonly aria-label="Kode hasil"></textarea>
+        <div class="row">
+          <button class="btn btn-s" type="button" id="btnBack">Ubah jawaban</button>
+        </div>
+        <div class="hdrow" id="hdRow" hidden><button class="btn btn-s btn-sm" type="button" id="btnHD">📤 Kirim / simpan foto HD</button><span>Opsional, bila panitia meminta foto ukuran besar untuk cetak.</span></div>
+        <div class="hdrow" id="wipeRow" hidden><button class="btn btn-danger btn-sm" type="button" id="btnWipe">Hapus data dari HP ini</button><span>Lakukan setelah kode terkirim ke Asesor Khansa, terutama bila HP ini dipakai bersama.</span></div>
+        <p class="foot-note" style="margin:0">Kode tersimpan di HP/laptop ini dan muncul lagi saat file dibuka kembali. Bila Anda mengubah jawaban, selesaikan lagi bagian terakhir agar kodenya diperbarui, lalu kirim kode yang terbaru.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="vRoom" hidden><div class="wrap dash" id="room"></div></section>
+  <section id="vList" hidden><div class="dp" id="dp"></div></section>
+
+
+  <footer class="sitefoot"><span></span><span class="copy">© GOOL Talent Lab · Prof. Suryanto Sport Psychology Team · MPM Juara</span><span></span></footer>
+</div>
+<div class="unlock" id="unlock"><div class="u"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 7.6-1.7"/></svg></div><div><b id="unlockT">Pos terbuka</b><small id="unlockS"></small></div></div></div>
+<canvas id="fx"></canvas>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+'use strict';
+/* ══════════ DATA ══════════ */
+const KATEGORI=['Pinjar / Dealer Head','CRO (PIC CRM)','Team Leader','FLP Sales','FLP Non Sales','Delivery Man'];
+const LEAD=['Pinjar / Dealer Head','CRO (PIC CRM)','Team Leader'];
+const isLead=a=>LEAD.includes(a.kategori);
+const JABATAN={
+ 'Pinjar / Dealer Head':['Kepala Cabang','Kepala Bengkel','Big Bike Manager'],
+ 'CRO (PIC CRM)':['PIC CRM Dealer','Lainnya'],
+ 'Team Leader':['Koordinator Salesman','Koordinator Sales Counter','Lainnya'],
+ 'FLP Sales':['Salesman','Sales Counter','Wing Sales People','Big Bike Consultant','Lainnya'],
+ 'FLP Non Sales':['Admin STNK/BPKB','Kasir','PIC Part','Lainnya'],
+ 'Delivery Man':['Delivery Man Reguler','Delivery Man Wing/Big Wing','Lainnya']};
+const DEADLINE='Rabu 2 Desember 2026, pukul 20.00';
+const DEADLINE_TS=Date.UTC(2026,11,2,13,0); /* 20.00 WIB */
+const SHORT='Cukup 1–3 kalimat.';
+const SKIP_TXT='Belum ingin cerita';
+const konflikAda=a=>!/belum ingin cerita/i.test(String(a.konflik||''));
+
+const ASP={
+ '1.1':'1.1 Motivasi','1.2':'1.2 Need Terdalam','1.3':'1.3 Semangat Berprestasi & Disiplin Belajar',
+ '2.1':'2.1 Orientasi Melayani','2.2':'2.2 Autentisitas Emosional','2.3':'2.3 Empati Pelanggan',
+ '3.1':'3.1 Efikasi Diri','3.2':'3.2 Inisiatif','3.3':'3.3 Personal Touch & Diferensiasi',
+ 'G':'Tinjauan Relasi Tim','S1':'Catatan: Support Lingkungan','S2':'Catatan: Self Acceptance','ID':'Identitas & kelayakan'
+};
+
+/* Kompas Motivasi: tipe regulasi (Self-Determination Theory). Opsi ij/ex dibuat sama wajarnya. */
+const KOMPAS=[
+ {t:'Saya suka tantangan yang membuat saya berkembang',k:'in'},
+ {t:'Ilmu dari pembekalan KLHN berguna untuk karier dan pelayanan saya',k:'id'},
+ {t:'Dealer butuh wakil, dan saya siap menjadi wakilnya',k:'ij'},
+ {t:'Kesempatan mendapat apresiasi dan bonus dari kantor',k:'ex'},
+ {t:'Seru rasanya diuji sampai batas kemampuan saya',k:'in'},
+ {t:'Saya ingin pelayanan di dealer saya makin bagus',k:'id'},
+ {t:'Saya tidak enak hati kalau sudah terpilih tapi tidak sungguh-sungguh',k:'ij'},
+ {t:'Hadiah dan jalan-jalannya menarik',k:'ex'}
+];
+const KW={in:2,id:1,ij:-1,ex:-2};
+
+const PAIR_ACH=[
+ {id:'a1',hi:'a',a:'Target besar yang membuat deg-degan',b:'Target aman yang pasti tercapai'},
+ {id:'a2',hi:'b',a:'Saat belajar materi baru: cukup sekali paham, lalu lanjut',b:'Saat belajar materi baru: saya ulang sampai benar-benar lancar'},
+ {id:'a3',hi:'a',a:'Saat dikoreksi instruktur, saya langsung mencoba lagi saat itu juga',b:'Saat dikoreksi instruktur, saya pikirkan dulu, besok baru saya coba'}
+];
+const PAIR_INT=[
+ {id:'i1',ind:'b',a:'Ada masalah dengan rekan: langsung saya bicarakan dengan orangnya',b:'Ada masalah dengan rekan: saya cerita dulu ke orang yang saya percaya supaya lega'},
+ {id:'i2',ind:'a',a:'Rekan sering telat setor data: saya minta koordinator yang mengingatkan, supaya tidak canggung',b:'Rekan sering telat setor data: saya ingatkan sendiri secara langsung'},
+ {id:'i3',ind:'b',a:'Kurang setuju dengan keputusan atasan: saya sampaikan langsung ke beliau',b:'Kurang setuju dengan keputusan atasan: saya obrolkan dulu dengan rekan, mencari dukungan'},
+ {id:'i4',ind:'a',a:'Mendengar kabar tentang diri saya: saya cari tahu dulu lewat teman dekat',b:'Mendengar kabar tentang diri saya: saya tanyakan langsung ke sumbernya'}
+];
+const JUJUR_COLS=['Ya, ini saya','Bukan saya'];
+const JUJUR=[
+ {id:'j1',t:'Saya tidak pernah sekali pun kesal kepada pelanggan',lie:1},
+ {id:'j2',t:'Saya lebih suka bekerja pagi daripada malam'},
+ {id:'j3',t:'Saya selalu menepati semua janji, tanpa kecuali',lie:1},
+ {id:'j5',t:'Saya suka mencoba menu makanan baru'},
+ {id:'j4',t:'Saya tidak pernah membicarakan orang lain di belakangnya',lie:1},
+ {id:'j6',t:'Saya tidak pernah datang terlambat, sekali pun',lie:1},
+ {id:'j7',t:'Saya selalu sabar menghadapi siapa pun',lie:1},
+ {id:'j8',t:'Saya lebih suka kopi daripada teh'}
+];
+const RIWAYAT_NONE='Tidak ada dari semua ini',RIWAYAT_SKIP='Tidak ingin menjawab';
+const RIWAYAT=[RIWAYAT_NONE,'Pindah posisi/cabang karena promosi atau rotasi','Pindah posisi/cabang karena ada masalah','Teguran lisan','Teguran tertulis / SP','Masalah yang sampai ditangani atasan/owner',RIWAYAT_SKIP];
+const HARI=['Sen','Sel','Rab','Kam','Jum','Sab','Min'], SLOT=['Pagi','Siang','Malam'];
+const HARI_L={Sen:'Senin',Sel:'Selasa',Rab:'Rabu',Kam:'Kamis',Jum:'Jumat',Sab:'Sabtu',Min:'Minggu'};
+const CRISIS_RE=/menghilang (saja|selamanya)|tidak ada gunanya (saya )?hidup|lebih baik saya tidak ada|bunuh diri|mengakhiri hidup|ingin mati|pengen mati|(tidak|nggak|gak|ga) (ingin|mau) hidup|mati saja|mending mati|(capek|lelah) hidup|(nggak|gak|tidak) kuat lagi|menyakiti diri|melukai diri|menyayat|sayat tangan|self.?harm|tak ada harapan|putus asa/i;
+
+const LEVELS=[
+ {key:'kenalan',title:'Tiket Masuk',short:'Data diri & kelayakan',mnt:5,badge:'Si Ramah',
+  intro:'Kita mulai dari yang ringan. Seluruh biodata ini sekitar 35–40 menit dan sebagian besar cukup diketuk. Jawaban tersimpan otomatis, jadi Anda boleh berhenti lalu melanjutkan lagi sebelum '+DEADLINE+'.',
+  fields:[
+   {id:'izin',label:'Saya sudah membaca penjelasan ini dan bersedia mengisi.',type:'check',req:1,full:1,asp:'ID',
+    note:'🔒 Biodata ini dipakai Tim Asesor (GOOL Talent Lab dan Prof. Suryanto Sport Psychology Team) untuk memilih wakil MPM ke KLHN 2027 dan menyusun pembekalan Anda. Jawaban hanya dibaca tim asesor, tidak dibagikan ke dealer maupun kepala cabang; MPM hanya menerima rekomendasi. Yang ikut tercatat: lama pengisian tiap bagian dan berapa kali halaman ditinggalkan. Data disimpan paling lama 12 bulan. Pertanyaan pribadi boleh dijawab "Belum ingin cerita". Ada pertanyaan atau keberatan? Hubungi Asesor Khansa lewat WA 0858 4006 8229.'},
+   {id:'nama',label:'Nama lengkap',type:'text',req:1,asp:'ID'},
+   {id:'panggilan',label:'Nama panggilan',type:'text',req:1,asp:'ID'},
+   {id:'foto',label:'Foto Anda',type:'photo',req:1,full:1,asp:'ID',hint:'Untuk Kartu Calon Juara dan daftar tim asesor. Ambil selfie sekarang atau pilih foto terbaik dari galeri. Foto akan dirapikan otomatis.'},
+   {id:'kategori',label:'Kategori KLHR Anda',type:'chips',opts:KATEGORI,req:1,full:1,asp:'ID'},
+   {id:'jabatan',label:'Jabatan Anda saat ini',type:'chips',opts:a=>JABATAN[a.kategori]||['Pilih kategori dulu'],req:1,full:1,asp:'ID',show:a=>!!a.kategori},
+   {id:'jabatan_lain',label:'Tuliskan jabatan Anda',type:'text',req:1,full:1,asp:'ID',show:a=>a.jabatan==='Lainnya'},
+   {id:'dealer',label:'Nama dealer / cabang dan kotanya',type:'text',req:1,asp:'ID',ph:'mis. MPM Honda Ponorogo, Kab. Ponorogo'},
+   {id:'area',label:'Wilayah MPM Anda',hint:'MPM Surabaya atau MPM Malang (lihat surat penunjukan).',type:'chips',opts:['Surabaya','Malang'],req:1,asp:'ID'},
+   {id:'jaringan',label:'Jenis dealer',type:'chips',opts:['Reguler','Wing','Big Wing'],req:1,asp:'ID'},
+   {id:'tgl_lahir',label:'Tanggal lahir',type:'date',req:1,asp:'ID'},
+   {id:'gender',label:'Jenis kelamin',type:'chips',opts:['Laki-laki','Perempuan'],req:1,asp:'ID'},
+   {id:'wa',label:'Nomor WhatsApp aktif',type:'tel',req:1,asp:'ID',ph:'mis. 081234567890'},
+   {id:'lama_posisi',label:'Sudah berapa lama di jabatan sekarang?',type:'chips',opts:['< 1 tahun','1 sampai < 2 tahun','2 sampai < 5 tahun','5 tahun atau lebih'],req:1,full:1,asp:'ID'},
+   {id:'status_kerja',label:'Status kerja',type:'chips',opts:['Tetap','Kontrak','Outsourcing','Lainnya'],req:1,full:1,asp:'ID'},
+   {id:'hc3',label:'Apakah training HC3 yang wajib untuk jabatan Anda sudah lengkap?',type:'chips',opts:['Sudah lengkap','Belum lengkap','Tidak tahu'],req:1,full:1,asp:'ID',why:'Syarat kelayakan KLHN menurut Juklak.'},
+   {id:'riwayat_klh',label:'Pengalaman ikut kontes layanan sebelumnya',type:'chips',opts:['Belum pernah','KLHR 1 kali','KLHR lebih dari 1 kali','Pernah sampai KLHN'],req:1,full:1,asp:'ID'},
+   {id:'riwayat_klhn',label:'KLHN yang pernah Anda ikuti (tahun, kategori, hasil)',type:'text',req:1,full:1,asp:'ID',ph:'mis. 2024, FLP Sales, Juara 3',show:a=>a.riwayat_klh==='Pernah sampai KLHN'},
+   {id:'rencana',label:'Dalam 12 bulan ke depan, apakah ada rencana pindah dealer, pindah jabatan, atau berhenti kerja?',type:'chips',opts:['Tidak ada','Sedang dipertimbangkan','Sudah dalam proses','Tidak ingin menjawab'],req:1,full:1,asp:'ID',
+    hint:'Menurut Juklak KLHN, peserta yang pindah dealer/jabatan setelah didaftarkan otomatis gugur. Mohon dijawab jujur supaya panitia bisa membantu.',why:'Kelayakan administratif (catatan admin, bukan indikator Relasi Tim).'}
+  ]},
+ {key:'api',title:'Api Juara',short:'Motivasi & tujuan',mnt:7,badge:'Si Pejuang',
+  intro:'Bagian ini tentang semangat Anda. Tidak ada jawaban benar atau salah. Pilih yang paling jujur, bukan yang paling terdengar bagus.',
+  fields:[
+   {id:'reaksi',label:'Waktu pertama kali tahu Anda akan ikut KLHR, perasaan Anda…',type:'chips',req:1,full:1,asp:'1.1',sc:[3,2,1,0],
+    opts:['🔥 Langsung semangat','😊 Senang, tapi deg-degan','😐 Biasa saja, dijalani','😶 Sebenarnya ingin menolak'],
+    why:'Reaksi awal terhadap penunjukan (mau sendiri atau terpaksa). Di MPM peserta umumnya didaftarkan dealer.'},
+   {id:'kompas',label:'Kenapa Anda ikut KLHN? Pilih 3 alasan yang paling benar untuk Anda',type:'rank',k:3,req:1,full:1,asp:'1.1',items:KOMPAS,tag:'Kompas Motivasi',
+    hint:'Ketuk alasan utama dulu (menjadi nomor 1), lalu nomor 2 dan nomor 3. Salah pilih? Ketuk lagi untuk membatalkan.',
+    why:'Indeks Otonomi Relatif (Self-Determination Theory): 3 pilihan berbobot 3-2-1 × (intrinsik +2, teridentifikasi +1, introjeksi −1, eksternal −2).'},
+   {id:'mundur',label:'Seandainya besok Anda boleh mundur tanpa akibat apa pun, apa yang Anda lakukan?',type:'chips',req:1,full:1,asp:'1.1',sc:[2,1,0],
+    opts:['💪 Tetap lanjut, ini memang keinginan saya','🤔 Lanjut, tapi jujur masih ragu','🚪 Mungkin saya mundur'],why:'Uji ketahanan motivasi untuk 6 bulan pembekalan.'},
+   {id:'siapa_ingin',label:'Siapa yang PALING ingin Anda menang di KLHN?',type:'chips',req:1,full:1,asp:'1.1',
+    opts:['Saya sendiri','Atasan / dealer','Keluarga / pasangan','MPM'],why:'Bila bukan diri sendiri: tanda motivasi pinjaman.'},
+   {id:'lampu',label:'Bayangkan ada lampu ajaib. Anda boleh meminta 3 hal terbesar untuk hidup dan pekerjaan Anda. Apa saja?',type:'textarea',req:1,full:1,minc:12,asp:'1.2',mission:'star',tag:'Misi · Lampu ajaib',hint:'Cukup sebutkan tiga hal.',
+    why:'Need terdalam: kebutuhan yang menggerakkan (keluarga, pembuktian diri, pengakuan, rasa aman).'},
+   {id:'buktikan',label:'Apa yang ingin Anda buktikan lewat KLHN, dan untuk siapa?',type:'textarea',req:1,full:1,minc:25,asp:'1.2',mission:1,tag:'Misi · Untuk siapa',hint:SHORT,
+    why:'Arah need: sehat (pembuktian, keluarga, makna) atau berisiko (haus sorotan, balas dendam). Juga figur penopang dan kandidat magic word.'},
+   {id:'pair_ach',label:'Ini atau itu? Ada 3 pasang pernyataan. Di setiap pasang, ketuk SATU yang lebih mirip dengan Anda.',hint:'Tidak harus 100% pas, pilih yang paling mendekati.',type:'pairs',req:1,full:1,asp:'1.3',items:PAIR_ACH,
+    why:'Orientasi target tinggi, ketekunan latihan, dan kecepatan memperbaiki diri setelah dikoreksi. Sisi opsi diacak.'},
+   {id:'skill_mandiri',label:'Satu keterampilan yang Anda latih SENDIRI (tanpa disuruh) dalam 3 bulan terakhir, dan bagaimana caranya',type:'text',req:1,full:1,asp:'1.3',ph:'mis. Bicara di depan umum: merekam diri 10 menit tiap malam',
+    why:'Disiplin belajar mandiri, bukan hanya karena disuruh.'},
+   {id:'kalender',label:'Kapan Anda PASTI bisa latihan rutin setiap minggu (Januari–Juni 2027)?',type:'grid',req:1,full:1,asp:'1.3',tag:'Kalender Juara',
+    hint:'Ketuk kotak hari dan waktunya. Pilih yang realistis saja: lebih baik 3 waktu yang pasti daripada 10 yang belum tentu.',why:'Rencana latihan konkret. Jumlah dan pola slot dibandingkan dengan klaim di interview.'}
+  ]},
+ {key:'hati',title:'Hati Melayani',short:'Ketulusan',mnt:4,badge:'Si Hati Emas',
+  intro:'Ceritakan pelayanan Anda apa adanya. Detail kecil yang nyata jauh lebih berharga daripada cerita yang terdengar sempurna.',
+  fields:[
+   {id:'kenangan',label:'Ceritakan satu pengalaman melayani konsumen (atau tim) yang paling berkesan. Sebutkan kapan, inisial atau panggilan orangnya, dan apa yang Anda lakukan.',type:'textarea',req:1,full:1,minc:50,asp:'2.1',mission:'star',tag:'Misi · Kartu Kenangan',hint:'Contoh awal: "Agustus 2026, Bu S…". Pinjar/TL boleh bercerita saat memimpin tim melayani. Detail nyata lebih penting daripada panjang.',
+    why:'Orientasi melayani lewat detail yang bisa dicek (kapan, siapa, apa). Cerita yang sama ditanyakan ulang di interview untuk cek konsistensi (2.2).'},
+   {id:'hal_kecil',label:'Hal kecil yang sering Anda lakukan untuk konsumen, padahal tidak diwajibkan SOP',type:'text',req:1,full:1,asp:'2.1',ph:'mis. Mengingatkan jadwal servis lewat WA pribadi',
+    why:'Pelayanan dari hati di luar kewajiban. Juga bahan personal touch (3.3).'},
+   {id:'proj_rani',label:'Rani tersenyum lebar saat melayani. Begitu konsumen pergi, wajahnya langsung datar. Menurut Anda, apa yang sedang dirasakan Rani?',type:'text',req:1,full:1,asp:'2.2',ph:'Tulis yang pertama terlintas',
+    why:'Proyektif autentisitas: cara peserta memaknai senyum yang dipertontonkan (wajar, lelah, topeng, atau tuntutan kerja).'},
+   {id:'kekurangan',label:'Tiga kekurangan Anda yang paling jujur',type:'text',req:1,full:1,asp:'2.2',ph:'Cukup kata atau frasa singkat, mis. kurang sabar, …',
+    why:'Keberanian mengakui kekurangan. Kekurangan yang disamarkan jadi kelebihan ("terlalu perfeksionis") dicatat.'},
+   {id:'konsumen_sulit',label:'Konsumen seperti apa yang paling menantang bagi Anda? (pilih paling banyak 2)',type:'multi',max:2,req:1,full:1,asp:'2.3',
+    opts:['Yang marah-marah','Yang diam saja','Yang banyak bertanya','Yang menawar terus','Yang terburu-buru','Yang membandingkan dengan merek lain','Yang kecewa karena janji/jadwal meleset','Yang komplain biaya atau dokumen (STNK/BPKB)','Yang tidak ada di tempat saat motor diantar'],
+    why:'Bahan role play interview, disesuaikan untuk semua kategori.'}
+  ]},
+ {key:'bintang',title:'Bintang Layanan',short:'Keunikan Anda',mnt:4,badge:'Si Bintang',
+  intro:'Setiap juara punya ciri khas. Ceritakan inisiatif Anda dan apa kata orang tentang Anda.',
+  fields:[
+   {id:'inisiatif',label:'Satu hal yang Anda mulai SENDIRI di dealer tanpa disuruh. Apa hasilnya?',type:'textarea',req:1,full:1,minc:25,asp:'3.2',hint:'Pinjar, CRO, dan TL boleh menceritakan inisiatif tim. '+SHORT,
+    why:'Bukti inisiatif nyata (apa, kapan, hasil). Laporan diri di tes lain tidak bisa membuktikannya.'},
+   {id:'ulasan',label:'Kalimat pujian dari pelanggan atau rekan tentang Anda yang paling Anda ingat ⭐',type:'text',req:1,full:1,asp:'3.3',ph:'mis. "Mbaknya sabar sekali, saya jadi tidak ragu membeli"',
+    why:'Personal touch dari kacamata orang lain. Kekhasan kalimat (spesifik vs umum) dibaca sebagai bobot bukti.'},
+   {id:'setia',label:'Pernahkah pelanggan atau rekan secara khusus mencari Anda, minta dilayani oleh Anda, atau titip salam untuk Anda?',type:'chips',req:1,full:1,asp:'3.3',sc:[3,2,1,0],opts:['Sering','Beberapa kali','Pernah sekali','Belum pernah'],
+    why:'Bukti diferensiasi yang adil untuk semua kategori: orang memilih orangnya, bukan hanya dealernya.'},
+   {id:'tiga_kata',label:'Tiga kata yang biasa dipakai rekan kerja untuk menggambarkan Anda',type:'text',req:1,full:1,asp:'3.3',ph:'mis. sabar, teliti, lucu'},
+   {id:'digital',label:'Akun media sosial (IG/TikTok) yang Anda pakai untuk pekerjaan',type:'chips',req:1,full:1,asp:'3.3',opts:['Terbuka untuk umum & aktif posting kerja','Terbuka, jarang posting','Dikunci (privat)','Belum punya'],
+    why:'Digital presence dinilai juri KLHN di semua kategori (Introduction Guidelines).'},
+   {id:'ev',label:'Seberapa paham Anda tentang motor listrik Honda?',type:'chips',req:1,full:1,asp:'3.3',opts:['Belum tahu','Tahu dasarnya','Bisa menjelaskan ke konsumen'],why:'EV knowledge dinilai juri KLHN; bahan pembekalan.'},
+   {id:'sorot',label:'Nama Anda dipanggil, dan semua juri menatap Anda. Emoji mana yang paling pas?',type:'chips',req:1,full:1,asp:'3.1',sc:[3,3,3,1,1],
+    opts:['🔥 Justru makin semangat','🙂 Sedikit gugup, tapi siap','🙏 Berdoa dulu, lalu siap tampil','😬 Deg-degan sekali','😶 Pikiran kosong'],why:'Indikator ringan efikasi diri saat dinilai; diperdalam di tes grafis dan interview.'},
+   {id:'khawatir',label:'Bagian penjurian KLHN yang paling Anda khawatirkan',type:'chips',req:1,full:1,asp:'3.1',opts:['Tes tulis','Role play','Presentasi','Wawancara juri','Mystery shopping','Belum tahu bagian penjuriannya'],why:'Bahan pembekalan, tidak diskor.'}
+  ]},
+ {key:'rumah',title:'Rumah & Tim',short:'Dukungan',mnt:3,badge:'Si Kuat Bersama',
+  intro:'Juara tidak berjuang sendirian. Bagian ini membantu tim pembekalan mengenal keluarga Anda dan dukungan apa yang perlu disiapkan.',
+  fields:[
+   {id:'alamat',label:'Alamat rumah Anda sekarang',type:'textarea',req:1,full:1,minc:15,asp:'S1',ph:'Jalan, RT/RW, kelurahan/desa, kecamatan, kota/kabupaten',hint:'Alamat tempat Anda tinggal sehari-hari.',why:'Data keluarga dan lingkungan; logistik latihan dan kunjungan.'},
+   {id:'tinggal_bersama',label:'Di rumah, Anda tinggal bersama siapa saja? (boleh lebih dari satu)',type:'multi',req:1,full:1,asp:'S1',excl:['Tinggal sendiri'],
+    opts:['Suami / istri','Anak','Ayah','Ibu','Mertua','Kakak / adik','Kakek / nenek','Kerabat lain','Teman (kos / kontrakan)','Tinggal sendiri']},
+   {id:'anak_ke',label:'Anda anak ke berapa?',type:'chips',req:1,full:1,asp:'S1',opts:['1','2','3','4','5','6','7 atau lebih']},
+   {id:'saudara',label:'Dari berapa bersaudara (termasuk Anda)?',type:'chips',req:1,full:1,asp:'S1',opts:['Anak tunggal','2','3','4','5','6','7 atau lebih']},
+   {id:'nikah',label:'Status pernikahan',type:'chips',req:1,full:1,asp:'S1',opts:['Belum menikah','Menikah','Cerai hidup','Cerai mati']},
+   {id:'jml_anak',label:'Jumlah anak',type:'chips',req:1,full:1,asp:'S1',opts:['Belum punya anak','1','2','3','4 atau lebih'],show:a=>!!a.nikah&&a.nikah!=='Belum menikah'},
+   {id:'usia_anak',label:'Usia anak-anak Anda',type:'text',req:1,full:1,asp:'S1',ph:'mis. 9 tahun, 5 tahun, 8 bulan',show:a=>!!a.jml_anak&&a.jml_anak!=='Belum punya anak'&&!!a.nikah&&a.nikah!=='Belum menikah'},
+   {id:'duk_keluarga',label:'Seberapa besar dukungan keluarga / pasangan untuk persiapan KLHN Anda?',type:'scale',max:5,ends:['Kurang mendukung','Sangat mendukung'],req:1,full:1,asp:'S1'},
+   {id:'atasan_sikap',label:'Bagaimana atasan Anda menanggapi keikutsertaan Anda?',type:'chips',req:1,full:1,asp:'S1',sc:[3,2,1,0],
+    opts:['Sangat mendorong dan memberi waktu latihan','Mendukung, tapi target kerja tetap jalan','Biasa saja','Kurang suka / cenderung menghambat']},
+   {id:'curhat',label:'Saat sedang sedih atau tertekan, Anda paling sering bercerita kepada…',type:'chips',req:1,full:1,asp:'S1',opts:['Pasangan','Keluarga','Sahabat','Rekan kerja','Atasan','Media sosial','Saya simpan sendiri']},
+   {id:'partner',label:'Satu orang yang paling bisa menjadi teman latihan Anda (nama & perannya)',type:'text',req:1,full:1,asp:'S1',ph:'Tulis "belum ada" bila belum ada'}
+  ]},
+ {key:'kisah',title:'Kisah Hidup Anda',short:'Refleksi diri',mnt:7,badge:'Si Pencerita',
+  intro:'Bagian refleksi. Jawaban Anda hanya dibaca tim psikolog asesor, tidak dibagikan ke dealer maupun kepala cabang. Sebagian dipakai untuk seleksi dan akan kita obrolkan lagi saat interview. Bila ada yang belum ingin Anda ceritakan, ketuk tombol "Belum ingin cerita". Itu juga jawaban yang kami hargai.',
+  trust:'🔒 Jawaban jujur maupun "belum ingin cerita" tidak otomatis mengurangi nilai. Yang kami hargai justru keterbukaan Anda.',
+  fields:[
+   {id:'masa_sulit',label:'Masa tersulit dalam hidup Anda, dan apa yang membuat Anda bisa bertahan',type:'textarea',req:1,full:1,minc:20,skip:1,asp:'S2',hint:SHORT,
+    why:'Self Acceptance: cara peserta memaknai masa sulit dan cara bertahannya. Disaring psikolog ≤24 jam (Protokol Keselamatan).'},
+   {id:'damai',label:'Saat mengingat masa tersulit itu sekarang, rasanya…',type:'chips',req:1,full:1,asp:'S2',
+    opts:['🌤️ Sudah damai, justru jadi pelajaran','🌥️ Kadang masih terasa, tapi tidak mengganggu','🌧️ Masih berat dan kadang mengganggu pekerjaan','🔒 Belum ingin membahasnya']},
+   {id:'konflik',label:'Ceritakan perselisihan paling berat dengan atasan atau rekan kerja dalam 12 bulan terakhir. Bila tidak ada, ceritakan perbedaan pendapat yang paling berkesan.',type:'textarea',req:1,full:1,minc:30,skip:1,asp:'G',mission:1,tag:'Misi · Cerita badai',hint:SHORT,
+    why:'Cerita versi 1 (tulisan). Dibandingkan dengan versi interview: tokoh, urutan, dan hasilnya.'},
+   {id:'konflik_sebab',label:'Menurut Anda, penyebab utama perselisihan itu…',type:'chips',req:1,full:1,asp:'G',show:a=>konflikAda(a),opts:['Diri saya sendiri','Orang lain','Keadaan / sistem','Gabungan semuanya','Belum ingin cerita']},
+   {id:'konflik_peran',label:'Dalam cerita itu, peran Anda paling mirip…',type:'chips',req:1,full:1,asp:'G',show:a=>konflikAda(a),opts:['Yang memulai','Yang dirugikan','Penengah','Penyelamat situasi','Ikut terseret','Belum ingin cerita']},
+   {id:'versi_lain',label:'Kalau orang yang berselisih dengan Anda itu yang bercerita, kira-kira seperti apa ceritanya?',type:'textarea',req:1,full:1,minc:20,skip:1,asp:'G',show:a=>konflikAda(a),hint:SHORT,
+    why:'Kemampuan melihat dari sisi orang lain. Versi yang hanya menyalahkan pihak lain dicatat.'},
+   {id:'sesal',label:'Kalau kejadian itu terulang, satu hal apa yang akan Anda lakukan dengan cara berbeda?',type:'textarea',req:1,full:1,minc:5,skip:1,asp:'G',show:a=>konflikAda(a),why:'Pengakuan kontribusi diri.'},
+   {id:'riwayat',label:'Dalam 2 tahun terakhir, mana yang pernah Anda alami? (boleh lebih dari satu)',type:'multi',req:1,full:1,asp:'G',opts:RIWAYAT,excl:[RIWAYAT_NONE,RIWAYAT_SKIP],
+    why:'Riwayat mutasi, teguran, dan masalah yang sampai ke manajemen. "Tidak ingin menjawab" bukan indikator; diverifikasi lewat HR dengan persetujuan peserta.'},
+   {id:'riwayat_cerita',label:'Ceritakan singkat apa yang terjadi',type:'text',full:1,asp:'G',show:a=>Array.isArray(a.riwayat)&&a.riwayat.some(x=>/masalah|teguran tertulis/i.test(x))}
+  ]},
+ {key:'logika',title:'Ruang Logika',short:'Logika & pilihan cepat',mnt:5,badge:'Si Tajam',
+  intro:'Bagian terakhir, hampir semuanya tinggal diketuk. Sebagian soal punya jawaban logis, sebagian tidak ada benar-salahnya. Jawab dengan cepat dan jujur, tidak perlu lama berpikir.',
+  fields:[
+   {id:'c1',label:'Soal logika 1 dari 4',hint:'Pilih SATU kesimpulan yang paling masuk akal dari cerita di atas.',scene:'Di sebuah dealer, sales yang mejanya paling dekat dengan pintu paling sering mendapat konsumen yang datang langsung (walk-in). Bulan ini kepala cabang memindahkan meja Rina ke dekat pintu dan meja Sari ke belakang. Kesimpulan mana yang paling masuk akal?',
+    type:'chips',scen:1,req:1,full:1,asp:'G',key:['ok','bias','err','err'],
+    opts:['Rina kemungkinan mendapat lebih banyak konsumen walk-in bulan ini','Kepala cabang sedang menunjukkan bahwa ia lebih menyukai Rina daripada Sari','Jumlah konsumen walk-in tidak dipengaruhi letak meja','Sari akan mendapat konsumen lebih banyak bulan ini'],
+    why:'Tampil sebagai soal logika, tetapi opsi bias membaca niat buruk/merasa dirugikan (adaptasi Conditional Reasoning Test, James 1998).'},
+   {id:'c2',label:'Soal logika 2 dari 4',hint:'Pilih SATU kesimpulan yang paling masuk akal dari cerita di atas.',scene:'Instruktur memberi catatan perbaikan kepada 5 peserta. Peserta yang paling banyak mendapat catatan adalah yang tampil paling lama. Kesimpulan yang paling masuk akal?',
+    type:'chips',scen:1,req:1,full:1,asp:'G',key:['err','ok','bias','err'],
+    opts:['Peserta yang tampil singkat pasti tidak punya kekurangan','Makin lama tampil, makin banyak bagian yang bisa diberi catatan','Instruktur cenderung mencari-cari kesalahan peserta tertentu','Catatan instruktur tidak ada hubungannya dengan lama tampil']},
+   {id:'c3',label:'Soal logika 3 dari 4',hint:'Pilih SATU kesimpulan yang paling masuk akal dari cerita di atas.',scene:'Tim yang anggotanya saling membantu biasanya lebih cepat mencapai target. Di tim A, Dodi jarang membantu rekan dan sering terlambat. Bulan ini tim A tidak mencapai target. Kesimpulan yang paling masuk akal?',
+    type:'chips',scen:1,req:1,full:1,asp:'G',key:['err','bias','ok','err'],
+    opts:['Saling membantu tidak berpengaruh pada target','Tim A gagal karena Dodi memang tipe orang yang merusak tim','Kurangnya saling membantu bisa menjadi salah satu penyebab target tidak tercapai','Tim A pasti mencapai target bulan depan']},
+   {id:'c4',label:'Soal logika 4 dari 4',hint:'Pilih SATU kesimpulan yang paling masuk akal dari cerita di atas.',scene:'Semua anggota klub Garuda memakai helm merah. Doni tidak memakai helm merah. Kesimpulan yang paling masuk akal?',
+    type:'chips',scen:1,req:1,full:1,asp:'G',key:['err','ok','err','err'],
+    opts:['Doni anggota klub Garuda','Doni bukan anggota klub Garuda','Doni akan bergabung dengan klub Garuda','Helm merah tidak wajib di klub Garuda'],why:'Logika murni sebagai pengecek kesungguhan.'},
+   {id:'pair_int',label:'Ini atau itu? Ada 4 pasang pernyataan. Di setiap pasang, ketuk SATU yang lebih mirip dengan Anda.',hint:'Tidak harus 100% pas, pilih yang paling mendekati.',type:'pairs',req:1,full:1,asp:'G',items:PAIR_INT,
+    why:'Catatan gaya komunikasi (langsung vs lewat pihak ketiga). Bukan indikator: ewuh pakewuh adalah norma yang wajar. Bahan obrolan interview saja.'},
+   {id:'adu',label:'Situasi: pesan dari sesama peserta',scene:'Malam sebelum try out, sesama peserta mengirim pesan pribadi: "Saya dengar instruktur bilang presentasi Anda paling lemah. Hati-hati dengan si X, dia yang cerita." Apa yang paling mungkin Anda lakukan?',
+    type:'chips',scen:1,req:1,full:1,asp:'G',key:['mid','bad','ok','bad'],
+    opts:['Diam saja, tetapi mulai menjaga jarak dari X','Menceritakan pesan itu ke peserta lain supaya mereka juga waspada terhadap X','Besok bertanya langsung ke instruktur tentang catatan presentasi saya, tanpa membahas X','Membalas: "Terima kasih infonya, X memang suka begitu."'],
+    why:'Respons terhadap adu domba: memutus atau ikut menyebarkan.'},
+   {id:'lupa_langkah',label:'Di tengah tampil di depan juri, tiba-tiba Anda lupa satu langkah. Yang paling mungkin terjadi pada Anda?',type:'chips',req:1,full:1,asp:'3.1',tag:'Pilihan cepat · Gaya Juara',sc:[3,2,1,0],
+    opts:['Tarik napas, lanjut, lalu langkah yang terlewat saya sampaikan di akhir','Minta maaf ke juri, lalu mengulang dari awal','Pikiran sempat kosong beberapa detik, lalu pelan-pelan lanjut','Panik dan sulit melanjutkan'],
+    why:'Pemulihan setelah kesalahan saat dinilai (sport psychology: error recovery). Bahan latihan simulasi, bukan benar-salah.'},
+   {id:'tanda_tegang',label:'Saat tegang menjelang tampil, yang paling sering terjadi pada Anda (pilih paling banyak 2)',type:'multi',max:2,req:1,full:1,asp:'3.1',
+    opts:['Tangan dingin atau berkeringat','Jantung berdebar','Suara bergetar','Bicara jadi cepat','Sering ingin ke toilet','Sulit tidur malam sebelumnya','Justru makin semangat','Hampir tidak pernah tegang'],
+    why:'Profil ketegangan (arousal) untuk memilih teknik penenang yang cocok saat pembekalan.'},
+   {id:'penenang',label:'Yang paling ampuh menenangkan Anda sebelum tampil (pilih paling banyak 2)',type:'multi',max:2,req:1,full:1,asp:'3.1',
+    opts:['Berdoa','Tarik napas pelan dan dalam','Mendengarkan musik','Mengulang materi sekali lagi','Ngobrol atau bercanda dengan teman','Menyendiri sebentar','Membayangkan diri tampil lancar','Belum punya cara khusus'],
+    why:'Rutinitas pra-tampil yang sudah dimiliki; dikembangkan menjadi pre-performance routine.'},
+   {id:'dikritik',label:'Instruktur memberi kritik tajam tentang penampilan Anda di depan peserta lain. Reaksi pertama Anda yang paling jujur?',type:'chips',req:1,full:1,asp:'1.3',sc:[3,1,1,0],
+    opts:['Mencatat, lalu langsung mencoba memperbaiki','Diam, tetapi kepikiran sampai malam','Menjelaskan alasan saya melakukan itu','Merasa diperlakukan tidak adil'],
+    why:'Keterbukaan terhadap umpan balik (coachability). Bahan interview, bukan penentu.'},
+   {id:'cara_belajar',label:'Cara belajar yang paling cepat masuk untuk Anda (pilih paling banyak 2)',type:'multi',max:2,req:1,full:1,asp:'1.3',
+    opts:['Melihat contoh langsung atau video','Praktik berulang kali','Membaca materi atau catatan','Dijelaskan satu per satu oleh instruktur','Latihan berpasangan lalu saling menilai','Merekam diri sendiri lalu menonton ulang'],
+    why:'Gaya belajar untuk menyusun metode pembekalan.'},
+   {id:'tidur',label:'Rata-rata tidur Anda di hari kerja',type:'chips',req:1,full:1,asp:'1.3',opts:['Kurang dari 5 jam','5–6 jam','6–7 jam','Lebih dari 7 jam'],
+    why:'Kesiapan fisik untuk masa latihan dan hari penjurian.'},
+   {id:'jujur',label:'Kebiasaan kecil: pilih yang paling sesuai dengan Anda',type:'matrix',req:1,full:1,asp:'G',rows:JUJUR,cols:JUJUR_COLS,
+    why:'5 pernyataan "terlalu sempurna" + 3 pengalih. Mengakui 3 atau lebih = sedang memoles diri (indikator R4).'},
+   {id:'pesan_diri',label:'Satu kalimat penyemangat untuk diri Anda sendiri di hari penjurian KLHN nanti',type:'text',req:1,full:1,asp:'1.2',mission:'star',tag:'Misi · Kalimat penyemangat'},
+   {id:'setuju',label:'Saya menyatakan jawaban ini saya isi sendiri dan sesuai dengan keadaan saya yang sebenarnya.',type:'check',req:1,full:1,asp:'ID'}
+  ]}
+];
+const ALL_FIELDS=LEVELS.flatMap(l=>l.fields);
+
+
+/* ══════════ UTIL ══════════ */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
+const DRAFT_KEY='klhr26_bio_draft',CODE_KEY='klhr26_bio_kode',ROOM_KEY='klhr26_bio_room';
+let toastT;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),2600)}
+const ICON_CHECK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const ICON_LOCK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="4.5" y="11" width="15" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>';
+const lenOf=v=>String(v||'').trim().length;
+const shown=(f,a)=>!f.show||f.show(a);
+function isFilled(f,v){
+  if(f.type==='multi')return Array.isArray(v)&&v.length>0;
+  if(f.type==='rank')return Array.isArray(v)&&v.length>=f.k;
+  if(f.type==='grid')return Array.isArray(v)&&v.length>0;
+  if(f.type==='pairs')return !!v&&typeof v==='object'&&f.items.every(p=>v[p.id]);
+  if(f.type==='matrix')return !!v&&typeof v==='object'&&f.rows.every(r=>v[r.id]!=null);
+  if(f.type==='check')return v===true;
+  if(f.type==='tel')return String(v||'').replace(/\D/g,'').length>=10;
+  if(f.type==='photo')return okFoto(v)||v==='nanti';
+  if(f.skip&&/belum ingin cerita/i.test(String(v||'')))return true;
+  if(f.type==='textarea'&&f.minc&&f.req)return lenOf(v)>=f.minc;
+  return v!=null&&String(v).trim()!=='';
+}
+function age(d){if(!d)return '';const b=new Date(d);if(isNaN(b))return '';const n=new Date();let a=n.getFullYear()-b.getFullYear();if(n<new Date(n.getFullYear(),b.getMonth(),b.getDate()))a--;return a>0&&a<90?a:''}
+function initials(n){return String(n||'?').trim().split(/\s+/).slice(0,2).map(w=>w[0]).join('').toUpperCase()||'?'}
+const cntTxt=(f,v)=>{if(f.skip&&/belum ingin cerita/i.test(String(v||'')))return '✓ Dihargai, bisa dibahas nanti bila Anda siap';const n=lenOf(v);return n>=f.minc?'✓ Cukup ('+n+' huruf)':n+' / min. '+f.minc+' huruf'};
+
+/* kode hasil */
+function b64u(bytes){let s='';for(let i=0;i<bytes.length;i+=0x8000)s+=String.fromCharCode.apply(null,bytes.subarray(i,i+0x8000));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+function unb64u(str){str=str.replace(/-/g,'+').replace(/_/g,'/');while(str.length%4)str+='=';const bin=atob(str);const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u}
+const PUBKEY={"kty": "RSA", "n": "sKfmQNu-aXNjBWiGlPVGwWOPNaPuMrS_nTaaqKAxGegi77uHJTAE8WNGLvO7vd5HAhcuBVZktMQHgFAvCgeWqkTw1KdQgOKgFJZTO_EGfjGuDGNs-Hfps5gG4Hx97Y-HmtlJ6vdtDwVcjXVSnA6EDPOzHIIZZr43Gn6poslNWiKHPX-0w0N5Mdez3cFclPgdHgaadtDFlfK39ubShAV0dDW4hye6LXV0yfJKEbq2DY8jkorePRM6SxniP7-y3vhBxSwq0KUj1PTp9b6yCmOZ9oYcEZOeuUkXT7_ArcqsN1tYSriYM76BY1XbaXt26yi1tzX6GZtt58ZeHQ-9aDHaeQ", "e": "AQAB"};
+async function deflate(u8){return new Uint8Array(await new Response(new Blob([u8]).stream().pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer())}
+async function inflate(u8){return new Uint8Array(await new Response(new Blob([u8]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer())}
+/* KLHR2 = terenkripsi: hanya bisa dibuka file Ruang Fasilitator + kata sandi tim. KLHR1/0 = cadangan bila browser tidak mendukung enkripsi. */
+async function encodeCode(obj){let raw=new TextEncoder().encode(JSON.stringify(obj)),z=0;
+  try{if(window.CompressionStream){raw=await deflate(raw);z=1}}catch(e){}
+  try{if(window.crypto&&crypto.subtle){const sb=crypto.subtle;
+    const pk=await sb.importKey('jwk',Object.assign({alg:'RSA-OAEP-256',ext:true},PUBKEY),{name:'RSA-OAEP',hash:'SHA-256'},false,['encrypt']);
+    const ak=await sb.generateKey({name:'AES-GCM',length:256},true,['encrypt']),iv=crypto.getRandomValues(new Uint8Array(12));
+    const ct=new Uint8Array(await sb.encrypt({name:'AES-GCM',iv},ak,raw));
+    const wk=new Uint8Array(await sb.encrypt({name:'RSA-OAEP'},pk,await sb.exportKey('raw',ak)));
+    const out=new Uint8Array(1+wk.length+12+ct.length);out[0]=z;out.set(wk,1);out.set(iv,1+wk.length);out.set(ct,13+wk.length);
+    return 'KLHR2.'+b64u(out)}}catch(e){}
+  return (z?'KLHR1.':'KLHR0.')+b64u(raw)}
+const CODE_RE=/KLHR[012]\.[A-Za-z0-9_-]{20,}/g;
+
+let PRIV=null;
+async function decodeCode(code){code=code.trim();const m=/^KLHR([012])\.([A-Za-z0-9_-]+)$/.exec(code);if(!m)return null;
+  try{let bytes=unb64u(m[2]),z=m[1]==='1';
+    if(m[1]==='2'){if(!PRIV)return {needKey:1};const sb=crypto.subtle;z=bytes[0]===1;
+      const rk=await sb.decrypt({name:'RSA-OAEP'},PRIV,bytes.subarray(1,257));
+      const ak=await sb.importKey('raw',rk,'AES-GCM',false,['decrypt']);
+      bytes=new Uint8Array(await sb.decrypt({name:'AES-GCM',iv:bytes.subarray(257,269)},ak,bytes.subarray(269)))}
+    if(z)bytes=await inflate(bytes);
+    const o=JSON.parse(new TextDecoder().decode(bytes));return o&&o.a?o:null}catch(e){return null}}
+
+
+/* ══════════ STATE ══════════ */
+const draft=store.get(DRAFT_KEY,{a:{},lvl:0,max:0});
+const S={done:!!draft.done,a:draft.a||{},lvl:Math.min(draft.lvl||0,LEVELS.length-1),max:Math.min(draft.max||0,LEVELS.length-1),m:draft.m||{t0:Date.now(),lt:{},blur:0}};
+S.m.enter=Date.now();
+function tick(){const now=Date.now(),k=LEVELS[S.lvl].key;const dt=Math.min(now-(S.m.enter||now),30*60e3);S.m.lt[k]=(S.m.lt[k]||0)+dt;S.m.enter=now}
+document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('.ph-pick'))window._phPick=Date.now()},true);
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&!$('#vForm').hidden&&!(window._phPick&&Date.now()-window._phPick<90000)){S.m.blur=(S.m.blur||0)+1;const k=LEVELS[S.lvl].key;S.m.bl=S.m.bl||{};S.m.bl[k]=(S.m.bl[k]||0)+1;tick();saveDraft()}else S.m.enter=Date.now()});
+let saveT;
+function saveDraft(){clearTimeout(saveT);$('#saveTxt').textContent='Menyimpan…';
+  saveT=setTimeout(()=>{const ok=store.set(DRAFT_KEY,{a:S.a,lvl:S.lvl,max:S.max,done:S.done,m:S.m,ts:Date.now()});
+    const t=new Date().toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'});
+    $('#saveTxt').textContent=ok?('Tersimpan otomatis · '+t):'Draf tidak bisa disimpan di browser ini'},350)}
+function levelValid(i){return LEVELS[i].fields.every(f=>!f.req||!shown(f,S.a)||isFilled(f,S.a[f.id]))}
+
+/* ══════════ FOTO PESERTA ══════════
+   Prinsip: 2 tombol besar (Selfie / Galeri) memakai pemilih file bawaan HP (paling andal: jalan di Chrome, Safari,
+   browser bawaan WA, file lokal, laptop). Tanpa kamera live, tanpa izin kamera, tanpa unggah ke internet.
+   Otomatis: putar sesuai EXIF, potong 4:5 (wajah di tengah bila HP mendukung deteksi wajah), cerahkan bila gelap,
+   kompres. Foto langsung tersimpan; geser/zoom hanya opsional.
+   Hasil: foto kartu 360×450 (≤26 KB) masuk kode hasil; foto HD 1080×1350 disimpan di perangkat untuk dikirim bila diminta. */
+const FOTO={W:360,H:450,MAXB:26000,HDW:1080,HDH:1350,SRC:2400,R:1.25};
+const HD_KEY='klhr26_bio_foto_hd';
+const okFoto=v=>typeof v==='string'&&v.length<200000&&/^data:image\/(jpeg|webp|png);base64,[A-Za-z0-9+/=]+$/.test(v);
+const PH={src:null,crop:null,open:false,busy:false,q:[],from:'',face:false,err:''};
+const PH_GUIDE='<svg class="ph-guide" viewBox="0 0 80 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H80V100H0Z M20 40a20 26 0 1 0 40 0a20 26 0 1 0-40 0Z" fill="rgba(20,6,6,.38)" fill-rule="evenodd"/><ellipse cx="40" cy="40" rx="20" ry="26" fill="none" stroke="#fff" stroke-width=".7" stroke-dasharray="2.2 1.6"/><path d="M6 100C8 86 22 80 30 78M74 100C72 86 58 80 50 78" fill="none" stroke="#fff" stroke-width=".6" stroke-dasharray="2 1.6" opacity=".85"/></svg>';
+const PH_TIPS=[['☀️','Hadap cahaya'],['🧱','Latar polos'],['🙂','Wajah & bahu terlihat'],['🧢','Tanpa topi/masker/kacamata hitam'],['👔','Seragam kerja lebih keren']];
+
+async function phRead(file){
+  if(!file)throw new Error('kosong');
+  if(/heic|heif/i.test(file.type||'')||/\.hei[cf]$/i.test(file.name||'')){
+    // Safari iPhone otomatis mengubah HEIC ke JPEG; browser lain tidak bisa membacanya
+    try{const c=await phDecode(file);return c}catch(e){throw new Error('heic')}}
+  return phDecode(file);
+}
+async function phDecode(file){
+  let src,w,h;
+  try{src=await createImageBitmap(file,{imageOrientation:'from-image'});w=src.width;h=src.height}
+  catch(e){src=await new Promise((res,rej)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{res(im);setTimeout(()=>URL.revokeObjectURL(u),3000)};im.onerror=rej;im.src=u});w=src.naturalWidth;h=src.naturalHeight}
+  if(!w||!h)throw new Error('kosong');
+  const k=Math.min(1,FOTO.SRC/Math.max(w,h)),c=document.createElement('canvas');c.width=Math.round(w*k);c.height=Math.round(h*k);
+  const x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(src,0,0,c.width,c.height);return c;
+}
+function phRotate(){const s=PH.src,o=document.createElement('canvas');o.width=s.height;o.height=s.width;const x=o.getContext('2d');x.translate(o.width/2,o.height/2);x.rotate(Math.PI/2);x.drawImage(s,-s.width/2,-s.height/2);PH.src=o;phAutoCrop(false)}
+const phMaxW=()=>Math.min(PH.src.width,PH.src.height/FOTO.R);
+const phMinW=()=>Math.min(phMaxW(),Math.max(90,phMaxW()/5));
+function phClamp(){const c=PH.crop,s=PH.src;c.w=Math.max(phMinW(),Math.min(phMaxW(),c.w));const h=c.w*FOTO.R;
+  c.cx=Math.max(c.w/2,Math.min(s.width-c.w/2,c.cx));c.cy=Math.max(h/2,Math.min(s.height-h/2,c.cy))}
+async function phAutoCrop(tryFace){
+  const s=PH.src,W=s.width,H=s.height;PH.face=false;
+  // tebakan aman: potret → wajah biasanya di sepertiga atas-tengah
+  let w=Math.min(W*.92,H/FOTO.R*.92);PH.crop={cx:W/2,cy:(H>W?H*.08:H*.04)+w*FOTO.R/2,w};
+  if(tryFace&&'FaceDetector' in window){
+    try{const fs=await new window.FaceDetector({fastMode:true,maxDetectedFaces:3}).detect(s);
+      if(fs&&fs.length){const b=fs.map(f=>f.boundingBox).sort((p,q)=>q.width*q.height-p.width*p.height)[0];
+        const cw=b.width/0.44;PH.crop={cx:b.x+b.width/2,cy:b.y+b.height*0.42+cw*FOTO.R*0.02,w:cw};PH.face=true}}catch(e){}
+  }
+  phClamp();
+}
+/* render potongan → kanvas ukuran tujuan, dengan koreksi cahaya ringan */
+function phRender(ow,oh){
+  const s=PH.src,c=PH.crop,h=c.w*FOTO.R,o=document.createElement('canvas');o.width=ow;o.height=oh;
+  const x=o.getContext('2d',{willReadFrequently:true});x.imageSmoothingQuality='high';
+  x.drawImage(s,c.cx-c.w/2,c.cy-h/2,c.w,h,0,0,ow,oh);
+  const img=x.getImageData(0,0,ow,oh),d=img.data,st=phStats(img);
+  // rentang tonal 1%–99% diregangkan lembut + gamma bila wajah gelap
+  const lo=st.p1,hi=Math.max(st.p99,lo+40),g=st.c<.2?.5:st.c<.40?Math.max(.62,st.c/.47):st.c>.80?1.12:1;
+  const need=st.c<.38||st.p99<200||st.c>.82;
+  if(need&&(lo>6||hi<249||g!==1)){const L=new Uint8ClampedArray(256);
+    for(let i=0;i<256;i++){let v=(i-lo*.7)/((hi+(255-hi)*.3)-lo*.7);v=Math.max(0,Math.min(1,v));L[i]=Math.round(255*Math.pow(v,g))}
+    for(let i=0;i<d.length;i+=4){d[i]=L[d[i]];d[i+1]=L[d[i+1]];d[i+2]=L[d[i+2]]}x.putImageData(img,0,0)}
+  return {canvas:o,st};
+}
+function phStats(img){const {data:d,width:w,height:h}=img,H=new Uint32Array(256);let cs=0,cn=0,os=0,on=0,n=0;
+  for(let y=0;y<h;y+=2)for(let x=0;x<w;x+=2){const i=(y*w+x)*4,l=(.2126*d[i]+.7152*d[i+1]+.0722*d[i+2]);H[l|0]++;n++;
+    const fx=x/w-.5,fy=y/h-.4,e=(fx/.25)*(fx/.25)+(fy/.26)*(fy/.26);if(e<1){cs+=l;cn++}else if(fy<.1){os+=l;on++}}
+  let a=0,p1=0,p99=255;for(let i=0;i<256;i++){a+=H[i];if(a<n*.01)p1=i;if(a<n*.99)p99=i}
+  return {c:(cn?cs/cn:128)/255,o:(on?os/on:128)/255,p1,p99}}
+function phSharp(cv){const s=160,t=document.createElement('canvas');t.width=s;t.height=Math.round(s*FOTO.R);const x=t.getContext('2d',{willReadFrequently:true});
+  x.drawImage(cv,0,0,t.width,t.height);const {data:d,width:w,height:h}=x.getImageData(0,0,t.width,t.height),g=new Float32Array(w*h);
+  for(let i=0;i<w*h;i++)g[i]=.299*d[i*4]+.587*d[i*4+1]+.114*d[i*4+2];let m=0,m2=0,n=0;
+  for(let y=Math.round(h*.15);y<Math.round(h*.7);y++)for(let x2=Math.round(w*.2);x2<Math.round(w*.8);x2++){const i=y*w+x2,v=4*g[i]-g[i-1]-g[i+1]-g[i-w]-g[i+w];m+=v;m2+=v*v;n++}
+  m/=n;return m2/n-m*m}
+function phJpeg(cv,maxB){let q=.9,u='';for(let k=0;k<9;k++){u=cv.toDataURL('image/jpeg',q);if((u.length-23)*.75<=maxB)return u;q-=.07}return u}
+/* simpan: foto kartu (ke kode) + HD (di perangkat) + catatan kualitas */
+function phSave(){
+  if(!PH.src||!PH.crop)return;
+  const r=phRender(FOTO.W,FOTO.H),sharp=phSharp(r.canvas),srcW=Math.round(PH.crop.w),q=[];
+  if(r.st.c<.25)q.push(['w','Wajah agak gelap · sudah dicerahkan otomatis. Lebih bagus ulang sambil menghadap jendela/lampu.']);
+  else if(r.st.o-r.st.c>.30&&r.st.c<.42)q.push(['w','Cahaya dari belakang · lebih bagus menghadap cahaya.']);
+  else if(r.st.c>.88)q.push(['w','Terlalu terang/silau.']);else q.push(['','Cahaya pas']);
+  q.push(sharp<60?['w','Agak buram · tahan HP lebih stabil atau bersihkan lensa.']:['','Tajam']);
+  if(srcW<300)q.push(['w','Wajah kecil di foto asli · hasil bisa pecah. Lebih bagus foto lebih dekat.']);else q.push(['','Resolusi cukup']);
+  if(PH.face)q.push(['','Wajah terdeteksi & dipusatkan']);
+  PH.q=q;
+  S.a.foto=phJpeg(r.canvas,FOTO.MAXB);
+  S.a.foto_info=[PH.from,srcW+' px',...q.filter(x=>x[0]).map(x=>x[1].split(' · ')[0])].join(' · ');
+  try{const sw=Math.min(FOTO.HDW,srcW),hd=phRender(sw,Math.round(sw*FOTO.R)).canvas;localStorage.setItem(HD_KEY,phJpeg(hd,420000))}catch(e){}
+  saveDraft();renderXP();
+}
+async function phLoad(file,from){
+  PH.busy=true;PH.err='';phRefresh();
+  try{PH.src=await phRead(file);PH.from=from;await phAutoCrop(true);PH.open=true;phSave()}
+  catch(e){PH.src=null;PH.err=e&&e.message==='heic'?'Format foto HEIC belum terbaca di browser ini. Coba tombol "Selfie sekarang", pilih foto lain, atau lewati dulu dan kirim foto lewat WA.':'Foto tidak terbaca. Coba ambil ulang, pilih foto lain (JPG/PNG), atau lewati dulu dan kirim foto lewat WA.'}
+  PH.busy=false;phRefresh();
+  const w=document.querySelector('[data-wrap="foto"]');if(w){w.classList.remove('err');w.scrollIntoView({behavior:'smooth',block:'center'})}
+}
+function phRefresh(){const w=document.querySelector('[data-wrap="foto"]');if(!w)return;const f=ALL_FIELDS.find(x=>x.id==='foto');w.outerHTML=fieldHTML(f);phBind()}
+function phPickBtns(small){
+  return `<div class="ph-btns${small?' sm':''}"><label class="btn ${small?'btn-s':'btn-p'} ph-pick"><input type="file" accept="image/*" capture="user" data-photoin="kamera">🤳 ${small?'Coba selfie lagi':'Selfie sekarang'}</label><label class="btn btn-s ph-pick"><input type="file" accept="image/*" data-photoin="galeri">🖼️ ${small?'Coba dari galeri':'Pilih foto terbaik'}</label></div>`}
+function photoFieldHTML(f,cls,req,v){
+  const has=okFoto(v);let inner;
+  if(PH.busy)inner='<div class="ph-busy"><span class="spin"></span>Merapikan foto Anda…</div>';
+  else if(PH.open&&PH.src){
+    inner=`<div class="ph-edit"><div class="ph-stage" id="phStage"><canvas id="phCv"></canvas>${PH_GUIDE}</div>
+      <div class="ph-side"><b class="ph-ok">${ICON_CHECK} Foto sudah tersimpan</b><small>Ingin dirapikan? Geser foto dengan jari/mouse atau pakai zoom sampai wajah pas di dalam oval. Ini tidak wajib.</small>
+      <label class="ph-zoom"><span>Zoom</span><input type="range" id="phZ" min="0" max="100" step="1" aria-label="Zoom foto"></label>
+      <div class="ph-tools"><button type="button" class="btn btn-s btn-sm" data-photo="rot">⟳ Putar</button><button type="button" class="btn btn-s btn-sm" data-photo="auto">↺ Atur ulang</button></div>
+      <div class="ph-q" id="phQ">${PH.q.map(([c,t])=>`<span class="${c}">${c?'!':'✓'} ${esc(t)}</span>`).join('')}</div>
+      <div class="ph-tools"><button type="button" class="btn btn-ok btn-sm" data-photo="done">✓ Sudah pas</button>${phPickBtns(true)}</div></div></div>`}
+  else if(v==='nanti')inner=`<div class="ph-saved"><div class="ph-ex" aria-hidden="true"><span>📩</span></div><div class="ph-side"><b class="ph-ok" style="color:var(--warn)">Foto menyusul</b><small>Tidak masalah, biodata tetap bisa dilanjutkan. Setelah selesai, kirim <b>1 foto wajah</b> (selfie biasa) ke Asesor Khansa lewat WA (<a href="https://wa.me/6285840068229" target="_blank" rel="noopener"><b>0858 4006 8229</b></a>), bersama kode hasil Anda. Atau coba lagi sekarang:</small>${phPickBtns(true)}${PH.err?`<div class="ph-err">${esc(PH.err)}</div>`:''}</div></div>`;
+  else if(has)inner=`<div class="ph-saved"><img src="${v}" alt="Foto peserta" class="ph-big"><div class="ph-side"><b class="ph-ok">${ICON_CHECK} Foto tersimpan</b><small>Foto ini tampil di Kartu Calon Juara dan di daftar tim asesor. Mau mengganti? Pilih tombol di bawah.</small>${PH.src?'<button type="button" class="btn btn-s btn-sm" data-photo="edit">Atur posisi</button>':''}${phPickBtns(true)}</div></div>`;
+  else inner=`<div class="ph-empty"><div class="ph-ex" aria-hidden="true">${PH_GUIDE.replace('rgba(20,6,6,.38)','rgba(179,18,28,.10)').replace(/stroke="#fff"/g,'stroke="#D4161D"')}<span>🙂</span></div><div class="ph-side">
+     <div class="ph-tips">${PH_TIPS.map(t=>`<span>${t[0]} ${esc(t[1])}</span>`).join('')}</div>
+     ${phPickBtns(false)}<small>Foto dirapikan otomatis (dipotong, diterangkan, diperkecil) dan hanya tersimpan di kode hasil Anda, tidak diunggah ke internet. Di laptop, kedua tombol membuka pilihan file.</small>
+     ${PH.err?`<div class="ph-err">${esc(PH.err)}</div>`:''}
+     <button type="button" class="linkbtn ph-skip" data-photo="skip">Kamera atau galeri bermasalah? Lewati dulu, foto dikirim lewat WA nanti</button></div></div>`;
+  return `<div class="${cls}" data-wrap="${f.id}">${f.tag?`<span class="tag">${esc(f.tag)}</span>`:''}<span class="lbl">${esc(f.label)}${req}</span>${f.hint?`<span class="hint">${esc(f.hint)}</span>`:''}<div class="phx" id="phDrop">${inner}</div></div>`;
+}
+function phBind(){
+  const drop=document.getElementById('phDrop');
+  if(drop&&!drop.dataset.b){drop.dataset.b=1;
+    drop.addEventListener('dragover',e=>{e.preventDefault();drop.classList.add('over')});
+    drop.addEventListener('dragleave',()=>drop.classList.remove('over'));
+    drop.addEventListener('drop',e=>{e.preventDefault();drop.classList.remove('over');const f=e.dataTransfer.files&&e.dataTransfer.files[0];if(f)phLoad(f,'galeri')})}
+  const st=document.getElementById('phStage');if(!st||!PH.src)return;
+  const cv=document.getElementById('phCv'),zs=document.getElementById('phZ');
+  const fit=()=>{const W=st.clientWidth,d=Math.min(2,window.devicePixelRatio||1);cv.width=Math.round(W*d);cv.height=Math.round(W*FOTO.R*d)};
+  let raf=0;const draw=()=>{raf=0;const c=PH.crop,h=c.w*FOTO.R,x=cv.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(PH.src,c.cx-c.w/2,c.cy-h/2,c.w,h,0,0,cv.width,cv.height);
+    const mx=phMaxW(),mn=phMinW();zs.value=mx>mn?Math.round(Math.log(mx/c.w)/Math.log(mx/mn)*100):0};
+  const redraw=()=>{if(!raf)raf=requestAnimationFrame(draw)};
+  let tS;const later=()=>{clearTimeout(tS);tS=setTimeout(()=>{phSave();const q=document.getElementById('phQ');if(q)q.innerHTML=PH.q.map(([c,t])=>`<span class="${c}">${c?'!':'✓'} ${esc(t)}</span>`).join('')},250)};
+  fit();draw();
+  const pts=new Map();let last=null;
+  const gest=()=>{const a=[...pts.values()];if(!a.length)return null;return {n:a.length,x:a.reduce((t,p)=>t+p.x,0)/a.length,y:a.reduce((t,p)=>t+p.y,0)/a.length,d:a.length>1?Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y):0}};
+  const zoomBy=f=>{PH.crop.w*=f;phClamp()};
+  st.addEventListener('pointerdown',e=>{try{st.setPointerCapture(e.pointerId)}catch(_){}pts.set(e.pointerId,{x:e.clientX,y:e.clientY});last=gest()});
+  st.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});const g=gest();
+    if(last&&g&&g.n===last.n){const k=PH.crop.w/st.clientWidth;PH.crop.cx-=(g.x-last.x)*k;PH.crop.cy-=(g.y-last.y)*k;if(g.n>1&&last.d>0&&g.d>0)zoomBy(last.d/g.d);phClamp();redraw()}last=g});
+  const up=e=>{pts.delete(e.pointerId);last=gest();if(!pts.size)later()};st.addEventListener('pointerup',up);st.addEventListener('pointercancel',up);
+  st.addEventListener('wheel',e=>{e.preventDefault();zoomBy(Math.exp(e.deltaY*.001));redraw();later()},{passive:false});
+  zs.addEventListener('input',()=>{const mx=phMaxW(),mn=phMinW();PH.crop.w=mx*Math.pow(mn/mx,zs.value/100);phClamp();redraw();later()});
+}
+function phAction(a){
+  if(a==='rot'&&PH.src){phRotate();phSave();phRefresh()}
+  else if(a==='auto'&&PH.src){phAutoCrop(true).then(()=>{phSave();phRefresh()})}
+  else if(a==='done'){PH.open=false;phRefresh()}
+  else if(a==='edit'&&PH.src){PH.open=true;phRefresh()}
+  else if(a==='skip'){S.a.foto='nanti';S.a.foto_info='Foto menyusul lewat WA';PH.err='';PH.src=null;PH.open=false;saveDraft();renderXP();phRefresh();toast('Baik, foto bisa dikirim lewat WA nanti')}
+}
+function phHD(){try{const v=localStorage.getItem(HD_KEY);return okFotoHD(v)?v:null}catch(e){return null}}
+const okFotoHD=v=>typeof v==='string'&&/^data:image\/jpeg;base64,/.test(v);
+function phFileName(a){return ('Foto_KLHR26_'+(a.kategori||'')+'_'+(a.nama||'peserta')).replace(/[^A-Za-z0-9_\- ]+/g,'').trim().replace(/\s+/g,'_')+'.jpg'}
+function dataURLtoBlob(u){const [h,b]=u.split(',');const bin=atob(b),n=bin.length,a=new Uint8Array(n);for(let i=0;i<n;i++)a[i]=bin.charCodeAt(i);return new Blob([a],{type:h.slice(5,h.indexOf(';'))})}
+function downloadURL(u,name){const l=document.createElement('a');l.href=typeof u==='string'?u:URL.createObjectURL(u);l.download=name;document.body.appendChild(l);l.click();l.remove();if(typeof u!=='string')setTimeout(()=>URL.revokeObjectURL(l.href),3000)}
+async function phShareHD(){const u=phHD()||S.a.foto;if(!u){toast('Belum ada foto');return}
+  const file=new File([dataURLtoBlob(u)],phFileName(S.a),{type:'image/jpeg'});
+  try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'Foto KLHR 2026',text:'Foto HD '+(S.a.nama||'')});return}}catch(e){if(e&&e.name==='AbortError')return}
+  downloadURL(file,file.name);toast('Foto HD diunduh. Kirim lewat WA bila panitia meminta.')}
+
+/* ══════════ RENDER PESERTA ══════════ */
+function renderMap(){
+  $('#map').innerHTML='<div class="map-h">Peta Perjalanan</div>'+LEVELS.map((l,i)=>{const locked=i>S.max;
+    const cls=['lvl',i===S.lvl?'cur':'',(i<S.max)?'done':''].join(' ');const ic=locked?ICON_LOCK:(i<S.max?ICON_CHECK:String(i+1));
+    return `<button type="button" class="${cls}" data-go="${i}" ${locked?'disabled aria-disabled="true"':''}><span class="ic">${ic}</span><span class="lb"><b>${esc(l.title)}</b><small>${locked?'Terkunci':esc(l.short)+' · ±'+l.mnt+' mnt'}</small></span></button>`}).join('')
+   +'<div class="map-note">Jawaban tersimpan otomatis di perangkat ini. Batas pengisian: <b>'+DEADLINE+'</b>.</div>'}
+function renderXP(){const fs=ALL_FIELDS.filter(f=>f.type!=='check'&&f.req&&shown(f,S.a));const filled=fs.filter(f=>isFilled(f,S.a[f.id])).length;
+  const pct=Math.round(filled/fs.length*100);$('#xpFill').style.width=pct+'%';$('#xpNum').textContent=filled+' dari '+fs.length+' isian';$('#xpBadge').textContent='Pos '+(S.lvl+1)+' / '+LEVELS.length}
+function fieldHTML(f){
+  const v=S.a[f.id];const req=f.req?'<span class="req" aria-hidden="true">*</span>':'';
+  const hint=f.hint?`<span class="hint">${esc(f.hint)}</span>`:'';
+  const cls=['f',f.full?'full':'',f.scen?'scen':'',f.mission?('mission'+(f.mission==='star'?' star':'')):''].join(' ');
+  const tag=f.tag?`<span class="tag">${esc(f.tag)}</span>`:'';
+  const scene=f.scene?`<div class="scene">${esc(f.scene)}</div>`:'';
+  switch(f.type){
+    case 'text':case 'tel':case 'number':case 'date':
+      return `<div class="${cls}" data-wrap="${f.id}">${tag}<label for="f_${f.id}">${esc(f.label)}${req}</label>${hint}<input class="in" id="f_${f.id}" data-f="${f.id}" type="${f.type}" ${f.type==='number'?'inputmode="numeric" min="1990" max="2026"':''} placeholder="${esc(f.ph||'')}" value="${esc(v||'')}" autocomplete="off"></div>`;
+    case 'textarea':{const cnt=f.minc?`<span class="cnt ${lenOf(v)>=f.minc?'ok':''}" id="cnt_${f.id}">${esc(cntTxt(f,v))}</span>`:'';
+      return `<div class="${cls}" data-wrap="${f.id}">${tag}<label for="f_${f.id}">${esc(f.label)}${req}</label>${hint}<textarea class="in" id="f_${f.id}" data-f="${f.id}" maxlength="2000" placeholder="${esc(f.ph||'')}">${esc(v||'')}</textarea>${cnt}${f.skip?`<button type="button" class="skipbtn" data-skip="${f.id}">Lewati: belum ingin cerita</button>`:''}</div>`}
+    case 'photo':return photoFieldHTML(f,cls,req,v);
+    case 'chips':case 'multi':{const arr=f.type==='multi'?(Array.isArray(v)?v:[]):[v];const OPTS=typeof f.opts==='function'?f.opts(S.a):f.opts;
+      return `<div class="${cls}" data-wrap="${f.id}" role="group" aria-labelledby="l_${f.id}">${tag}<span class="lbl" id="l_${f.id}">${esc(f.scen?f.label:f.label)}${req}</span>${scene}${hint}${f.type==='multi'&&f.max?`<span class="hint">Pilih maksimal ${f.max}.</span>`:''}<div class="chips">${OPTS.map(o=>`<button type="button" class="chip ${arr.includes(o)?'on':''}" aria-pressed="${arr.includes(o)}" data-chip="${f.id}" data-val="${esc(o)}">${esc(o)}</button>`).join('')}</div></div>`}
+    case 'scale':{let b='';for(let i=1;i<=f.max;i++)b+=`<button type="button" class="sc ${Number(v)===i?'on':''}" aria-pressed="${Number(v)===i}" data-scale="${f.id}" data-val="${i}">${i}</button>`;
+      return `<div class="${cls}" data-wrap="${f.id}" role="group" aria-labelledby="l_${f.id}">${tag}<span class="lbl" id="l_${f.id}">${esc(f.label)}${req}</span>${hint}<div class="scale">${b}</div><div class="sc-ends" style="max-width:${f.max*46}px"><span>1 · ${esc(f.ends[0])}</span><span>${f.max} · ${esc(f.ends[1])}</span></div></div>`}
+    case 'check':return `<div class="${cls}" data-wrap="${f.id}">${f.note?`<p class="cnote">${esc(f.note)}</p>`:''}<label class="check"><input type="checkbox" id="f_${f.id}" data-f="${f.id}" ${v===true?'checked':''}><span>${esc(f.label)}${req}</span></label></div>`;
+    case 'pairs':{const o=(v&&typeof v==='object')?v:{};
+      const rows=f.items.map((p,ix)=>{const btn=(k,t)=>`<button type="button" class="pr-o${o[p.id]===k?' on':''}" aria-pressed="${o[p.id]===k}" data-pair="${f.id}" data-item="${p.id}" data-val="${k}">${esc(t)}</button>`;
+        return `<div class="pr" role="group" aria-label="Pasangan ${ix+1}"><span class="pr-n">Pasangan ${ix+1} dari ${f.items.length}</span>${btn('a',p.a)}<span class="pr-x">atau</span>${btn('b',p.b)}</div>`}).join('');
+      return `<div class="${cls}" data-wrap="${f.id}">${tag}<span class="lbl">${esc(f.label)}${req}</span>${hint}<div class="prs">${rows}</div></div>`}
+    case 'rank':{const arr=Array.isArray(v)?v:[];
+      return `<div class="${cls}" data-wrap="${f.id}">${tag}<span class="lbl">${esc(f.label)}${req}</span>${hint}<div class="rk">${f.items.map((it,ix)=>{const p=arr.indexOf(ix);
+        return `<button type="button" class="rk-o ${p>-1?'on':''}" aria-pressed="${p>-1}" data-rank="${f.id}" data-val="${ix}"><span class="no">${p>-1?p+1:''}</span><span>${esc(it.t)}</span></button>`}).join('')}</div></div>`}
+    case 'matrix':{const o=(v&&typeof v==='object')?v:{};
+      return `<div class="${cls}" data-wrap="${f.id}">${tag}<span class="lbl">${esc(f.label)}${req}</span>${hint}<div class="mx">${f.rows.map(r=>`<div class="mx-r ${o[r.id]!=null?'done':''}"><span class="mx-t">${esc(r.t)}</span><div class="mx-b">${f.cols.map((c,ci)=>`<button type="button" class="chip ${o[r.id]===ci?'on':''}" aria-pressed="${o[r.id]===ci}" data-mx="${f.id}" data-row="${r.id}" data-val="${ci}">${esc(c)}</button>`).join('')}</div></div>`).join('')}</div></div>`}
+    case 'grid':{const arr=Array.isArray(v)?v:[];
+      return `<div class="${cls}" data-wrap="${f.id}">${tag}<span class="lbl">${esc(f.label)}${req}</span>${hint}<div class="gd"><table><thead><tr><th></th>${SLOT.map(s=>`<th>${s}</th>`).join('')}</tr></thead><tbody>${HARI.map(h=>`<tr><th class="rh">${HARI_L[h]}</th>${SLOT.map(s=>{const k=h+'-'+s,on=arr.includes(k);return `<td><button type="button" class="${on?'on':''}" aria-pressed="${on}" aria-label="${HARI_L[h]} ${s}" data-grid="${f.id}" data-val="${k}">${on?'✓':''}</button></td>`}).join('')}</tr>`).join('')}</tbody></table></div><span class="hint">${arr.length} waktu dipilih</span></div>`}
+  }
+}
+function renderCard(){
+  const L=LEVELS[S.lvl],last=S.lvl===LEVELS.length-1;
+  const body=L.fields.filter(f=>shown(f,S.a)).map(fieldHTML).join('');
+  $('#card').innerHTML=`<div class="card-h"><span class="num">POS ${S.lvl+1}</span><div><h2>${esc(L.title)}</h2><p>${esc(L.intro)}</p></div></div>${L.trust?`<div class="trust">${esc(L.trust)}</div>`:''}
+   <div class="card-b">${body}</div>
+   <div class="card-f">${S.lvl>0?'<button type="button" class="btn btn-s" id="btnPrev">← Sebelumnya</button>':'<span class="foot-note"><span style="color:var(--brand)">*</span> wajib diisi</span>'}
+   <button type="submit" class="btn btn-p">${last?'Selesai & buat kode hasil':'Buka pos berikutnya →'}</button></div>`;
+  renderMap();renderXP();renderBanner();phBind();
+  const cur=document.querySelector('.lvl.cur');if(cur&&innerWidth<=860){$('#map').scrollLeft=cur.offsetLeft-16}
+}
+function goLevel(i){tick();S.lvl=i;renderCard();saveDraft();window.scrollTo({top:0,behavior:'smooth'})}
+const card=$('#card');
+function keepScroll(fn){const y=window.scrollY;fn();window.scrollTo(0,y)}
+function onField(t){if(!t.dataset.f)return;const f=ALL_FIELDS.find(x=>x.id===t.dataset.f);
+  S.a[f.id]=f.type==='check'?t.checked:t.value;
+  if(f.minc){const c=$('#cnt_'+f.id);if(c){c.textContent=cntTxt(f,t.value);c.classList.toggle('ok',lenOf(t.value)>=f.minc)}}
+  const w=t.closest('.f');if(w)w.classList.remove('err');renderXP();saveDraft()}
+card.addEventListener('input',e=>onField(e.target));
+card.addEventListener('change',e=>{if(e.target.type==='checkbox')onField(e.target);
+  if(e.target.dataset&&e.target.dataset.photoin){const f=e.target.files&&e.target.files[0];const from=e.target.dataset.photoin;e.target.value='';if(f)phLoad(f,from)}});
+card.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(b.id==='btnPrev'){goLevel(S.lvl-1);return}
+  if(d.photo){phAction(d.photo);return}
+  if(d.skip){S.a[d.skip]=SKIP_TXT;keepScroll(renderCard);saveDraft();return}
+  if(d.chip){const f=ALL_FIELDS.find(x=>x.id===d.chip);
+    if(f.type==='multi'){const arr=Array.isArray(S.a[f.id])?S.a[f.id].slice():[];const k=arr.indexOf(d.val);
+      if(k>-1)arr.splice(k,1);else if(f.excl&&f.excl.includes(d.val)){arr.length=0;arr.push(d.val)}else{for(const x of (f.excl||[])){const j=arr.indexOf(x);if(j>-1)arr.splice(j,1)}if(f.max&&arr.length>=f.max){toast('Maksimal '+f.max+' pilihan');return}arr.push(d.val)}S.a[f.id]=arr}
+    else{S.a[f.id]=S.a[f.id]===d.val?'':d.val;if(f.id==='kategori')S.a.jabatan=''}
+    keepScroll(renderCard);saveDraft();return}
+  if(d.scale){S.a[d.scale]=+d.val;keepScroll(renderCard);saveDraft();return}
+  if(d.pair){const o=Object.assign({},S.a[d.pair]||{});o[d.item]=d.val;S.a[d.pair]=o;keepScroll(renderCard);saveDraft();return}
+  if(d.mx){const o=Object.assign({},S.a[d.mx]||{});o[d.row]=+d.val;S.a[d.mx]=o;keepScroll(renderCard);saveDraft();return}
+  if(d.rank){const f=ALL_FIELDS.find(x=>x.id===d.rank);const arr=Array.isArray(S.a[f.id])?S.a[f.id].slice():[];const ix=+d.val,k=arr.indexOf(ix);
+    if(k>-1)arr.splice(k,1);else{if(arr.length>=f.k){toast('Sudah '+f.k+' pilihan. Ketuk salah satu untuk membatalkan.');return}arr.push(ix)}
+    S.a[f.id]=arr;keepScroll(renderCard);saveDraft();return}
+  if(d.grid){const arr=Array.isArray(S.a[d.grid])?S.a[d.grid].slice():[];const k=arr.indexOf(d.val);k>-1?arr.splice(k,1):arr.push(d.val);S.a[d.grid]=arr;keepScroll(renderCard);saveDraft();return}
+});
+$('#map').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b&&!b.disabled)goLevel(+b.dataset.go)});
+card.addEventListener('submit',async e=>{e.preventDefault();const L=LEVELS[S.lvl];
+  const miss=L.fields.filter(f=>f.req&&shown(f,S.a)&&!isFilled(f,S.a[f.id]));
+  document.querySelectorAll('.f.err').forEach(x=>x.classList.remove('err'));
+  if(miss.length){miss.forEach(f=>{const w=document.querySelector(`[data-wrap="${f.id}"]`);if(w)w.classList.add('err')});
+    const first=document.querySelector(`[data-wrap="${miss[0].id}"]`);if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+    const shortTxt=miss.find(f=>f.type==='textarea'&&f.minc&&lenOf(S.a[f.id])>0);
+    toast(shortTxt?'Ceritanya masih terlalu singkat, mohon ditambah sedikit lagi':(miss.length===1?'Satu isian wajib masih kosong':miss.length+' isian wajib masih kosong'));return}
+  if(S.lvl<LEVELS.length-1){const next=S.lvl+1,fresh=next>S.max;if(fresh)S.max=next;goLevel(next);
+    if(fresh)showUnlock(LEVELS[next-1].badge,'Pos '+(next+1)+': '+LEVELS[next].title+' terbuka')}
+  else{try{await finish()}catch(err){showInsecure()}}});
+function showInsecure(){toast('Browser ini belum bisa mengunci jawaban.');const c=$('#card');if(c.querySelector('.insec'))return;const d=document.createElement('div');d.className='ph-err insec';d.style.margin='0 28px 18px';d.innerHTML='Jawaban Anda aman tersimpan di HP ini, tetapi browser yang sedang dipakai belum bisa membuat kode terkunci. Buka file biodata ini di <b>Chrome</b> (Android) atau <b>Safari</b> (iPhone), lalu tekan tombol Selesai lagi.';c.appendChild(d)}
+function showUnlock(t,s){$('#unlockT').textContent='Lencana "'+t+'" didapat!';$('#unlockS').textContent=s;const u=$('#unlock');u.classList.add('show');setTimeout(()=>u.classList.remove('show'),1700)}
+
+/* selesai */
+const allValid=()=>LEVELS.every((l,i)=>levelValid(i));
+const savedCode=()=>{const c=store.get(CODE_KEY,null);return c&&typeof c.code==='string'&&/^KLHR[012]\./.test(c.code)?c:null};
+const fmtTime=ts=>new Date(ts).toLocaleString('id-ID',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+async function finish(quiet){tick();S.max=LEVELS.length-1;const ts=Date.now();
+  const code=await encodeCode({v:2,ts,a:S.a,m:{t0:S.m.t0,lt:S.m.lt,blur:S.m.blur||0,bl:S.m.bl||{}}});S.done=true;
+  store.set(DRAFT_KEY,{a:S.a,lvl:S.lvl,max:S.max,m:S.m,ts,done:true});
+  const ok=store.set(CODE_KEY,{code,ts,nama:S.a.nama||'',sig:JSON.stringify(S.a)});showDone(code,ts,ok,quiet)}
+function jcardHTML(a){const kata=String(a.tiga_kata||'').split(/[,;\/]+|\s+dan\s+/).map(s=>s.trim()).filter(Boolean).slice(0,4);
+  return `${okFoto(a.foto)?`<img class="jph" src="${a.foto}" alt="">`:''}<small>Kartu Calon Juara · ${esc(a.kategori||'')}</small><h3>${esc(a.panggilan||a.nama||'Calon Juara')}</h3>${a.pesan_diri?`<q>${esc(a.pesan_diri)}</q>`:''}<div class="jt">${kata.map(k=>`<span>${esc(k)}</span>`).join('')}</div>`}
+function showDone(code,ts,ok,quiet){$('#codeBox').value=code;$('#doneTitle').textContent='Terima kasih, '+(S.a.panggilan||S.a.nama||'Juara')+'! Peta perjalanan Anda sudah lengkap.';
+  $('#jcard').innerHTML=jcardHTML(S.a);
+  $('#doneBadges').innerHTML=LEVELS.map(l=>`<span class="bdg">${ICON_CHECK}${esc(l.badge)}</span>`).join('');
+  const n=$('#savedNote');n.className='savednote'+(ok?'':' bad');
+  n.innerHTML=ok?`${ICON_CHECK}<span>Kode tersimpan di perangkat ini · dibuat ${esc(fmtTime(ts))}</span>`:'<span>Browser ini tidak mengizinkan penyimpanan. Salin kode sekarang dan kirim ke panitia sebelum file ditutup.</span>';
+  const hd=$('#hdRow');if(hd){hd.hidden=!okFoto(S.a.foto)}
+  const sn=$('#savedNote');if(!/^KLHR2\./.test(code))sn.insertAdjacentHTML('beforeend','<span style="display:block;font-weight:500">Browser ini tidak mendukung penguncian, kode tetap sah. Kirim hanya lewat chat pribadi ke Asesor Khansa (WA 0858 4006 8229).</span>');
+  const fn=$('#fotoNanti');if(fn)fn.hidden=S.a.foto!=='nanti';
+  show('vDone');if(!quiet)confetti()}
+/* ── kirim kode: salin yang bisa dicek + cadangan bagikan/file ── */
+const WA_NO='6285840068229';
+function copySync(txt){let ok=false;const t=document.createElement('textarea');t.value=txt;t.setAttribute('aria-hidden','true');
+  t.style.cssText='position:fixed;top:0;left:-9999px;width:1px;height:1px;opacity:0;font-size:16px';t.contentEditable='true';t.readOnly=false;document.body.appendChild(t);
+  try{t.focus();t.select();const r=document.createRange();r.selectNodeContents(t);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);t.setSelectionRange(0,txt.length);ok=document.execCommand('copy')}catch(e){ok=false}
+  t.remove();try{getSelection().removeAllRanges()}catch(e){}return ok}
+async function copyAsync(txt){try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(txt);return true}}catch(e){}return false}
+function copyText(txt,box,okMsg){if(copySync(txt)){markCopied();toast(okMsg);return}copyAsync(txt).then(ok=>{if(ok){markCopied();toast(okMsg)}else manualCopy(false)})}
+function markCopied(){const c=$('#copyStat'),n=$('#codeBox').value.length;c.hidden=false;c.className='savednote';
+  c.innerHTML=ICON_CHECK+'<span>Kode tersalin ('+n.toLocaleString('id-ID')+' karakter) pukul '+new Date().toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'})+'. Di WhatsApp: tekan lama kolom pesan → Tempel → Kirim. Kalau yang tertempel kosong, kembali ke halaman ini dan pakai cara cadangan.</span>';
+  $('#sentRow').hidden=false}
+function waURL(full){const nm=((S.a&&S.a.nama)||'').trim();const head='Kode hasil Biodata KLHR 2026'+(nm?' - '+nm:'')+':\n';
+  return 'https://wa.me/'+WA_NO+'?text='+encodeURIComponent(full?head+$('#codeBox').value+'\n#SELESAI#':head)}
+function openWA(full){const l=document.createElement('a');l.href=waURL(full);l.target='_blank';l.rel='noopener';document.body.appendChild(l);l.click();l.remove();$('#sentRow').hidden=false}
+function manualCopy(withWA){const m=$('#cpModal'),bx=$('#cpBox');bx.value=$('#codeBox').value;m.hidden=false;$('#cpWA').hidden=!withWA;
+  setTimeout(()=>{try{bx.focus();bx.select();bx.setSelectionRange(0,bx.value.length)}catch(e){}},50);$('#sentRow').hidden=false}
+$('#cpClose').onclick=()=>{$('#cpModal').hidden=true};
+$('#cpWA').onclick=()=>{$('#cpModal').hidden=true;openWA()};
+$('#cpBox').addEventListener('focus',e=>e.target.select());
+$('#btnCopy').addEventListener('click',()=>{const box=$('#codeBox');copyText(box.value,box,'Kode tersalin. Tempel di chat pribadi WA Asesor Khansa (0858 4006 8229).')});
+$('#btnWA').addEventListener('click',()=>{const code=$('#codeBox').value;if(copySync(code))markCopied();
+  toast('Kode sudah ada di pesan WhatsApp. Cek ujungnya #SELESAI#, lalu tekan Kirim.');openWA(true)});
+function codeFileName(){return 'Kode_Biodata_KLHR2026_'+String((S.a&&S.a.nama)||'peserta').replace(/[^A-Za-z0-9]+/g,'_').replace(/^_|_$/g,'').slice(0,40)+'.txt'}
+if(navigator.share)$('#btnShare').hidden=false;
+$('#btnShare').addEventListener('click',async()=>{const code=$('#codeBox').value;
+  try{const f=new File([code],codeFileName(),{type:'text/plain'});
+    if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'Kode Biodata KLHR 2026',text:'Kode hasil Biodata KLHR 2026 untuk Asesor Khansa'})}
+    else await navigator.share({title:'Kode Biodata KLHR 2026',text:code});
+    $('#sentRow').hidden=false;toast('Pilih WhatsApp, lalu chat Asesor Khansa (0858 4006 8229).')}catch(e){if(e&&e.name!=='AbortError')toast('Bagikan tidak didukung. Pakai Simpan sebagai file.')}});
+$('#btnFile').addEventListener('click',()=>{const code=$('#codeBox').value;
+  try{const u=URL.createObjectURL(new Blob([code],{type:'text/plain'}));const l=document.createElement('a');l.href=u;l.download=codeFileName();document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
+    $('#sentRow').hidden=false;toast('File tersimpan di folder Download. Kirim file itu ke WA Asesor Khansa (ikon 📎 → Dokumen).')}catch(e){manualCopy(false)}});
+$('#btnSent').addEventListener('click',()=>{$('#wipeRow').hidden=false;$('#btnSent').textContent='✅ Terima kasih, tercatat terkirim';toast('Mantap! Kode Anda tetap tersimpan di sini sebagai cadangan.')});
+$('#btnHD').addEventListener('click',phShareHD);
+armDanger($('#btnWipe'),()=>{try{[DRAFT_KEY,CODE_KEY,HD_KEY].forEach(k=>localStorage.removeItem(k))}catch(e){}location.reload()});
+$('#codeBox').addEventListener('focus',e=>e.target.select());
+function armDanger(btn,fn){btn.onclick=()=>{if(btn.classList.contains('arm')){fn()}else{btn.classList.add('arm');const o=btn.textContent;btn.textContent='Yakin? Klik lagi';setTimeout(()=>{btn.classList.remove('arm');btn.textContent=o},3000)}}}
+armDanger($('#btnBack'),()=>{S.done=false;saveDraft();show('vForm');goLevel(0);toast('Kode lama Anda tetap tersimpan')});
+function renderBanner(){const c=savedCode(),b=$('#codeBanner');
+  if(c&&!S.done){const changed=c.sig&&c.sig!==JSON.stringify(S.a);b.className='codebanner';b.hidden=false;
+    b.innerHTML=`<span><b>Kode hasil Anda masih tersimpan</b> (dibuat ${esc(fmtTime(c.ts))}).${changed?' Jawaban Anda sudah berubah, jadi kode akan dibuat ulang dari jawaban terbaru.':''}</span><button type="button" class="btn btn-ok btn-sm" id="btnShowCode">Lihat kode hasil</button>`;
+    $('#btnShowCode').onclick=async()=>{const ch=c.sig&&c.sig!==JSON.stringify(S.a);if(!ch){S.done=true;saveDraft();showDone(c.code,c.ts,true,true);return}
+      if(allValid()){try{await finish(true);toast('Kode diperbarui sesuai jawaban terbaru')}catch(err){showInsecure()}return}
+      const i=LEVELS.findIndex((l,k)=>!levelValid(k));S.done=true;saveDraft();showDone(c.code,c.ts,true,true);toast('Ini kode lama. Ada isian wajib yang kosong di Pos '+(i+1)+'.')}}
+  else b.hidden=true;
+}
+function show(id){['vForm','vDone','vRoom','vList'].forEach(v=>{const el=$('#'+v);if(el)el.hidden=v!==id});window.scrollTo(0,0)}
+function confetti(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const c=$('#fx'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;const cols=['#D4161D','#FDF0E6','#1A1A1A','#F9C9A8','#FFFFFF'];
+  const P=Array.from({length:140},()=>({x:innerWidth/2,y:innerHeight*0.35,vx:(Math.random()-.5)*14,vy:Math.random()*-13-3,s:Math.random()*7+4,r:Math.random()*6,c:cols[Math.random()*cols.length|0]}));
+  let n=0;(function f(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.vy+=.38;p.x+=p.vx;p.y+=p.vy;p.r+=.15;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);x.restore()});if(++n<130)requestAnimationFrame(f);else x.clearRect(0,0,c.width,c.height)})()}
+
+
+/* ══════════ ANALISA ══════════ */
+const F=id=>ALL_FIELDS.find(f=>f.id===id);
+const pick=(a,id)=>{const f=F(id);return f&&Array.isArray(f.opts)?f.opts.indexOf(a[id]):-1};
+const scOf=(a,id)=>{const f=F(id),i=pick(a,id);return f&&f.sc&&i>-1?f.sc[i]:null};
+const keyOf=(a,id)=>{const f=F(id),i=pick(a,id);return f&&f.key&&i>-1?f.key[i]:null};
+const NOPE=/^\s*(-|tidak ada|nggak ada|gak ada|ga ada|tdk ada|belum ada|tidak|nothing|belum ingin cerita)\s*\.?\s*$/i;
+/* Tinjauan Relasi Tim: indikator biodata HANYA memicu pendalaman interview, tidak membatasi rekomendasi. */
+function gate(a){
+  const bias=['c1','c2','c3'].filter(id=>keyOf(a,id)==='bias').length;
+  const err=['c1','c2','c3','c4'].filter(id=>keyOf(a,id)==='err').length;
+  const pi=a.pair_int||{};const ind=PAIR_INT.filter(p=>pi[p.id]===p.ind).length;
+  const adu=keyOf(a,'adu');
+  const jv=a.jujur||{};const lie=JUJUR.filter(j=>j.lie&&jv[j.id]===0).length;
+  const sesal=String(a.sesal||'');const sesalKosong=lenOf(sesal)<6||NOPE.test(sesal);
+  const kp=a.konflik_sebab==='Orang lain'&&['Yang dirugikan','Penyelamat situasi'].includes(a.konflik_peran)&&sesalKosong;
+  const rw=Array.isArray(a.riwayat)?a.riwayat:[];
+  const riw=rw.some(x=>/karena ada masalah|Teguran tertulis|ditangani atasan/.test(x));
+  const items=[
+   {k:'R1',n:'Bias merasa dirugikan / membaca niat buruk',on:bias>=2,ev:bias+' dari 3 soal logika memilih opsi bias (batas: 2)'},
+   {k:'R2',n:'Ikut menyebarkan adu domba',on:adu==='bad',ev:'Pilihan: '+(a.adu||'—')+(adu==='mid'?' (menghindar: catatan saja)':'')},
+   {k:'R3',n:'Pola korban–penyelamat dalam cerita konflik',on:kp,ev:'Penyebab: '+(a.konflik_sebab||'—')+' · Peran: '+(a.konflik_peran||'—')+' · Penyesalan: '+(lenOf(sesal)?'“'+sesal.slice(0,80)+'”':'kosong')},
+   {k:'R4',n:'Keinginan tampil baik',on:lie>=3,ev:lie+'/5 pernyataan terlalu sempurna diakui (batas: 3). Dipakai untuk membaca laporan diri dengan hati-hati.'},
+   {k:'R5',n:'Riwayat masalah relasi/disiplin',on:riw,ev:rw.length?rw.join(' · '):'—'}
+  ];
+  const n=items.filter(i=>i.on).length;const st=n===0?'H':n<=2?'K':'M';
+  return {items,n,st,label:{H:'Aman',K:'Perlu pendalaman',M:'Prioritas pendalaman'}[st],valid:err<=1,err,ind,skipRiw:rw.includes(RIWAYAT_SKIP)}}
+function motiv(a){const c=scOf(a,'reaksi')??0,mu=scOf(a,'mundur')??0;
+  const r=Array.isArray(a.kompas)?a.kompas:[];const rai=r.reduce((s,ix,p)=>s+(3-p)*(KW[(KOMPAS[ix]||{}).k]||0),0);
+  const sendiri=a.siapa_ingin==='Saya sendiri';
+  const idx=Math.round(c/3*30+(rai+11)/22*40+mu/2*20+(sendiri?10:0));
+  return {idx,rai,label:idx>=70?'Kuat':idx>=45?'Sedang':'Lemah',top:r.map(ix=>(KOMPAS[ix]||{}).t).filter(Boolean)}}
+function stLvl(v){return v>=4?'Kuat':v==3?'Cukup':v?'Rentan':'—'}
+function support(a){const sk=scOf(a,'atasan_sikap');
+  const dealer=sk==null?'—':sk>=3?'Kuat':sk>=1?'Cukup':'Rentan';
+  const noPartner=NOPE.test(a.partner||'')||/belum ada/i.test(a.partner||'');const sendiri=a.curhat==='Saya simpan sendiri';
+  const circle=(noPartner&&sendiri)?'Rentan':(noPartner||sendiri)?'Cukup':'Kuat';
+  return {keluarga:stLvl(a.duk_keluarga),dealer,circle}}
+function selfAcc(a){return ['Sudah berdamai','Dalam proses','Belum berdamai','Belum ingin membahas'][pick(a,'damai')]||'—'}
+function bukti33(a){const s=scOf(a,'setia')??0;return s>=3?'Kuat':s>=2?'Sedang':'Lemah'}
+function crisis(a){const t=['masa_sulit','konflik','versi_lain','riwayat_cerita','lampu','buktikan','proj_rani','sesal','pesan_diri'].map(k=>String(a[k]||'')).join(' \n ')
+    .replace(/(tidak|tak|nggak|gak|pantang|jangan)\s+(mudah\s+)?putus asa/gi,'').replace(/(motor\w*|mesin\w*|hp|lampu|aki)\s+mati saja/gi,'').replace(/(nggak|gak|tidak) kuat lagi (mengangkat|membawa|menahan) (motor|barang|beban)/gi,'');
+  const m=t.match(CRISIS_RE);return {hit:!!m,kata:m?m[0]:'',berat:/Masih berat/.test(a.damai||'')}}
+function kelayakan(a){const L=[];if(a.rencana&&a.rencana!=='Tidak ada')L.push('Rencana pindah/berhenti: '+a.rencana);
+  if(a.hc3&&a.hc3!=='Sudah lengkap')L.push('HC3: '+a.hc3);
+  if(a.riwayat_klh==='Pernah sampai KLHN')L.push('Pernah KLHN: '+(a.riwayat_klhn||'—')+' (cek aturan peserta tahun sebelumnya di Juklak)');
+  if(a.status_kerja&&a.status_kerja!=='Tetap')L.push('Status kerja: '+a.status_kerja+' (cek syarat Juklak)');
+  if(a.lama_posisi==='< 1 tahun'||(a.kategori==='Pinjar / Dealer Head'&&a.lama_posisi==='1 sampai < 2 tahun'))L.push('Masa jabatan: '+a.lama_posisi);return L}
+function proses(o){const m=o.m||{};const lt=m.lt||{},bl=m.bl||{};const tot=Object.values(lt).reduce((s,x)=>s+x,0);
+  return {mnt:Math.round(tot/60000),lt:LEVELS.map(l=>[l.title,Math.round((lt[l.key]||0)/60000),bl[l.key]||0]),blur:m.blur||0,bl7:bl.logika||0,late:(o.ts||0)>DEADLINE_TS,
+    chars:ALL_FIELDS.filter(f=>f.type==='textarea').reduce((s,f)=>s+(/belum ingin cerita/i.test(String(o.a[f.id]||''))?0:lenOf(o.a[f.id])),0)}}
+const jab=a=>a.jabatan==='Lainnya'?(a.jabatan_lain||'Lainnya'):(a.jabatan||'');
+/* ══════════ ANALISA OTOMATIS UNTUK INTERVIEW ══════════
+   Indikasi biodata per aspek: KUAT / CUKUP / DIGALI. Ini hipotesis awal, bukan skor akhir:
+   skor 1–5 ditetapkan asesor setelah interview (lihat jangkar di Desain ANT). */
+const RX_BULAN=/\b(jan(uari)?|feb(ruari)?|mar(et)?|apr(il)?|mei|juni?|juli?|agu(stus)?|agt|sep(tember)?|okt(ober)?|nov(ember)?|des(ember)?)\b|\b20\d\d\b|minggu lalu|bulan lalu|kemarin|tahun lalu|lebaran/i;
+const RX_ORANG=/\b(bu|bapak|pak|ibu|mas|mbak|mba|kak|adik|dik|om|tante|bang|koh|cik)\b|\b[A-Z]\b\.?/;
+const RX_HASIL=/\d|%|naik|meningkat|bertambah|turun|berkurang|lebih cepat|berhasil|hasilnya|jadi\s/i;
+const RX_KELUARGA=/keluarga|anak|istri|suami|orang ?tua|ibu|bapak|ayah|almarhum|mertua|adik|kakak/i;
+const RX_PEMBUKTIAN=/membuktikan|buktikan|mampu|layak|berkembang|lebih baik|terbaik|naik kelas/i;
+const RX_SOROT=/terkenal|viral|dikenal semua|dipuji|disorot|bangga di depan|pamer|hadiah|bonus|uang/i;
+const RX_RISIKO=/balas|mengalahkan (dia|mereka|si)|menunjukkan ke mereka|meremehkan saya|diremehkan|sakit hati|dendam/i;
+const RX_SAMARAN=/perfeksionis|terlalu (baik|jujur|rajin|teliti|peduli)|workaholic|tidak bisa diam|terlalu memikirkan orang/i;
+const IND={K:['KUAT','#2F7A55'],C:['CUKUP','#A35F00'],D:['DIGALI','#D4161D']};
+function analisa(a){
+  const m=motiv(a),g=gate(a),s=support(a),L=[];
+  const len=k=>lenOf(a[k]),txt=k=>String(a[k]||'');
+  const add=(asp,lv,bukti,hip,tanya)=>L.push({asp,lv,bukti,hip,tanya});
+  // 1.1
+  add('1.1 Motivasi',m.idx>=70?'K':m.idx>=45?'C':'D',
+    `Indeks ${m.idx}/100 (${m.label}). Reaksi: ${a.reaksi||'—'}. Bila boleh mundur: ${a.mundur||'—'}. Paling ingin menang: ${a.siapa_ingin||'—'}. Kompas: ${m.top.join(' › ')||'—'}.`,
+    m.idx>=70?'Ikut karena keinginan sendiri; tahan untuk 6 bulan pembekalan.':m.idx>=45?'Motivasi campuran: ada dorongan pribadi, tetapi ada unsur kewajiban atau imbalan.':'Motivasi tampak pinjaman/terpaksa. Risiko kendor di tengah pembekalan.',
+    ['Ceritakan saat pertama kali Anda tahu akan ikut KLHR. Apa yang Anda rasakan dan lakukan?','Apa yang sudah Anda kerjakan untuk persiapan, sebelum ada yang menyuruh?']);
+  // 1.2
+  const t12=txt('lampu')+' '+txt('buktikan');const kel=RX_KELUARGA.test(t12),bukti=RX_PEMBUKTIAN.test(t12),sor=RX_SOROT.test(t12),ris=RX_RISIKO.test(t12);
+  add('1.2 Need Terdalam',ris?'D':(kel||bukti)&&len('buktikan')>=40?'K':'C',
+    `Lampu ajaib: “${txt('lampu').slice(0,160)}”. Untuk siapa: “${txt('buktikan').slice(0,200)}”. Kalimat penyemangat: “${txt('pesan_diri')}”.`,
+    [kel&&'Need keluarga/afiliasi menonjol',bukti&&'need berprestasi/pembuktian diri',sor&&'ada unsur pengakuan/imbalan',ris&&'ADA nada pembuktian kepada orang yang meremehkan: cek apakah sehat atau dendam'].filter(Boolean).join('; ')||'Need belum tergambar jelas.',
+    ['Siapa orang yang paling ingin Anda bahagiakan lewat KLHN? Apa yang akan berubah bagi dia?','Kalimat penyemangat Anda, dari mana asalnya?']);
+  // 1.3
+  const slot=(a.kalender||[]).length,pa=a.pair_ach||{},hi=PAIR_ACH.filter(p=>pa[p.id]===p.hi).length;
+  const p13=(slot>=3&&slot<=10?1:0)+(hi>=2?1:0)+(len('skill_mandiri')>=25?1:0);
+  add('1.3 Semangat & Disiplin',p13===3?'K':p13===2?'C':'D',
+    `${slot} slot latihan (Jan–Jun)${slot>10?' — sangat banyak, cek realistis':''}${slot<3?' — sangat sedikit':''}. Pilihan target tinggi ${hi}/3. Skill mandiri: “${txt('skill_mandiri')}”. Saat dikritik instruktur: ${a.dikritik||'—'}. Cara belajar: ${(a.cara_belajar||[]).join(', ')||'—'}. Tidur ${a.tidur||'—'}.`,
+    p13===3?'Ada rencana konkret dan kebiasaan belajar mandiri.':'Rencana atau kebiasaan latihan belum terbukti; perlu bukti nyata.',
+    ['Tunjukkan bukti latihan mandiri Anda (rekaman, catatan, hasil). Seberapa sering?','Slot latihan yang Anda pilih: apa yang biasanya Anda lakukan di jam itu sekarang?',(scOf(a,'dikritik')??3)<3?'Ceritakan kritik paling tajam yang pernah Anda terima. Apa yang Anda lakukan sesudahnya?':'Kritik apa yang paling membantu Anda berkembang tahun ini?']);
+  // 2.1
+  const ken=txt('kenangan');const d21=(RX_BULAN.test(ken)?1:0)+(RX_ORANG.test(ken)?1:0)+(ken.length>=150?1:0)+(len('hal_kecil')>=20?1:0);
+  add('2.1 Orientasi Melayani',d21>=4?'K':d21>=2?'C':'D',
+    `Kartu Kenangan (${ken.length} huruf; ${RX_BULAN.test(ken)?'ada waktu':'tanpa waktu'}, ${RX_ORANG.test(ken)?'ada tokoh':'tanpa tokoh'}): “${ken.slice(0,260)}${ken.length>260?'…':''}”. Di luar SOP: “${txt('hal_kecil')}”.`,
+    d21>=4?'Cerita detail dan bisa dicek: indikasi orientasi melayani yang nyata.':'Cerita masih umum; uji apakah ada pengalaman nyata di baliknya.',
+    ['Ceritakan lagi Kartu Kenangan Anda dari awal. (Bandingkan waktu, tokoh, urutan dengan versi tulisan.)','Apa yang membuat Anda melakukan "hal kecil" itu, padahal tidak wajib?']);
+  // 2.2
+  const sam=RX_SAMARAN.test(txt('kekurangan')),r4=g.items[3].on;
+  add('2.2 Autentisitas Emosional',sam||r4?'D':'C',
+    `Kekurangan: “${txt('kekurangan')}”${sam?' — terdengar seperti kelebihan yang disamarkan':''}. Tentang Rani: “${txt('proj_rani')}”. Indikator tampil baik (R4): ${r4?'menyala':'aman'}.`,
+    (sam||r4)?'Ada kecenderungan menampilkan diri terlalu baik. Nilai akhir bergantung pada konsistensi cerita di interview.':'Belum terlihat upaya memoles diri; autentisitas dinilai utama dari konsistensi cerita di interview.',
+    ['Berikan contoh nyata kapan kekurangan Anda merugikan pekerjaan.','Kapan terakhir Anda merasa seperti Rani? Apa yang Anda lakukan dengan perasaan itu?']);
+  // 2.3
+  add('2.3 Empati Pelanggan','C',`Konsumen paling menantang: ${(a.konsumen_sulit||[]).join(', ')||'—'}.`,
+    'Biodata tidak mengukur empati; nilai utama dari role play.',
+    ['Role play: '+((a.konsumen_sulit||[])[0]||'konsumen yang marah')+' (2–3 menit). Amati: membaca perasaan, respons personal, tidak defensif.']);
+  // 3.1
+  const so=scOf(a,'sorot')??0,lu=scOf(a,'lupa_langkah')??0;
+  add('3.1 Efikasi Diri',so>=3&&lu>=2?'K':so>=3||lu>=2?'C':'D',`Saat disorot juri: ${a.sorot||'—'}. Bila lupa langkah: ${a.lupa_langkah||'—'}. Tanda tegang: ${(a.tanda_tegang||[]).join(', ')||'—'}. Penenang: ${(a.penenang||[]).join(', ')||'—'}. Paling dikhawatirkan: ${a.khawatir||'—'}.`,
+    so>=3&&lu>=2?'Siap dinilai dan cepat pulih dari kesalahan; konfirmasi di interview.':so>=3||lu>=2?'Merasa cukup siap saat dinilai; konfirmasi lewat reaksi saat tes grafis (kejutan hujan) dan interview.':'Cemas saat dinilai; kandidat latihan simulasi penjurian.',
+    ['Ceritakan saat Anda harus tampil di depan penilai/atasan. Apa yang terjadi di kepala Anda?','Apa yang Anda lakukan bila di tengah presentasi tiba-tiba lupa materi?']);
+  // 3.2
+  const ini=txt('inisiatif'),hs=RX_HASIL.test(ini);const lead=isLead(a);
+  const p32=(len('inisiatif')>=60?1:0)+(hs?1:0);
+  add('3.2 Inisiatif',p32===2?'K':p32===1?'C':'D',
+    `Inisiatif: “${ini.slice(0,240)}”${hs?'':' — hasil belum disebut'}.`,
+    p32===2?'Ada inisiatif nyata dengan hasil.':'Inisiatif atau hasilnya belum jelas.',
+    ['Dari mana ide itu muncul? Siapa yang menyetujui, apa hambatannya, dan apa buktinya berhasil?','Apa inisiatif berikutnya yang ingin Anda coba?']);
+  // 3.3
+  const st=scOf(a,'setia')??0,ul=txt('ulasan').replace(/^["“”']+|["“”']+$/g,''),spes=ul.length>=40;
+  add('3.3 Personal Touch',st>=2&&spes?'K':st>=1||spes?'C':'D',
+    `Pujian diingat: “${ul}”${spes?'':' — umum/pendek'}. Dicari khusus: ${a.setia||'—'}. Tiga kata rekan: ${a.tiga_kata||'—'}. Media sosial: ${a.digital||'—'}. Motor listrik: ${a.ev||'—'}.`,
+    st>=2&&spes?'Ada ciri khas yang diingat orang.':'Ciri khas belum menonjol; cocokkan dengan data mystery shopping KLHR.',
+    ['Kenapa menurut Anda pelanggan/rekan itu mencari Anda, bukan orang lain?','Apa satu kebiasaan Anda yang tidak dimiliki rekan lain?']);
+  return L;
+}
+function narasi(a){const A=analisa(a),g=gate(a),s=support(a),c=crisis(a);
+  const kuat=A.filter(x=>x.lv==='K').map(x=>x.asp.replace(/^\d\.\d /,'')),gali=A.filter(x=>x.lv==='D').map(x=>x.asp.replace(/^\d\.\d /,''));
+  const nm=a.panggilan||a.nama||'Peserta';const sk=['masa_sulit','konflik','versi_lain','sesal'].filter(k=>/belum ingin cerita/i.test(String(a[k]||''))).length;
+  return `${nm} (${a.kategori||'—'}, ${jab(a)||'—'}, ${a.dealer||'—'}). Dari biodata, kekuatan yang tampak: ${kuat.length?kuat.join(', '):'belum ada yang menonjol'}. Area yang perlu digali di interview: ${gali.length?gali.join(', '):'tidak ada yang mendesak'}. Tinjauan Relasi Tim: ${g.label} (${g.n}/5 indikator)${g.n?'; indikator yang menyala wajib diverifikasi dan peserta diberi kesempatan menjelaskan':''}. Dukungan: keluarga ${s.keluarga}, atasan ${s.dealer}, lingkar dekat ${s.circle}. Self Acceptance: ${selfAcc(a)}.${sk?` Memilih "Belum ingin cerita" di ${sk} butir refleksi: bangun rasa aman dulu sebelum menggali.`:''}${c.hit?' PERHATIAN: ada kata kunci krisis, jalankan Protokol Keselamatan sebelum interview seleksi.':''}`}
+
+
+/* ══════════ RUANG ASESOR ══════════ */
+const ENC_PRIV={"salt": "NVY/qCexdHMFBNrNi3qnsA==", "iv": "DFHeI0axu3U8tNBy", "ct": "GLtdBnGZOtwkjE7MPchYKAQSanqDqFE6VGoa9NtdVqUxlnqmBUYuXxk2iaflYnw5krPuoKWd8wVMTjVRLPnl2+BJZ0va4hvrXDUBitEa2HjklwAdboYAXfW1nXxj3xclTIUKxn9aGkR/0nV6l16ROGE+8FDUPy1rTUOMazHjMLVyYFYysCM0lMD2NHLCY7t5Hh1OnnJ30tEP2CVHaPMWM2DlRiAaVzDk9Po52Fsm1/IoJyRL7QzvtxaDbnnfNv+dt2AuSEH8BQ2anwX++gbxArLRI23QeAhGu1X3RQOp4ZNgkKadfyDldUdSJkJvQUlJWnUhI8axG7vgYH0+xEr4pIKk1u6sxzgcFqTO9dysX+Q66DEiDLXhgWeKgV3DJYBqmEbKxplTWjiLFpyEePCCiPWEJMUhBQXZfrhaWasv3LG7JQQKphTakH7wN1yhZuRqdYzLtWfysn0EeFnALhZfLk5fPikPuMeB0N6nlozxVfTjXqc/HBkk6HK2csrzP8BblQqtuZEDgNwRTHX2m4yiyKEAfYVtELWS6hD8zmr3hymNKuS6w8H4o67jlQEAoZILrBDiErLr+ZpjjbsqocMV5Clv6nI9nIOIH8RGudDXvGxXJgbuTo+3hxAkeKHyp03N664ZycPpd3c1G4C1GUg2MMsRT8MFXvy8Vsxt6JMYJUIEMn5fuR9BY4l4gXmPR/wNRMbGw3SOdrkrJZnoNSc0U0dP3Hee6FTtQ71i+ar1rR9xeo6DxdVNsPB0p5q+0eyltKVPBDOTyVQKGAhFHJQNdSKcaRfst2rO19YploWLd6JvSSAwuoMP+jXm8hYCoM86FfpQny5E+6MIITdlX0Fcga9O6GRLdKRDsMunHFtazbzBqqniRCVgsUpagaQaHnIVkMCSoPVzDoVe9H84TmOa6fn7KuotPmOncq0b+YeF+Uc1d1GknHRSx3rolcj3MlCW48Es3PIsWn0Bgn+0WAZJD2UnNDL2Q2oNbIfxLy5WIOiSD4ktQiW1A8eOaeii+Us9X+7ALkMW1jlU44KZQfU2m/eDCeQO1zldIv+lxegiOzM4fOlnoti1fw30db+B9j6OcfdC7cyvRpR/w+hjnA/AmDL0UgOeZLJcuwAGxo+ulYZ6OOPHdTyonKRGb4p0NGAmfL17iU4jVn6K2JhCy7Kg55jufkI0OsreX87uw9AVfdQvOmUaKLFCkcQSFlpp82Q86kIAG549/O60ZIboxg8qejU8BMqzCEoFCJAQu6oVT7eO5PaD3fm6fVP1gXT4UIrUL1j/Gn/tvhgMzjJClVYtMBHD8EPqXyKF73CNOL/d8TUnOHZSSVVv51CHvsDyPN1Qth3u3Dnso8q0VroQWQZQ+3gwKDdjYBFF9kh76XhmhnCAbniwi+/0lTdMg+t/cehGM0LAvKM7dSp4K6v70KIhSNzEAchDqGQ1QRHT2sIG3uubCaDYNrViqhaxgYt0xJJJ5XvmQU8c4jmvRhFxWRgRGgAFr8Uq0rgZFvFNNU42JtOwPyL6QSIjMCaucARpCjRSUriLmitK9Mu2N9+HmzT95GvsDLDagQAXAx8GtSBSA1N6cEVC+4LJSaz1WaBzfbxtmvmKOm3NP0O+lsfywhD/kGqpsvm8nXJ4oBzBooGTRplKeg==", "it": 250000};
+let roomAuth=false;var IS_ROOM_FILE=false,roomView='list',roomSel=null,roomFilter='Semua',roomQ='';
+const roomData=()=>store.get(ROOM_KEY,[]);const saveRoom=d=>store.set(ROOM_KEY,d);
+function setHeader(room,t){$('#btnRoomBack').hidden=!room||IS_ROOM_FILE&&!$('#vRoom').hidden;$('#hTitle').textContent=room?(t||'Ruang Asesor'):'Peta Perjalanan Juara';$('#savePill').hidden=room}
+function leaveRoom(){history.replaceState(null,'',location.pathname+location.search);show(S.done&&$('#codeBox').value?'vDone':'vForm');setHeader(false)}
+$('#btnRoomBack').addEventListener('click',()=>{if(!$('#vList').hidden){show('vRoom');setHeader(true);renderRoom();return}leaveRoom()});
+const gtChip=g=>`<span class="gt ${g.st}">Relasi Tim: ${g.label} · ${g.n}/5</span>`;
+const avHTML=(a,big)=>okFoto(a.foto)?`<img class="av" src="${a.foto}" alt="Foto ${esc(a.nama||'')}" loading="lazy">`:`<span class="av">${esc(initials(a.panggilan||a.nama))}</span>`;
+const fromB64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function unlock(pw){const sb=crypto.subtle;
+  const base=await sb.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+  const k=await sb.deriveKey({name:'PBKDF2',salt:fromB64(ENC_PRIV.salt),iterations:ENC_PRIV.it,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+  const pk8=await sb.decrypt({name:'AES-GCM',iv:fromB64(ENC_PRIV.iv)},k,fromB64(ENC_PRIV.ct));
+  PRIV=await sb.importKey('pkcs8',pk8,{name:'RSA-OAEP',hash:'SHA-256'},false,['decrypt'])}
+function renderRoom(){const R=$('#room');
+  if(!roomAuth){R.innerHTML=`<form class="card gate" id="gate"><h2 style="font-size:24px">Ruang Asesor</h2><p style="margin:0;color:var(--muted)">Khusus Tim Asesor ANT KLHR 2026. Masukkan kata sandi tim untuk membuka dasbor dan membaca kode hasil peserta.</p><label class="f"><span class="lbl">Kata sandi</span><input class="in" type="password" id="pw" autocomplete="off"></label><button class="btn btn-p" type="submit">Buka</button></form>`;
+    $('#gate').addEventListener('submit',async e=>{e.preventDefault();const b=e.submitter||$('#gate button');b.disabled=true;b.textContent='Membuka…';
+      try{await unlock($('#pw').value.trim());roomAuth=true;renderRoom()}catch(err){toast('Kata sandi salah');$('#pw').value='';b.disabled=false;b.textContent='Buka'}});setTimeout(()=>$('#pw')&&$('#pw').focus(),60);return}
+  if(roomView==='detail'){renderDetail(R);return}
+  const D=roomData().map(e=>Object.assign(e,{g:gate(e.a)}));
+  const hay=e=>{const {foto,...r}=e.a;return JSON.stringify(r).toLowerCase()};
+  const list=D.filter(e=>(roomFilter==='Semua'||e.a.kategori===roomFilter)&&(!roomQ||hay(e).includes(roomQ.toLowerCase())));
+  const cnt=st=>D.filter(e=>e.g.st===st).length;const nCr=D.filter(e=>crisis(e.a).hit).length;
+  R.innerHTML=`<div class="dash-top"><div><h2>Biodata Peserta KLHR 2026</h2><p>${D.length} dari 51 peserta sudah masuk.</p></div>
+    <div class="row"><button class="btn btn-s btn-sm" id="bList" type="button">Daftar pertanyaan & panduan analisa</button><button class="btn btn-s btn-sm" id="bCsv" type="button">Unduh CSV</button><button class="btn btn-s btn-sm" id="bZip" type="button">Unduh semua foto (ZIP)</button><button class="btn btn-danger btn-sm" id="bClr" type="button">Hapus semua</button></div></div>
+   ${nCr?`<div class="crisis">⚠ ${nCr} peserta memuat kata kunci krisis. Jalankan Protokol Keselamatan hari ini (hubungi psikolog penanggung jawab). Lihat kartu bertanda merah.</div>`:''}
+   <div class="card import"><label class="lbl" for="imp" style="font-weight:700">Tempel kode hasil peserta</label><span class="hint" style="font-size:13px;color:var(--muted)">Boleh satu kode, banyak kode, atau seluruh isi chat WA. Kode <b style="font-family:var(--f-mono)">KLHR2.</b> (terenkripsi) maupun KLHR1. terbaca otomatis.</span><textarea class="in" id="imp" placeholder="KLHR2.xxxxxxxx…"></textarea><div class="row"><button class="btn btn-p btn-sm" id="bImp" type="button">Masukkan ke dasbor</button></div></div>
+   <div class="stats"><div class="stat"><b>${D.length}</b><small>Biodata masuk</small></div><div class="stat"><b>${cnt('H')}</b><small>Relasi: aman</small></div><div class="stat"><b>${cnt('K')}</b><small>Perlu pendalaman</small></div><div class="stat"><b>${cnt('M')}</b><small>Prioritas pendalaman</small></div><div class="stat"><b>${D.filter(e=>motiv(e.a).label==='Lemah').length}</b><small>Motivasi lemah</small></div></div>
+   <div class="filters">${['Semua',...KATEGORI].map(k=>`<button type="button" class="chip ${roomFilter===k?'on':''}" data-flt="${k}">${k}</button>`).join('')}<input class="in" id="q" placeholder="Cari nama, dealer, kata kunci…" value="${esc(roomQ)}"></div>
+   ${list.length?`<div class="plist">${list.map(e=>{const a=e.a,m=motiv(a),s=support(a),c=crisis(a),kl=kelayakan(a),p=proses(e);
+     return `<div class="card pc" tabindex="0" role="button" data-open="${esc(e.id)}"${c.hit?' style="border-color:var(--brand);border-width:2px"':''}><div class="pc-top">${avHTML(a)}<div style="min-width:0"><b>${esc(a.nama||'Tanpa nama')}</b><small>${esc(a.dealer||'')} · ${esc(a.kategori||'')}</small></div></div>
+      <div class="flags">${c.hit?'<span class="fl" style="background:var(--brand);color:#fff">⚠ Protokol Keselamatan</span>':''}${gtChip(e.g)}<span class="fl ${m.label==='Kuat'?'g':''}">Motivasi ${m.label} (${m.idx})</span>${kl.length?`<span class="fl">Kelayakan: ${kl.length} catatan</span>`:''}${s.dealer==='Rentan'?'<span class="fl">Dealer rentan</span>':''}${s.keluarga==='Rentan'?'<span class="fl">Keluarga rentan</span>':''}${['Belum berdamai','Belum ingin membahas'].includes(selfAcc(a))?'<span class="fl">SA: '+esc(selfAcc(a))+'</span>':''}${!e.g.valid?'<span class="fl">Soal logika: '+e.g.err+' salah</span>':''}${p.late?'<span class="fl">Lewat tenggat</span>':''}${okFoto(a.foto)?'':a.foto==='nanti'?'<span class="fl">📩 Foto menyusul (WA)</span>':'<span class="fl">Tanpa foto</span>'}</div></div>`}).join('')}</div>`
+     :`<div class="card empty"><b>${D.length?'Tidak ada yang cocok':'Belum ada biodata masuk'}</b><span>${D.length?'Ubah filter atau kata kunci.':'Tempel kode hasil peserta di kotak di atas.'}</span></div>`}`;
+  $('#bImp').onclick=importCodes;$('#bCsv').onclick=exportCSV;$('#bZip').onclick=exportZip;$('#bList').onclick=()=>{show('vList');setHeader(true,'Daftar Pertanyaan');renderList()};
+  armDanger($('#bClr'),()=>{saveRoom([]);renderRoom();toast('Semua data dihapus dari dasbor ini')});
+  R.querySelectorAll('[data-flt]').forEach(b=>b.onclick=()=>{roomFilter=b.dataset.flt;renderRoom()});
+  $('#q').oninput=e=>{roomQ=e.target.value;clearTimeout(window._qt);window._qt=setTimeout(()=>{renderRoom();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)},250)};
+  R.querySelectorAll('[data-open]').forEach(c=>{c.onclick=()=>{roomSel=c.dataset.open;roomView='detail';renderRoom();window.scrollTo(0,0)};c.onkeydown=e=>{if(e.key==='Enter')c.click()}})}
+const pkey=a=>((a.nama||'').trim().toLowerCase()+'|'+String(a.wa||'').replace(/\D/g,'').slice(-8));
+async function importCodes(){const codes=[...new Set($('#imp').value.match(CODE_RE)||[])];if(!codes.length){toast('Tidak ada kode KLHR yang terbaca');return}
+  const D=roomData();let add=0,upd=0,bad=0;
+  for(const c of codes){const o=await decodeCode(c);if(!o||o.needKey){bad++;continue}const key=pkey(o.a);
+    const i=D.findIndex(e=>pkey(e.a)===key);const entry={id:'p'+o.ts+'_'+Math.random().toString(36).slice(2,6),ts:o.ts,a:o.a,m:o.m||{}};
+    if(i>-1){if(o.ts>=D[i].ts){D[i]=entry;upd++}}else{D.push(entry);add++}}
+  D.sort((x,y)=>(x.a.kategori||'').localeCompare(y.a.kategori||'')||(x.a.nama||'').localeCompare(y.a.nama||''));
+  if(!saveRoom(D.map(({g,...r})=>r))){toast('Penyimpanan browser penuh. Unduh CSV dulu, lalu hapus sebagian data.');return}renderRoom();
+  toast([add&&add+' peserta baru',upd&&upd+' diperbarui',bad&&bad+' kode rusak/terpotong'].filter(Boolean).join(' · ')||'Kode sudah ada di dasbor')}
+function fmtVal(f,v){if(f.type==='photo')return okFoto(v)?'Ada (lihat foto di atas)':v==='nanti'?'📩 Menyusul lewat WA (cek chat admin)':null;
+  if(!isFilled(f,v)&&!(v!=null&&String(v).trim()))return null;
+  if(f.type==='multi')return v.join(', ');if(f.type==='check')return v?'Ya, setuju':null;if(f.type==='scale')return v+' / '+f.max;
+  if(f.type==='rank')return v.map((ix,p)=>(p+1)+'. '+((f.items[ix]||{}).t||'')+' ['+((f.items[ix]||{}).k||'')+']').join('\n');
+  if(f.type==='grid')return v.length+' slot: '+v.join(', ');
+  if(f.type==='pairs')return f.items.map(p=>'• '+(v[p.id]==='a'?p.a:v[p.id]==='b'?p.b:'—')+(p.hi&&v[p.id]?(v[p.id]===p.hi?'  [target tinggi]':''):'')+(p.ind&&v[p.id]===p.ind?'  [lewat pihak ketiga]':'')).join('\n');
+  if(f.type==='matrix')return f.rows.map(r=>'• '+r.t+(r.fake?' [FIKTIF]':'')+(r.lie?' [TERLALU SEMPURNA]':'')+': '+(v[r.id]!=null?f.cols[v[r.id]]:'—')).join('\n');
+  if(f.type==='date'){const d=new Date(v);return isNaN(d)?v:d.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'})+(age(v)?' ('+age(v)+' th)':'')}
+  if(f.key&&f.scen){const k=keyOf({[f.id]:v},f.id);return v+(k?'  ['+({ok:'wajar',bias:'BIAS',err:'salah logika',bad:'MEMPERLUAS KONFLIK',mid:'menghindar'}[k])+']':'')}
+  return String(v)}
+function meterRow(l,v){return `<div class="kv"><div><small>${esc(l)}</small>${v}</div></div>`}
+function renderDetail(R){const D=roomData();const e=D.find(x=>x.id===roomSel);if(!e){roomView='list';renderRoom();return}
+  const a=e.a,g=gate(a),m=motiv(a),s=support(a),p=proses(e),c=crisis(a),kl=kelayakan(a);
+  const q=t=>t?'“'+esc(String(t).slice(0,240))+(String(t).length>240?'…':'')+'”':'<span style="color:var(--muted)">—</span>';
+  const probes=[
+    `Minta peserta menceritakan lagi Kartu Kenangan-nya, lalu bandingkan kapan, siapa, dan urutannya dengan versi biodata.`,
+    konflikAda(a)?`Ulangi cerita konflik dari akhir ke awal, lalu tanyakan: “Bila ${esc(a.konflik_peran==='Yang dirugikan'?'orang yang merugikan Anda':'orang itu')} bercerita, apa versinya?”`:'Peserta belum ingin bercerita soal konflik: tawarkan dengan lembut, jangan dipaksa.',
+    ...g.items.filter(i=>i.on).map(i=>`Dalami ${i.k} (${esc(i.n)}): ${esc(i.ev)}`),
+    g.ind>=3?`Catatan gaya: ${g.ind}/4 pilihan lewat pihak ketiga. Tanyakan konteksnya (sungkan, budaya, atau menghindari konflik); bukan indikator.`:null,
+    m.label!=='Kuat'?`Motivasi ${m.label}: “Kalau besok boleh mundur, mengapa Anda memilih ‘${esc(a.mundur||'')}’?”`:null,
+    s.dealer==='Rentan'?`Dukungan dealer rentan: gali sikap atasan dan rencana koordinasi MPM.`:null,
+  ].filter(Boolean);
+  const secs=LEVELS.map((L,i)=>`<section class="card sec"><h3><span class="num">P${i+1}</span>${esc(L.title)}</h3><dl style="margin:0">${L.fields.map(f=>{if(!shown(f,a)&&a[f.id]==null)return '';
+     const v=fmtVal(f,a[f.id]);return `<div class="qa"><dt>${esc(f.scene||f.label)} <span class="pill-s">${esc(f.asp)}</span></dt><dd class="${v?'':'nil'}">${v?esc(v):'Tidak diisi'}</dd></div>`}).join('')}</dl></section>`).join('');
+  const A=analisa(a);
+  const anl=`<section class="card sec anl"><h3><span class="num">A</span>Analisa biodata untuk interview</h3><p class="narasi">${esc(narasi(a))}</p>
+   <div class="abs">${A.map(x=>`<div class="ab"><div class="ab-h"><b>${esc(x.asp)}</b><span class="ind" style="background:${IND[x.lv][1]}">${IND[x.lv][0]}</span><span class="sk pronly2">Skor setelah interview: ☐1 ☐2 ☐3 ☐4 ☐5</span></div>
+    <div class="ab-g"><div><small>Bukti dari biodata</small>${esc(x.bukti)}</div><div><small>Hipotesis</small>${esc(x.hip)}</div><div><small>Pertanyaan interview</small><ul>${x.tanya.map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div></div>
+    <div class="ab-n pronly2">Catatan interview:</div></div>`).join('')}</div>
+   <p class="small-m">Indikasi = hipotesis dari biodata saja (KUAT / CUKUP / DIGALI). Skor 1–5 per aspek ditetapkan asesor setelah interview, memakai jangkar di Desain ANT.</p></section>`;
+  R.innerHTML=`<div class="pr-head">${document.querySelector('.logos').outerHTML}<div><b>Laporan Biodata Individu · ANT KLHR 2026</b><small>RAHASIA · hanya untuk Tim Asesor · dicetak ${esc(new Date().toLocaleString('id-ID',{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit'}))}</small></div></div>
+   <div class="row noprint" style="justify-content:space-between"><button class="btn btn-s btn-sm" id="bBack" type="button">← Semua peserta</button><div class="row"><button class="btn btn-p btn-sm" id="bPrintDet" type="button">📄 Cetak laporan (PDF)</button><button class="btn btn-danger btn-sm" id="bDel" type="button">Hapus peserta ini</button></div></div>
+   ${c.hit?'<div class="crisis">⚠ Kata kunci: “'+esc(c.kata)+'”. Jawaban memuat kata kunci krisis. Jalankan Protokol Keselamatan hari ini: psikolog penanggung jawab menghubungi peserta secara pribadi. Jangan dibahas di interview seleksi.</div>':''}
+   <div class="card det-h">${okFoto(a.foto)?`<img src="${a.foto}" alt="Foto ${esc(a.nama||'')}" style="width:120px;aspect-ratio:4/5;object-fit:cover;border-radius:16px;box-shadow:var(--shadow)">`:avHTML(a)}<div style="flex:1;min-width:220px"><h2>${esc(a.nama||'Tanpa nama')}${a.panggilan?` <span style="color:var(--muted);font-weight:600;font-size:.7em">“${esc(a.panggilan)}”</span>`:''}</h2>
+    <div class="meta">${[a.kategori&&`<span class="kat">${esc(a.kategori)}</span>`,esc(jab(a)),esc(a.dealer||''),a.area&&'Area '+esc(a.area),a.jaringan&&esc(a.jaringan),age(a.tgl_lahir)&&age(a.tgl_lahir)+' tahun',a.wa&&'WA '+esc(a.wa)].filter(Boolean).join(' · ')}</div>
+    <div class="meta" style="margin-top:6px">${gtChip(g)} ${!g.valid?'<span class="fl">Soal logika: '+g.err+' salah, R1 dibaca hati-hati</span>':''} ${p.late?'<span class="fl">Masuk lewat tenggat</span>':''}</div>
+    ${okFoto(a.foto)?`<div class="meta" style="margin-top:6px">Foto: ${esc(a.foto_info||'—')} · <button type="button" class="linkbtn noprint" id="bFoto">Unduh foto</button></div>`:a.foto==='nanti'?'<div class="meta" style="margin-top:6px"><span class="fl">📩 Foto menyusul lewat WA</span></div>':''}</div></div>
+   ${kl.length?`<div class="probe"><h3>Catatan kelayakan KLHN (admin)</h3><ul>${kl.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}
+   ${anl}
+   <div class="hl"><div class="card"><h3>Tinjauan Relasi Tim (5 indikator, hanya pemicu pendalaman)</h3>${g.items.map(i=>`<div class="gi"><span class="d ${i.on?'on':''}"></span><div><b>${i.k} · ${esc(i.n)}</b><small>${esc(i.ev)}</small></div><span class="pill-s"${i.on?' style="background:var(--brand);color:#fff;border-color:var(--brand)"':''}>${i.on?'Menyala':'Aman'}</span></div>`).join('')}
+     <p style="margin:12px 0 0;font-size:13px;color:var(--muted)">0 Aman · 1–2 Perlu pendalaman · 3+ Prioritas pendalaman. Biodata tidak pernah membatasi rekomendasi sendirian: status "Risiko Terverifikasi" butuh minimal 2 sumber independen (interview + rating instruktur/atasan atau catatan SP resmi) dan kesepakatan 2 psikolog.${g.skipRiw?' Peserta memilih "Tidak ingin menjawab" pada riwayat: bukan indikator.':''}</p></div>
+    <div class="card"><h3>Catatan khusus</h3>
+     ${meterRow('Keluarga & tempat tinggal',esc(a.nikah||'—')+(a.jml_anak&&a.nikah!=='Belum menikah'?' · anak: '+esc(a.jml_anak)+(a.usia_anak&&a.jml_anak!=='Belum punya anak'?' ('+esc(a.usia_anak)+')':''):'')+' · anak ke-'+esc(a.anak_ke||'—')+' dari '+esc(a.saudara||'—')+' bersaudara<br>Tinggal bersama: '+esc((a.tinggal_bersama||[]).join(', ')||'—')+'<br><span style="color:var(--muted)">'+esc(a.alamat||'—')+'</span>')}
+     ${meterRow('Support keluarga',esc(s.keluarga)+' (skor '+(a.duk_keluarga||'—')+'/5)')}${meterRow('Support dealer / atasan',esc(s.dealer)+' · '+esc(a.atasan_sikap||'—'))}${meterRow('Support circle',esc(s.circle)+' · partner: '+esc(a.partner||'—')+' · curhat ke: '+esc(a.curhat||'—'))}
+     ${meterRow('Self Acceptance',esc(selfAcc(a))+(c.berat?' · <b style="color:var(--brand)">sapa lebih dulu</b>':'')+'<br><span style="color:var(--muted)">'+q(a.masa_sulit)+'</span>')}
+     ${meterRow('Proses pengisian',p.mnt+' menit · keluar halaman '+p.blur+'× (Pos 7: '+p.bl7+'×) · '+p.chars+' huruf esai'+(p.late?' · lewat tenggat':''))}</div></div>
+   <div class="hl"><div class="card"><h3>Kriteria 1 · Dorongan Berprestasi</h3>
+     ${meterRow('1.1 Indeks Motivasi Otonom',`<b>${m.label} (${m.idx}/100)</b> · reaksi: ${esc(a.reaksi||'')} · mundur: ${esc(a.mundur||'')} · paling ingin: ${esc(a.siapa_ingin||'')}<br><span style="color:var(--muted)">Kompas: ${esc(m.top.join(' › '))}</span>`)}
+     ${meterRow('1.2 Need terdalam',q(a.lampu)+'<br>'+q(a.buktikan))}
+     ${meterRow('1.3 Disiplin',`${(a.kalender||[]).length} slot latihan · skill mandiri: ${esc(a.skill_mandiri||'—')}<br><span style="color:var(--muted)">Dikritik: ${esc(a.dikritik||'—')} · belajar: ${esc((a.cara_belajar||[]).join(', ')||'—')} · tidur ${esc(a.tidur||'—')}</span>`)}</div>
+    <div class="card"><h3>Kriteria 2 & 3</h3>
+     ${meterRow('2.1 Kartu Kenangan',q(a.kenangan)+'<br><span style="color:var(--muted)">Hal kecil di luar SOP: '+esc(a.hal_kecil||'—')+'</span>')}
+     ${meterRow('2.2 Proyektif Rani · kekurangan',q(a.proj_rani)+'<br>Kekurangan: '+esc(a.kekurangan||'—'))}
+     ${meterRow('3.2 Inisiatif',q(a.inisiatif))}
+     ${meterRow('3.3 Personal touch · bukti '+bukti33(a),q(a.ulasan)+' · dicari khusus: '+esc(a.setia||'')+' · 3 kata: '+esc(a.tiga_kata||'')+'<br>Digital: '+esc(a.digital||'—')+' · EV: '+esc(a.ev||'—'))}
+     ${meterRow('3.1 Saat disorot juri',esc(a.sorot||'—')+' · bila lupa langkah: '+esc(a.lupa_langkah||'—')+' · paling khawatir: '+esc(a.khawatir||'—')+'<br><span style="color:var(--muted)">Tegang: '+esc((a.tanda_tegang||[]).join(', ')||'—')+' · penenang: '+esc((a.penenang||[]).join(', ')||'—')+'</span>')}</div></div>
+   <div class="probe"><h3>Bahan pendalaman untuk interview</h3><ul>${probes.map(x=>`<li>${x}</li>`).join('')}</ul></div>${secs}`;
+  $('#bBack').onclick=()=>{roomView='list';renderRoom()};
+  $('#bPrintDet').onclick=()=>{document.body.classList.add('pr-detail');setTimeout(()=>{try{window.print()}catch(e){toast('Cetak tidak tersedia di tampilan ini.')}setTimeout(()=>document.body.classList.remove('pr-detail'),800)},60)};
+  const bf=$('#bFoto');if(bf)bf.onclick=()=>downloadURL(dataURLtoBlob(a.foto),phFileName(a));
+  armDanger($('#bDel'),()=>{saveRoom(roomData().filter(x=>x.id!==e.id));roomView='list';renderRoom();toast('Peserta dihapus dari dasbor')})}
+function flatVal(f,v){if(v==null)return '';if(f.type==='photo')return okFoto(v)?'Ada':v==='nanti'?'Menyusul (WA)':'Tidak';
+  if(f.type==='rank')return (v||[]).map(ix=>(f.items[ix]||{}).t).join(' > ');
+  if(f.type==='pairs')return f.items.map(p=>(v[p.id]==='a'?p.a:v[p.id]==='b'?p.b:'')).join(' | ');
+  if(f.type==='matrix')return f.rows.map(r=>r.t+': '+(v[r.id]!=null?f.cols[v[r.id]]:'')).join(' | ');
+  if(Array.isArray(v))return v.join(', ');if(v===true)return 'Ya';return String(v)}
+function exportCSV(){const D=roomData();if(!D.length){toast('Belum ada data peserta');return}
+  const qv=s=>{s=String(s);if(/^[=+\-@]|^0\d{6,}$/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};
+  const head=['Waktu masuk','Lewat tenggat','Protokol Keselamatan','Relasi Tim','Indikator menyala','Gaya lewat pihak ketiga (x/4)','Soal logika salah','Motivasi (indeks)','Support keluarga','Support dealer','Support circle','Self Acceptance','Bukti 3.3','Catatan kelayakan','Menit pengisian','Keluar halaman','Keluar halaman Pos 7','Foto info',...ALL_FIELDS.map(f=>f.label.slice(0,80))];
+  const rows=D.map(e=>{const g=gate(e.a),m=motiv(e.a),s=support(e.a),p=proses(e);
+    return [new Date(e.ts).toLocaleString('id-ID'),p.late?'Ya':'',crisis(e.a).hit?'YA':'',g.label,g.items.filter(i=>i.on).map(i=>i.k).join(' '),g.ind,g.err,m.label+' ('+m.idx+')',s.keluarga,s.dealer,s.circle,selfAcc(e.a),bukti33(e.a),kelayakan(e.a).join(' | '),p.mnt,p.blur,p.bl7,e.a.foto_info||'',...ALL_FIELDS.map(f=>flatVal(f,e.a[f.id]))]});
+  const csv='\ufeff'+[head,...rows].map(r=>r.map(qv).join(';')).join('\r\n');
+  try{downloadURL(new Blob([csv],{type:'text/csv;charset=utf-8'}),'Biodata_Peserta_KLHR_2026.csv');toast('CSV diunduh')}
+  catch(err){toast('Unduhan diblokir. Buka file HTML-nya langsung di browser.')}}
+/* ZIP sederhana (tanpa kompresi) untuk foto semua peserta */
+const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(u){let c=0xFFFFFFFF;for(let i=0;i<u.length;i++)c=CRC[(c^u[i])&255]^(c>>>8);return (c^0xFFFFFFFF)>>>0}
+function makeZip(files){const enc=new TextEncoder(),parts=[],cen=[];let off=0;
+  for(const f of files){const nm=enc.encode(f.name),d=f.data,crc=crc32(d),h=new DataView(new ArrayBuffer(30));
+    h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,0x0800,true);h.setUint32(14,crc,true);h.setUint32(18,d.length,true);h.setUint32(22,d.length,true);h.setUint16(26,nm.length,true);
+    parts.push(new Uint8Array(h.buffer),nm,d);const c=new DataView(new ArrayBuffer(46));
+    c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint16(8,0x0800,true);c.setUint32(16,crc,true);c.setUint32(20,d.length,true);c.setUint32(24,d.length,true);c.setUint16(28,nm.length,true);c.setUint32(42,off,true);
+    cen.push(new Uint8Array(c.buffer),nm);off+=30+nm.length+d.length}
+  const csz=cen.reduce((s,x)=>s+x.length,0),e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,csz,true);e.setUint32(16,off,true);
+  return new Blob([...parts,...cen,new Uint8Array(e.buffer)],{type:'application/zip'})}
+async function exportZip(){const D=roomData().filter(e=>okFoto(e.a.foto));if(!D.length){toast('Belum ada foto');return}
+  const seen={};const files=D.map(e=>{let n=phFileName(e.a);if(seen[n])n=n.replace('.jpg','_'+(++seen[n])+'.jpg');else seen[n]=1;
+    return {name:n,data:new Uint8Array(atob(e.a.foto.split(',')[1]).split('').map(c=>c.charCodeAt(0)))}});
+  downloadURL(makeZip(files),'Foto_Peserta_KLHR_2026.zip');toast(files.length+' foto diunduh dalam ZIP')}
+
+/* ══════════ DAFTAR PERTANYAAN & PANDUAN ANALISA ══════════ */
+const TYPE_TXT={text:'Isian singkat',tel:'Isian nomor',number:'Isian angka',date:'Tanggal',textarea:'Esai singkat',chips:'Pilih satu',multi:'Pilih beberapa',scale:'Skala',check:'Centang persetujuan',pairs:'Ini atau itu',rank:'Urutkan 3 teratas',matrix:'Kuis per baris',grid:'Kalender slot',photo:'Foto (selfie/galeri)'};
+const KT={in:'intrinsik',id:'teridentifikasi',ij:'introjeksi',ex:'eksternal'};
+function optsTxt(f){
+  if(f.type==='chips'||f.type==='multi'){const O=typeof f.opts==='function'?[...new Set(Object.values(JABATAN).flat())]:f.opts;
+    return O.map((o,i)=>o+(f.key?' ['+({ok:'wajar',bias:'BIAS',err:'salah logika',bad:'memperluas konflik',mid:'menghindar'}[f.key[i]])+']':'')+(f.sc?' ['+f.sc[i]+']':'')).join(' · ')}
+  if(f.type==='scale')return '1 = '+f.ends[0]+' … '+f.max+' = '+f.ends[1];
+  if(f.type==='pairs')return f.items.map(p=>p.a+'  ATAU  '+p.b+(p.hi?' [tinggi: '+p.hi.toUpperCase()+']':'')+(p.ind?' [pihak ketiga: '+p.ind.toUpperCase()+']':'')).join(' · ');
+  if(f.type==='rank')return f.items.map(it=>it.t+' ['+KT[it.k]+']').join(' · ');
+  if(f.type==='matrix')return f.rows.map(r=>r.t+(r.fake?' [FIKTIF]':'')+(r.lie?' [LIE]':'')).join(' · ')+'  →  pilihan: '+f.cols.join(' / ');
+  if(f.type==='grid')return HARI.join(', ')+' × '+SLOT.join(', ');
+  if(f.type==='photo')return 'Selfie (kamera bawaan HP) atau galeri · dipotong 4:5 otomatis · 360×450 px di kode + HD 1080 px di perangkat';
+  if(f.minc)return 'min. '+f.minc+' huruf'+(f.skip?' · boleh "Belum ingin cerita"':'');
+  return '';
+}
+function renderList(){
+  const total=LEVELS.reduce((s,l)=>s+l.mnt,0);let no=0;
+  const gap=[
+   ['1.1 Motivasi','EPPS (sebagian)','Asal motivasi: mau sendiri atau terpaksa','Reaksi saat tahu ikut, Kompas Motivasi (urut 3), Uji mundur, Siapa paling ingin menang','Indeks Motivasi Otonom 0–100 = reaksi/3×30 + (RAI+11)/22×40 + mundur/2×20 + (diri sendiri ? 10 : 0). Kuat ≥70 · Sedang 45–69 · Lemah <45'],
+   ['1.2 Need Terdalam','EPPS','Isi need dan untuk siapa','Lampu ajaib, Untuk siapa, Magic word','Need sehat (pembuktian, keluarga, makna) vs berisiko (haus sorotan, balas dendam)'],
+   ['1.3 Semangat & Disiplin','EPPS, tes grafis Kertas 1','Bukti rencana dan kebiasaan nyata','Ini atau itu (3 pasang), Skill mandiri, Kalender Juara, Saat dikritik, Cara belajar, Tidur + data proses','Konkret atau tidak; jumlah slot latihan; tepat waktu (data proses tidak dijadikan skor)'],
+   ['2.1 Orientasi Melayani','EPPS (laporan diri)','Bukti perilaku','Kartu Kenangan, Hal kecil di luar SOP','Jumlah detail yang bisa dicek; diuji ulang di interview'],
+   ['2.2 Autentisitas Emosional','Tes grafis Kertas 3 (isi + grafologi)','Rawan pesona sesaat','Proyektif Rani, 3 kekurangan, cerita konflik','Konsisten di biodata dan interview; kekurangan diakui, bukan disamarkan'],
+   ['2.3 Empati Pelanggan','Role play interview (utama)','—','Konsumen tersulit (opsi untuk semua kategori)','Bahan role play'],
+   ['3.1 Efikasi Diri','Tes grafis Kertas 2 (kejutan hujan)','—','Emoji saat disorot juri, Bila lupa langkah, Tanda tegang, Penenang, Bagian paling dikhawatirkan','Pelengkap & bahan pembekalan'],
+   ['3.2 Inisiatif','Laporan diri','Bukti inisiatif nyata','Inisiatif tanpa disuruh (project 8 Steps dinilai di tes teknis)','Ada apa, kapan, dan hasilnya'],
+   ['3.3 Personal Touch & Diferensiasi','Tidak ada tes yang bisa','Seluruhnya','Pujian paling diingat, Dicari khusus, 3 kata, Digital presence, EV','Kekhasan pujian + seberapa sering dicari khusus; cocokkan mystery shopping KLHR'],
+   ['Tinjauan Relasi Tim','Interview, rating instruktur/atasan','Pemicu pendalaman','5 indikator di Pos 6–7','Lihat tabel Relasi Tim'],
+   ['Support Lingkungan','—','Belum diukur','Pos 5 Rumah & Tim','Kuat / Cukup / Rentan per unsur'],
+   ['Self Acceptance','Tes grafis Kertas 2 & 3','Status damai dengan diri','Masa tersulit dan cara bertahan, Rasa saat mengingatnya','Sudah berdamai / Dalam proses / Belum berdamai / Belum ingin membahas'],
+   ['Kelayakan KLHN','Juklak','Syarat administratif','Rencana pindah/berhenti, HC3, riwayat KLHN, masa jabatan','Catatan admin, bukan skor']
+  ];
+  const gt=[
+   ['R1','Bias merasa dirugikan / membaca niat buruk','Soal logika 1–3','Opsi BIAS dipilih di 2 dari 3 soal'],
+   ['R2','Ikut menyebarkan adu domba','Situasi pesan pribadi','Memilih opsi yang memperluas konflik ("menghindar" hanya catatan)'],
+   ['R3','Pola korban–penyelamat','Cerita badai + penyebab + peran + penyesalan','Penyebab "orang lain", peran "dirugikan/penyelamat", dan penyesalan kosong (<6 huruf)'],
+   ['R4','Keinginan tampil baik','Kebiasaan kecil (5 pernyataan terlalu sempurna + 3 pengalih)','3 dari 5. Fungsi utama: mengoreksi cara membaca laporan diri'],
+   ['R5','Riwayat masalah relasi/disiplin','Riwayat 2 tahun','Pindah karena masalah, SP/teguran tertulis, atau masalah ditangani atasan/owner. "Tidak ingin menjawab" BUKAN indikator']
+  ];
+  $('#dp').innerHTML=`<div class="row noprint" style="justify-content:space-between"><button class="btn btn-s btn-sm" type="button" id="bBackRoom">← Ruang Asesor</button><button class="btn btn-p btn-sm" type="button" id="bPrint">Cetak / simpan PDF</button></div>
+   <header style="display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap"><div style="flex:1;min-width:260px"><span class="eyebrow" style="color:var(--amber)">Asesmen Non Teknis KLHR 2026 · MPM Juara · Dokumen internal tim</span><h2>Biodata Peserta: Daftar Pertanyaan & Panduan Analisa</h2>
+    <p style="color:var(--muted);margin-top:6px">Versi 4 · 7 pos · ${ALL_FIELDS.length} butir (${ALL_FIELDS.filter(f=>f.show).length} muncul bersyarat) · ±${total} menit · tenggat ${DEADLINE}. Butir bertanda [LIE], [BIAS], dan angka skor tidak tampil di layar peserta.</p></div>${document.querySelector('.logos').outerHTML}</header>
+   <div class="box"><h3>Peran biodata dalam ANT</h3><p>Psikotes memotret <b>kecenderungan</b>. Biodata memotret tiga hal yang tidak bisa dipotret psikotes: <b>(1) bukti perilaku nyata</b> yang bisa dicek ulang di interview; <b>(2) konteks</b> (asal motivasi, dukungan, Self Acceptance, kelayakan KLHN); dan <b>(3) pemicu pendalaman Relasi Tim</b>. Biodata tidak pernah memutus sendirian: setiap tanda diverifikasi di interview dan peserta diberi kesempatan menjelaskan.</p></div>
+   <div class="box"><h3>Keamanan & privasi (versi 4)</h3><ul><li>Satu file untuk peserta dan asesor. <b>Ruang Asesor</b> dibuka dengan mengetuk logo Prof. Suryanto di kepala halaman, lalu memasukkan kata sandi tim.</li><li>Kode hasil <b>KLHR2</b> dienkripsi (RSA-OAEP 2048 + AES-GCM 256); kunci pembukanya hanya terbuka setelah kata sandi dimasukkan. Di browser yang tidak mendukung enkripsi, kode tetap dibuat (KLHR1) supaya peserta tidak tertahan. Kode dikirim lewat <b>chat pribadi ke Asesor Khansa (WA 0858 4006 8229)</b>, bukan grup.</li><li>Catatan: karena Ruang Asesor ada di file yang sama, kunci jawaban ikut tersimpan di dalam file. Jangan menyebut kata sandi di grup peserta.</li><li>Persetujuan di awal (Pos 1), pertanyaan pribadi boleh "Belum ingin cerita", foto boleh menyusul lewat WA bila kamera bermasalah.</li><li>Kata kunci krisis memunculkan banner Protokol Keselamatan di dasbor; Pos 6 disaring psikolog ≤24 jam setelah kode masuk.</li></ul></div>
+   <h3>Celah aspek yang ditutup biodata</h3>
+   <table><thead><tr><th>Aspek</th><th>Sumber lain</th><th>Celah tersisa</th><th>Ditutup lewat butir</th><th>Cara membaca</th></tr></thead><tbody>${gap.map(r=>`<tr>${r.map((c,i)=>`<td>${i?esc(c):'<b>'+esc(c)+'</b>'}</td>`).join('')}</tr>`).join('')}</tbody></table>
+   <h3>Tinjauan Relasi Tim: 5 indikator</h3>
+   <table><thead><tr><th>Kode</th><th>Indikator</th><th>Butir</th><th>Menyala bila</th></tr></thead><tbody>${gt.map(r=>`<tr><td class="asp">${r[0]}</td><td><b>${esc(r[1])}</b></td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('')}</tbody></table>
+   <div class="box"><b>Status:</b> 0 menyala = Aman · 1–2 = Perlu pendalaman · 3+ = Prioritas pendalaman. <b>Tidak ada batas rekomendasi dari biodata saja.</b> Status "Risiko Terverifikasi" butuh ≥2 sumber independen dan kesepakatan 2 psikolog; keputusan akhir di panel. <b>Catatan gaya (bukan indikator):</b> "Ini atau itu" Pos 7 mencatat gaya langsung vs lewat pihak ketiga; ewuh pakewuh adalah norma wajar. <b>Kontrol validitas:</b> bila salah lebih dari 1 dari 4 soal logika, R1 dibaca hati-hati.</div>
+   <h3>Catatan khusus (tidak diskor)</h3>
+   <table><thead><tr><th>Catatan</th><th>Butir</th><th>Aturan status</th><th>Tindak lanjut</th></tr></thead><tbody>
+    <tr><td><b>Support keluarga</b></td><td>Skala dukungan keluarga</td><td>4–5 Kuat · 3 Cukup · 1–2 Rentan</td><td>Rentan: libatkan keluarga sebagai support system resmi</td></tr>
+    <tr><td><b>Support dealer</b></td><td>Sikap atasan terhadap keikutsertaan</td><td>"Sangat mendorong" Kuat · "Mendukung"/"Biasa saja" Cukup · "Kurang suka" Rentan</td><td>Rentan: MPM berkomunikasi dengan Kacab/owner sebelum pembekalan</td></tr>
+    <tr><td><b>Support circle</b></td><td>Partner latihan, tempat curhat</td><td>Rentan bila tidak ada partner dan memendam sendiri; Cukup bila salah satunya</td><td>Rentan: pasangkan buddy dari sesama peserta</td></tr>
+    <tr><td><b>Self Acceptance</b></td><td>Masa tersulit dan cara bertahan, rasa saat mengingatnya</td><td>Sudah berdamai · Dalam proses · Belum berdamai · Belum ingin membahas</td><td>Menentukan level pendampingan. Tidak pernah menjadi alasan menolak. "Masih berat" → disapa psikolog lebih dulu. Kata kunci krisis → Protokol Keselamatan.</td></tr>
+    <tr><td><b>Kelayakan KLHN</b></td><td>Rencana pindah/berhenti, HC3, riwayat KLHN, masa jabatan</td><td>Catatan admin</td><td>Dikonfirmasi ke MPM/dealer sebelum peserta didaftarkan ke AHM</td></tr>
+   </tbody></table>
+   <div class="box"><b>Data proses yang terekam otomatis</b> (diberitahukan di persetujuan): menit pengisian per pos, berapa kali halaman ditinggalkan per pos, panjang esai, dan ketepatan waktu terhadap tenggat. Bukan pengurang nilai: hanya bahan pertanyaan di interview.</div>
+   <div class="box"><b>Foto peserta:</b> diambil di Pos 1 (selfie lewat kamera bawaan HP atau dari galeri). Otomatis diputar, dipotong 4:5, dicerahkan bila gelap, dan dicek kualitasnya (cahaya, ketajaman, resolusi). Foto 360×450 px ikut terenkripsi di kode hasil; foto HD 1080 px tersimpan di HP peserta dan bisa dikirim bila diminta. Dasbor menyediakan unduh per peserta dan ZIP semua foto.</div>
+   <h3>Daftar pertanyaan</h3>
+   <table><thead><tr><th>No</th><th>Pertanyaan dan pilihan</th><th>Tipe</th><th>Aspek</th><th>Yang dianalisa</th></tr></thead><tbody>
+   ${LEVELS.map((L,li)=>`<tr><td colspan="5" class="lvh">Pos ${li+1} · ${esc(L.title)} · ±${L.mnt} menit · lencana "${esc(L.badge)}"</td></tr>`+L.fields.map(f=>{no++;const o=optsTxt(f);
+     return `<tr><td>${no}</td><td>${f.scene?'<i>'+esc(f.scene)+'</i>':esc(f.label)}${f.show?' <span class="opt">(muncul bersyarat)</span>':''}${o?`<span class="opt">${esc(o)}</span>`:''}</td><td>${esc(TYPE_TXT[f.type]||f.type)}${f.req?'':'<span class="opt">opsional</span>'}</td><td class="asp">${esc(f.asp)}</td><td>${esc(f.why||'')}</td></tr>`}).join('')).join('')}
+   </tbody></table>
+   <p style="color:var(--muted);font-size:12.5px">Kunci aspek: ${Object.entries(ASP).map(([k,v])=>k+' = '+v).join(' · ')}.</p>`;
+  $('#bPrint').onclick=()=>{document.body.classList.add('pr-list');setTimeout(()=>{try{window.print()}catch(e){toast('Cetak tidak tersedia di tampilan ini.')}setTimeout(()=>document.body.classList.remove('pr-list'),800)},60)};
+  $('#bBackRoom').onclick=()=>{show('vRoom');setHeader(true);renderRoom()};
+}
+
+
+/* ══════════ BOOT ══════════ */
+(function(){const ua=navigator.userAgent||'';const inApp=/; wv\)|FBAN|FBAV|Instagram|WhatsApp|Line\//i.test(ua)||location.protocol==='content:';const h=$('#openHint');if(h&&inApp){h.classList.add('warn');h.innerHTML='⚠️ <b>Anda membuka file ini langsung dari WhatsApp.</b> Itu boleh, asal <b>halaman ini jangan ditutup</b> sampai kode terkirim. Kalau perlu membuka aplikasi lain, kembalilah ke sini lewat <b>tombol tab browser</b> (kotak berangka di kanan atas), <b>jangan</b> mengetuk file dari WhatsApp lagi, karena file yang dibuka ulang bisa mulai dari kosong.'}})();
+function openAsesor(){show('vRoom');setHeader(true);renderRoom();history.replaceState(null,'','#asesor')}
+$('#btnAsesor').addEventListener('click',()=>{if(!$('#vRoom').hidden||!$('#vList').hidden){leaveRoom();history.replaceState(null,'',location.pathname+location.search);return}openAsesor()});
+if(location.hash==='#asesor'){renderCard();openAsesor()}
+else if(S.done){renderCard();const c=savedCode();if(c&&(!c.sig||c.sig===JSON.stringify(S.a)))showDone(c.code,c.ts,true,true);else finish(true).catch(showInsecure)}
+else renderCard();
+
+})();
+</script>
+</body>
+</html>
