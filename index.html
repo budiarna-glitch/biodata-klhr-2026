@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
-<head>
-<meta name="robots" content="noindex,nofollow">
+<head><meta name="robots" content="noindex,nofollow">
 <meta name="color-scheme" content="only light">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -423,6 +422,9 @@ ol.steps{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15.5px}
 :root{color-scheme:only light}html,body{background-color:#FFF3E8}.camwrap{position:relative;border-radius:16px;overflow:hidden;background:#111;aspect-ratio:4/3}
 .camwrap video{width:100%;height:100%;object-fit:cover;transform:scaleX(-1);display:block}
 .camguide{position:absolute;left:50%;top:50%;width:46%;aspect-ratio:4/5;transform:translate(-50%,-52%);border:3px dashed rgba(255,255,255,.8);border-radius:45%}
+.autost{border-radius:16px;padding:14px 16px;font-size:15.5px;line-height:1.5}
+.autost.wait{background:#FFF7E6;border:1.5px solid #F2B33D}.autost.ok{background:#E9F8EF;border:1.5px solid #1FA855}.autost.bad{background:var(--soft);border:1.5px solid var(--brand)}
+.autost .btn{margin:6px 0}.linkbtn{background:none;border:0;color:var(--muted);text-decoration:underline;font:inherit;font-size:14px;cursor:pointer;padding:4px 0;justify-self:start}
 /* ═ TEMA GRADASI: marun → merah → jingga (meriah, tetap elegan) ═ */
 :root{--grad:linear-gradient(118deg,#6A0A14 0%,#A50F15 26%,#D4161D 56%,#EE4A22 80%,#F7882F 100%);
 --grad-s:linear-gradient(118deg,#8A0F1A,#D4161D 60%,#EE5A24);
@@ -483,7 +485,7 @@ h2{border-bottom-color:var(--amber)!important}
         <span class="eyebrow" style="color:var(--amber)">Semua pos terlewati</span>
         <h2 id="doneTitle">Mantap! Peta perjalanan Anda sudah lengkap.</h2>
         <div class="jcard" id="jcard"></div>
-        <p style="margin:0;color:var(--muted)"><b>Langkah terakhir:</b> kirim kode hasil ke <b>Asesor Khansa</b> (WA 0858 4006 8229). Pilih salah satu cara:</p>
+        <div class="autost" id="autoSt" hidden></div><div id="manualSend"><p style="margin:0;color:var(--muted)"><b>Langkah terakhir:</b> kirim kode hasil ke <b>Asesor Khansa</b> (WA 0858 4006 8229). Pilih salah satu cara:</p>
         <div class="sendopts">
           <div class="so"><div class="so-h"><span class="so-n">1</span><b>Kirim lewat WhatsApp</b> <small>(paling mudah)</small></div>
             <p>Kode dikirim sebagai <b>file</b>, jadi pasti utuh. Ketuk tombol di bawah → pilih <b>WhatsApp</b> → pilih chat <b>Asesor Khansa</b> (0858 4006 8229) → <b>Kirim</b>.</p>
@@ -497,7 +499,7 @@ h2{border-bottom-color:var(--amber)!important}
           <div class="bk-row"><button class="btn btn-s btn-sm" type="button" id="btnFile">💾 Simpan kode sebagai file, lalu kirim filenya</button></div></div>
         <p style="margin:0;color:var(--muted)">Kodenya memang panjang; pastikan terkirim utuh. Bila foto belum ada, kirim 1 selfie di chat yang sama. Kode hanya bisa dibuka tim asesor.</p>
         <div class="sentrow" id="sentRow" hidden><button class="btn btn-ok" type="button" id="btnSent">✅ Kode sudah masuk di chat Khansa</button><span>Ketuk ini setelah Anda melihat kode benar-benar terkirim di WhatsApp.</span></div>
-        <div class="cpmodal" id="cpModal" hidden><div class="cpbox"><h3>Salin manual dulu, ya</h3>
+        </div><button class="linkbtn" type="button" id="btnShowManual" hidden>Tampilkan cara kirim manual (hanya bila diminta asesor)</button><div class="cpmodal" id="cpModal" hidden><div class="cpbox"><h3>Salin manual dulu, ya</h3>
           <p id="cpMsg">Aplikasi yang Anda pakai tidak mengizinkan salin otomatis. Caranya: <b>tekan lama</b> kotak di bawah → <b>Pilih semua</b> → <b>Salin</b>.</p>
           <textarea class="codebox" id="cpBox" readonly></textarea>
           <div class="bk-row"><button class="btn btn-wa" type="button" id="cpWA">Sudah tersalin, buka WhatsApp Khansa</button><button class="btn btn-s" type="button" id="cpClose">Tutup</button></div></div></div>
@@ -1296,7 +1298,7 @@ async function unlock(pw){const sb=crypto.subtle;
   const base=await sb.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
   const k=await sb.deriveKey({name:'PBKDF2',salt:fromB64(ENC_PRIV.salt),iterations:ENC_PRIV.it,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
   const pk8=await sb.decrypt({name:'AES-GCM',iv:fromB64(ENC_PRIV.iv)},k,fromB64(ENC_PRIV.ct));
-  PRIV=await sb.importKey('pkcs8',pk8,{name:'RSA-OAEP',hash:'SHA-256'},false,['decrypt'])}
+  PRIV=await sb.importKey('pkcs8',pk8,{name:'RSA-OAEP',hash:'SHA-256'},false,['decrypt']);try{window._asTok=await sha256hex('klhr26|'+pw)}catch(e){}}
 function renderRoom(){const R=$('#room');
   if(!roomAuth){R.innerHTML=`<form class="card gate" id="gate"><h2 style="font-size:24px">Ruang Asesor</h2><p style="margin:0;color:var(--muted)">Khusus Tim Asesor ANT KLHR 2026. Masukkan kata sandi tim untuk membuka dasbor dan membaca kode hasil peserta.</p><label class="f"><span class="lbl">Kata sandi</span><input class="in" type="password" id="pw" autocomplete="off"></label><button class="btn btn-p" type="submit">Buka</button></form>`;
     $('#gate').addEventListener('submit',async e=>{e.preventDefault();const b=e.submitter||$('#gate button');b.disabled=true;b.textContent='Membuka…';
@@ -1309,14 +1311,14 @@ function renderRoom(){const R=$('#room');
   R.innerHTML=`<div class="dash-top"><div><h2>Biodata Peserta KLHR 2026</h2><p>${D.length} dari 51 peserta sudah masuk.</p></div>
     <div class="row"><button class="btn btn-s btn-sm" id="bList" type="button">Daftar pertanyaan & panduan analisa</button><button class="btn btn-s btn-sm" id="bCsv" type="button">Unduh CSV</button><button class="btn btn-s btn-sm" id="bZip" type="button">Unduh semua foto (ZIP)</button><button class="btn btn-danger btn-sm" id="bClr" type="button">Hapus semua</button></div></div>
    ${nCr?`<div class="crisis">⚠ ${nCr} peserta memuat kata kunci krisis. Jalankan Protokol Keselamatan hari ini (hubungi psikolog penanggung jawab). Lihat kartu bertanda merah.</div>`:''}
-   <div class="card import"><label class="lbl" for="imp" style="font-weight:700">Tempel kode hasil peserta</label><span class="hint" style="font-size:13px;color:var(--muted)">Boleh satu kode, banyak kode, seluruh isi chat WA, atau file kode .txt yang dikirim peserta. Kode <b style="font-family:var(--f-mono)">KLHR2.</b> (terenkripsi) maupun KLHR1. terbaca otomatis.</span><textarea class="in" id="imp" placeholder="KLHR2.xxxxxxxx…"></textarea><div class="row"><button class="btn btn-p btn-sm" id="bImp" type="button">Masukkan ke dasbor</button><label class="btn btn-s btn-sm" style="cursor:pointer">📄 Pilih file kode (.txt), boleh banyak<input type="file" id="impFile" accept=".txt,text/plain" multiple hidden></label></div></div>
+   <div class="card import"><label class="lbl" for="imp" style="font-weight:700">Tempel kode hasil peserta</label><span class="hint" style="font-size:13px;color:var(--muted)">Boleh satu kode, banyak kode, seluruh isi chat WA, atau file kode .txt yang dikirim peserta. Kode <b style="font-family:var(--f-mono)">KLHR2.</b> (terenkripsi) maupun KLHR1. terbaca otomatis.</span><textarea class="in" id="imp" placeholder="KLHR2.xxxxxxxx…"></textarea><div class="row"><button class="btn btn-p btn-sm" id="bImp" type="button">Masukkan ke dasbor</button>${SUBMIT_URL?'<button class="btn btn-p btn-sm" id="bSync" type="button">🔄 Tarik data terbaru dari server</button>':''}<label class="btn btn-s btn-sm" style="cursor:pointer">📄 Pilih file kode (.txt), boleh banyak<input type="file" id="impFile" accept=".txt,text/plain" multiple hidden></label></div></div>
    <div class="stats"><div class="stat"><b>${D.length}</b><small>Biodata masuk</small></div><div class="stat"><b>${cnt('H')}</b><small>Relasi: aman</small></div><div class="stat"><b>${cnt('K')}</b><small>Perlu pendalaman</small></div><div class="stat"><b>${cnt('M')}</b><small>Prioritas pendalaman</small></div><div class="stat"><b>${D.filter(e=>motiv(e.a).label==='Lemah').length}</b><small>Motivasi lemah</small></div></div>
    <div class="filters">${['Semua',...KATEGORI].map(k=>`<button type="button" class="chip ${roomFilter===k?'on':''}" data-flt="${k}">${k}</button>`).join('')}<input class="in" id="q" placeholder="Cari nama, dealer, kata kunci…" value="${esc(roomQ)}"></div>
    ${list.length?`<div class="plist">${list.map(e=>{const a=e.a,m=motiv(a),s=support(a),c=crisis(a),kl=kelayakan(a),p=proses(e);
      return `<div class="card pc" tabindex="0" role="button" data-open="${esc(e.id)}"${c.hit?' style="border-color:var(--brand);border-width:2px"':''}><div class="pc-top">${avHTML(a)}<div style="min-width:0"><b>${esc(a.nama||'Tanpa nama')}</b><small>${esc(a.dealer||'')} · ${esc(a.kategori||'')}</small></div></div>
       <div class="flags">${c.hit?'<span class="fl" style="background:var(--brand);color:#fff">⚠ Protokol Keselamatan</span>':''}${gtChip(e.g)}<span class="fl ${m.label==='Kuat'?'g':''}">Motivasi ${m.label} (${m.idx})</span>${kl.length?`<span class="fl">Kelayakan: ${kl.length} catatan</span>`:''}${s.dealer==='Rentan'?'<span class="fl">Dealer rentan</span>':''}${s.keluarga==='Rentan'?'<span class="fl">Keluarga rentan</span>':''}${['Belum berdamai','Belum ingin membahas'].includes(selfAcc(a))?'<span class="fl">SA: '+esc(selfAcc(a))+'</span>':''}${!e.g.valid?'<span class="fl">Soal logika: '+e.g.err+' salah</span>':''}${p.late?'<span class="fl">Lewat tenggat</span>':''}${okFoto(a.foto)?'':a.foto==='nanti'?'<span class="fl">📩 Foto menyusul (WA)</span>':'<span class="fl">Tanpa foto</span>'}</div></div>`}).join('')}</div>`
      :`<div class="card empty"><b>${D.length?'Tidak ada yang cocok':'Belum ada biodata masuk'}</b><span>${D.length?'Ubah filter atau kata kunci.':'Tempel kode hasil peserta di kotak di atas.'}</span></div>`}`;
-  $('#bImp').onclick=importCodes;$('#impFile').onchange=async e=>{const fs=[...e.target.files];if(!fs.length)return;let t='';for(const f of fs){try{t+='\n'+await f.text()}catch(err){}}$('#imp').value+=t;e.target.value='';importCodes()};$('#bCsv').onclick=exportCSV;$('#bZip').onclick=exportZip;$('#bList').onclick=()=>{show('vList');setHeader(true,'Daftar Pertanyaan');renderList()};
+  $('#bImp').onclick=importCodes;if($('#bSync'))$('#bSync').onclick=()=>syncServer(true);if(SUBMIT_URL&&!window._synced){window._synced=1;syncServer(false)}$('#impFile').onchange=async e=>{const fs=[...e.target.files];if(!fs.length)return;let t='';for(const f of fs){try{t+='\n'+await f.text()}catch(err){}}$('#imp').value+=t;e.target.value='';importCodes()};$('#bCsv').onclick=exportCSV;$('#bZip').onclick=exportZip;$('#bList').onclick=()=>{show('vList');setHeader(true,'Daftar Pertanyaan');renderList()};
   armDanger($('#bClr'),()=>{saveRoom([]);renderRoom();toast('Semua data dihapus dari dasbor ini')});
   R.querySelectorAll('[data-flt]').forEach(b=>b.onclick=()=>{roomFilter=b.dataset.flt;renderRoom()});
   $('#q').oninput=e=>{roomQ=e.target.value;clearTimeout(window._qt);window._qt=setTimeout(()=>{renderRoom();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)},250)};
@@ -1515,6 +1517,35 @@ addEventListener('pagehide',flushDraft);addEventListener('beforeunload',flushDra
 document.addEventListener('visibilitychange',()=>{if(document.hidden)flushDraft()});
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 (function(){const d=store.get(DRAFT_KEY,null);if(d&&d.a&&Object.keys(d.a).length>1&&!location.hash){setTimeout(()=>toast(d.done?'Selamat datang kembali. Kode hasil Anda masih tersimpan di bawah.':'Selamat datang kembali. Jawaban Anda tersimpan, silakan lanjutkan dari Pos '+((d.lvl||0)+1)+'.'),900)}})();
+
+/* ══════════ KIRIM OTOMATIS KE ASESOR ══════════ */
+const SUBMIT_URL="https://script.google.com/macros/s/AKfycbxItuehQOAaeLvfJWZ5fkNluMuPR2VAqICLJrBjS8So-nUlxkihTBecT9FzBNoyONDpgQ/exec";const SENT_KEY='klhr26_bio_sent';
+const sha256hex=async t=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))].map(x=>x.toString(16).padStart(2,'0')).join('');
+const codeId=c=>c.length+':'+c.slice(-24);
+function autoUI(st,msg){const b=$('#autoSt'),man=$('#manualSend'),sm=$('#btnShowManual');if(!b)return;b.hidden=false;b.className='autost '+st;b.innerHTML=msg;
+  if(st==='ok'){man.hidden=true;sm.hidden=false;$('#wipeRow').hidden=false}else{man.hidden=false;sm.hidden=true}}
+let autoBusy=false;
+async function autoSend(code,manual){if(!SUBMIT_URL||!code||autoBusy)return;
+  const sent=store.get(SENT_KEY,null);if(sent&&sent.id===codeId(code)&&!manual){autoUI('ok','✅ <b>Hasil Anda sudah tersimpan di Ruang Asesor</b> ('+new Date(sent.at).toLocaleString('id-ID',{dateStyle:'medium',timeStyle:'short'})+'). Anda <b>tidak perlu</b> mengirim kode lagi. Terima kasih!');return}
+  autoBusy=true;autoUI('wait','⏳ <b>Menyimpan hasil Anda ke Ruang Asesor…</b> Jangan tutup halaman ini dulu.');
+  const body=JSON.stringify({v:1,code,nama:S.a.nama||'',kategori:S.a.kategori||'',dealer:S.a.dealer||'',wa:S.a.wa||''});let ok=false;
+  for(let i=0;i<3&&!ok;i++){try{const r=await fetch(SUBMIT_URL,{method:'POST',body,redirect:'follow'});const j=await r.json();ok=!!(j&&j.ok)}catch(e){}if(!ok)await new Promise(r=>setTimeout(r,1500*(i+1)))}
+  autoBusy=false;
+  if(ok){store.set(SENT_KEY,{id:codeId(code),at:Date.now()});autoUI('ok','✅ <b>Hasil Anda sudah tersimpan otomatis di Ruang Asesor.</b> Anda <b>tidak perlu</b> mengirim kode lagi. Terima kasih, sampai jumpa di tahap berikutnya!')}
+  else autoUI('bad','⚠️ <b>Penyimpanan otomatis belum berhasil</b> (biasanya karena sinyal internet). <button class="btn btn-p btn-sm" type="button" id="btnRetry">🔄 Coba simpan lagi</button><br><small>Atau kirim kode secara manual lewat salah satu cara di bawah.</small>')}
+document.addEventListener('click',e=>{if(e.target&&e.target.id==='btnRetry')autoSend($('#codeBox').value,true);if(e.target&&e.target.id==='btnShowManual'){$('#manualSend').hidden=false;e.target.hidden=true}});
+addEventListener('online',()=>{const c=$('#codeBox')&&$('#codeBox').value;if(c&&!$('#vDone').hidden){const s=store.get(SENT_KEY,null);if(!s||s.id!==codeId(c))autoSend(c)}});
+const _showDone0=showDone;showDone=function(code,ts,ok,quiet){_showDone0(code,ts,ok,quiet);autoSend(code)};
+
+async function syncServer(loud){if(!SUBMIT_URL)return;if(!window._asTok){toast('Masuk ulang ke Ruang Asesor dulu.');return}
+  const bt=$('#bSync');if(bt){bt.disabled=true;bt.textContent='⏳ Menarik data…'}
+  try{const r=await fetch(SUBMIT_URL+'?t='+window._asTok+'&_='+Date.now());const j=await r.json();
+    if(!j.ok){toast(j.err==='akses'?'Server menolak: kata sandi tidak cocok dengan server.':'Server belum siap: '+(j.err||''));return}
+    const codes=(j.rows||[]).map(x=>x[1]).filter(Boolean);const D=roomData();const have=new Set(D.map(e=>e.code||''));
+    if(!codes.length){if(loud)toast('Belum ada data masuk di server.');return}
+    $('#imp').value=codes.join('\n');await importCodes();window._lastSync=Date.now()}
+  catch(e){if(loud)toast('Gagal menghubungi server. Cek internet lalu coba lagi.')}
+  finally{const b2=$('#bSync');if(b2){b2.disabled=false;b2.textContent='🔄 Tarik data terbaru dari server'}}}
 /* ══════════ BOOT ══════════ */
 (function(){const ua=navigator.userAgent||'';const inApp=/; wv\)|FBAN|FBAV|Instagram|WhatsApp|Line\//i.test(ua)||location.protocol==='content:';const h=$('#openHint');if(h&&inApp){h.classList.add('warn');h.innerHTML='⚠️ <b>Anda membuka file ini langsung dari WhatsApp.</b> Itu boleh, asal <b>halaman ini jangan ditutup</b> sampai kode terkirim. Kalau perlu membuka aplikasi lain, kembalilah ke sini lewat <b>tombol tab browser</b> (kotak berangka di kanan atas), <b>jangan</b> mengetuk file dari WhatsApp lagi, karena file yang dibuka ulang bisa mulai dari kosong.'}})();
 function openAsesor(){show('vRoom');setHeader(true);renderRoom();history.replaceState(null,'','#asesor')}
