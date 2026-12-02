@@ -420,7 +420,10 @@ ol.steps{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15.5px}
 .openhint{border:1.5px solid #F26B21;background:#FFF1E2;border-radius:14px;padding:10px 14px;font-size:14.5px;margin-bottom:12px}
 .openhint.warn{border-color:var(--brand);background:var(--soft);font-weight:600}
 @media print{.cpmodal,.openhint{display:none!important}}
-:root{color-scheme:only light}html,body{background-color:#FFF3E8}/* ═ TEMA GRADASI: marun → merah → jingga (meriah, tetap elegan) ═ */
+:root{color-scheme:only light}html,body{background-color:#FFF3E8}.camwrap{position:relative;border-radius:16px;overflow:hidden;background:#111;aspect-ratio:4/3}
+.camwrap video{width:100%;height:100%;object-fit:cover;transform:scaleX(-1);display:block}
+.camguide{position:absolute;left:50%;top:50%;width:46%;aspect-ratio:4/5;transform:translate(-50%,-52%);border:3px dashed rgba(255,255,255,.8);border-radius:45%}
+/* ═ TEMA GRADASI: marun → merah → jingga (meriah, tetap elegan) ═ */
 :root{--grad:linear-gradient(118deg,#6A0A14 0%,#A50F15 26%,#D4161D 56%,#EE4A22 80%,#F7882F 100%);
 --grad-s:linear-gradient(118deg,#8A0F1A,#D4161D 60%,#EE5A24);
 --amber:#F26B21;--gold:#FFC76B;--soft:#FDE3DC;--soft-amber:#FFEBD6;--bg:#FFF3E8}
@@ -829,8 +832,8 @@ function tick(){const now=Date.now(),k=LEVELS[S.lvl].key;const dt=Math.min(now-(
 document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('.ph-pick'))window._phPick=Date.now()},true);
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&!$('#vForm').hidden&&!(window._phPick&&Date.now()-window._phPick<90000)){S.m.blur=(S.m.blur||0)+1;const k=LEVELS[S.lvl].key;S.m.bl=S.m.bl||{};S.m.bl[k]=(S.m.bl[k]||0)+1;tick();saveDraft()}else S.m.enter=Date.now()});
 let saveT;
-function saveDraft(){clearTimeout(saveT);$('#saveTxt').textContent='Menyimpan…';
-  saveT=setTimeout(()=>{const ok=store.set(DRAFT_KEY,{a:S.a,lvl:S.lvl,max:S.max,done:S.done,m:S.m,ts:Date.now()});
+function saveDraft(){clearTimeout(saveT);const ok0=store.set(DRAFT_KEY,{a:S.a,lvl:S.lvl,max:S.max,done:S.done,m:S.m,ts:Date.now()});
+  saveT=setTimeout(()=>{const ok=ok0;
     const t=new Date().toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'});
     $('#saveTxt').textContent=ok?('Tersimpan otomatis · '+t):'Draf tidak bisa disimpan di browser ini'},350)}
 function levelValid(i){return LEVELS[i].fields.every(f=>!f.req||!shown(f,S.a)||isFilled(f,S.a[f.id]))}
@@ -1487,6 +1490,31 @@ function renderList(){
 }
 
 
+
+/* ══════════ KAMERA LAPTOP & PENYIMPANAN AMAN ══════════ */
+const IS_DESK=!(matchMedia('(pointer:coarse)').matches||/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent||''))&&!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia);
+let CAM=null;
+function camClose(){try{CAM&&CAM.getTracks().forEach(t=>t.stop())}catch(e){}CAM=null;const m=document.getElementById('camModal');if(m)m.remove()}
+function camFallback(msg){camClose();toast(msg);const g=document.querySelector('input[data-photoin="galeri"]');if(g)setTimeout(()=>g.click(),300)}
+async function camOpen(){camClose();
+  document.body.insertAdjacentHTML('beforeend','<div class="cpmodal" id="camModal"><div class="cpbox"><h3>Selfie dengan kamera laptop</h3><p>Hadapkan wajah ke kamera, posisikan di tengah, cahaya dari depan. Bila browser bertanya izin kamera, pilih <b>Izinkan / Allow</b>.</p><div class="camwrap"><video id="camV" autoplay playsinline muted></video><div class="camguide"></div></div><div class="bk-row"><button class="btn btn-p" type="button" id="camShot" disabled>📸 Ambil foto</button><button class="btn btn-s" type="button" id="camFile">Pilih file foto saja</button><button class="btn btn-s" type="button" id="camX">Batal</button></div></div></div>');
+  document.getElementById('camX').onclick=camClose;
+  document.getElementById('camFile').onclick=()=>{camClose();const g=document.querySelector('input[data-photoin="galeri"]');if(g)g.click()};
+  try{CAM=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:1280},height:{ideal:960}},audio:false})}
+  catch(e){camFallback(e&&e.name==='NotAllowedError'?'Izin kamera ditolak. Silakan pilih file foto dari laptop.':'Kamera laptop tidak terdeteksi. Silakan pilih file foto dari laptop.');return}
+  const v=document.getElementById('camV');if(!v){camClose();return}v.srcObject=CAM;
+  v.onloadedmetadata=()=>{v.play().catch(()=>{});document.getElementById('camShot').disabled=false};
+  document.getElementById('camShot').onclick=()=>{const w=v.videoWidth,h=v.videoHeight;if(!w||!h){toast('Kamera belum siap, tunggu sebentar.');return}
+    const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(v,0,0,w,h);
+    c.toBlob(bl=>{camClose();if(!bl){toast('Foto gagal diambil. Coba lagi atau pilih file.');return}window._phPick=Date.now();phLoad(bl,'kamera')},'image/jpeg',.92)}}
+document.addEventListener('click',e=>{if(!IS_DESK)return;const lb=e.target.closest&&e.target.closest('label.ph-pick');if(!lb||!lb.querySelector('input[data-photoin="kamera"]'))return;
+  e.preventDefault();e.stopPropagation();window._phPick=Date.now();camOpen()},true);
+/* simpan draf seketika saat tab ditutup / disembunyikan, supaya bisa dilanjutkan */
+function flushDraft(){try{clearTimeout(saveT);if(typeof S!=='undefined')store.set(DRAFT_KEY,{a:S.a,lvl:S.lvl,max:S.max,done:S.done,m:S.m,ts:Date.now()})}catch(e){}}
+addEventListener('pagehide',flushDraft);addEventListener('beforeunload',flushDraft);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)flushDraft()});
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+(function(){const d=store.get(DRAFT_KEY,null);if(d&&d.a&&Object.keys(d.a).length>1&&!location.hash){setTimeout(()=>toast(d.done?'Selamat datang kembali. Kode hasil Anda masih tersimpan di bawah.':'Selamat datang kembali. Jawaban Anda tersimpan, silakan lanjutkan dari Pos '+((d.lvl||0)+1)+'.'),900)}})();
 /* ══════════ BOOT ══════════ */
 (function(){const ua=navigator.userAgent||'';const inApp=/; wv\)|FBAN|FBAV|Instagram|WhatsApp|Line\//i.test(ua)||location.protocol==='content:';const h=$('#openHint');if(h&&inApp){h.classList.add('warn');h.innerHTML='⚠️ <b>Anda membuka file ini langsung dari WhatsApp.</b> Itu boleh, asal <b>halaman ini jangan ditutup</b> sampai kode terkirim. Kalau perlu membuka aplikasi lain, kembalilah ke sini lewat <b>tombol tab browser</b> (kotak berangka di kanan atas), <b>jangan</b> mengetuk file dari WhatsApp lagi, karena file yang dibuka ulang bisa mulai dari kosong.'}})();
 function openAsesor(){show('vRoom');setHeader(true);renderRoom();history.replaceState(null,'','#asesor')}
