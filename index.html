@@ -483,15 +483,15 @@ h2{border-bottom-color:var(--amber)!important}
         <p style="margin:0;color:var(--muted)"><b>Langkah terakhir:</b> kirim kode hasil ke <b>Asesor Khansa</b> (WA 0858 4006 8229). Pilih salah satu cara:</p>
         <div class="sendopts">
           <div class="so"><div class="so-h"><span class="so-n">1</span><b>Kirim lewat WhatsApp</b> <small>(paling mudah)</small></div>
-            <p>WhatsApp terbuka di chat Asesor Khansa dan <b>kode langsung ada di kolom pesan</b>, tanpa salin-tempel. Pastikan ujung pesan bertuliskan <b>#SELESAI#</b>, lalu tekan <b>Kirim</b>. Kalau kolom pesan kosong atau tidak ada #SELESAI#, kembali ke halaman ini dan pakai cara 2.</p>
-            <button class="btn btn-wa" type="button" id="btnWA">💬 Kirim lewat WhatsApp</button></div>
+            <p>Kode dikirim sebagai <b>file</b>, jadi pasti utuh. Ketuk tombol di bawah → pilih <b>WhatsApp</b> → pilih chat <b>Asesor Khansa</b> (0858 4006 8229) → <b>Kirim</b>.</p>
+            <button class="btn btn-wa" type="button" id="btnWA">💬 Kirim file kode lewat WhatsApp</button></div>
           <div class="so"><div class="so-h"><span class="so-n">2</span><b>Salin kode, kirim manual</b></div>
-            <p>Salin kode, buka WhatsApp sendiri, cari <b>chat pribadi Asesor Khansa</b> (0858 4006 8229, bukan grup), tempel, lalu kirim.</p>
+            <p>Salin kode, buka WhatsApp sendiri, cari <b>chat pribadi Asesor Khansa</b> (0858 4006 8229, bukan grup), tempel, lalu kirim. Pastikan pesan yang tertempel diakhiri <b>#SELESAI#</b>.</p>
             <button class="btn btn-p" type="button" id="btnCopy">Salin kode</button></div>
         </div>
         <div class="savednote" id="copyStat" hidden></div>
-        <div class="backup"><span><b>Tempel tidak berhasil?</b> Pakai cara cadangan, tanpa salin-tempel:</span>
-          <div class="bk-row"><button class="btn btn-s btn-sm" type="button" id="btnShare" hidden>📤 Bagikan kode ke WhatsApp</button><button class="btn btn-s btn-sm" type="button" id="btnFile">💾 Simpan kode sebagai file, lalu kirim filenya</button></div></div>
+        <div class="backup"><span><b>Tombol bagikan tidak muncul atau gagal?</b> Simpan kodenya sebagai file, lalu kirim file itu ke WA Khansa lewat 📎 → Dokumen:</span>
+          <div class="bk-row"><button class="btn btn-s btn-sm" type="button" id="btnFile">💾 Simpan kode sebagai file, lalu kirim filenya</button></div></div>
         <p style="margin:0;color:var(--muted)">Kodenya memang panjang; pastikan terkirim utuh. Bila foto belum ada, kirim 1 selfie di chat yang sama. Kode hanya bisa dibuka tim asesor.</p>
         <div class="sentrow" id="sentRow" hidden><button class="btn btn-ok" type="button" id="btnSent">✅ Kode sudah masuk di chat Khansa</button><span>Ketuk ini setelah Anda melihat kode benar-benar terkirim di WhatsApp.</span></div>
         <div class="cpmodal" id="cpModal" hidden><div class="cpbox"><h3>Salin manual dulu, ya</h3>
@@ -609,6 +609,13 @@ const LEVELS=[
    {id:'tgl_lahir',label:'Tanggal lahir',type:'date',req:1,asp:'ID'},
    {id:'gender',label:'Jenis kelamin',type:'chips',opts:['Laki-laki','Perempuan'],req:1,asp:'ID'},
    {id:'wa',label:'Nomor WhatsApp aktif',type:'tel',req:1,asp:'ID',ph:'mis. 081234567890'},
+   {id:'sm_ig',label:'Instagram',type:'text',asp:'ID',ph:'mis. @merry.honda',hint:'Tulis nama akun (@...) atau link. Kosongkan bila tidak punya.',tag:'Akun media sosial'},
+   {id:'sm_tiktok',label:'TikTok',type:'text',asp:'ID',ph:'mis. @merryratnasari'},
+   {id:'sm_fb',label:'Facebook',type:'text',asp:'ID',ph:'nama akun atau link profil'},
+   {id:'sm_yt',label:'YouTube',type:'text',asp:'ID',ph:'nama channel atau link'},
+   {id:'sm_li',label:'LinkedIn',type:'text',asp:'ID',ph:'nama atau link profil'},
+   {id:'sm_x',label:'X (Twitter)',type:'text',asp:'ID',ph:'mis. @merry_r'},
+   {id:'sm_lain',label:'Akun media sosial lain',type:'text',asp:'ID',ph:'mis. Threads @merry.r'},
    {id:'lama_posisi',label:'Sudah berapa lama di jabatan sekarang?',type:'chips',opts:['< 1 tahun','1 sampai < 2 tahun','2 sampai < 5 tahun','5 tahun atau lebih'],req:1,full:1,asp:'ID'},
    {id:'status_kerja',label:'Status kerja',type:'chips',opts:['Tetap','Kontrak','Outsourcing','Lainnya'],req:1,full:1,asp:'ID'},
    {id:'hc3',label:'Apakah training HC3 yang wajib untuk jabatan Anda sudah lengkap?',type:'chips',opts:['Sudah lengkap','Belum lengkap','Tidak tahu'],req:1,full:1,asp:'ID',why:'Syarat kelayakan KLHN menurut Juklak.'},
@@ -1110,18 +1117,17 @@ function manualCopy(withWA){const m=$('#cpModal'),bx=$('#cpBox');bx.value=$('#co
 $('#cpClose').onclick=()=>{$('#cpModal').hidden=true};
 $('#cpWA').onclick=()=>{$('#cpModal').hidden=true;openWA()};
 $('#cpBox').addEventListener('focus',e=>e.target.select());
-$('#btnCopy').addEventListener('click',()=>{const box=$('#codeBox');copyText(box.value,box,'Kode tersalin. Tempel di chat pribadi WA Asesor Khansa (0858 4006 8229).')});
-$('#btnWA').addEventListener('click',()=>{const code=$('#codeBox').value;if(copySync(code))markCopied();
-  toast('Kode sudah ada di pesan WhatsApp. Cek ujungnya #SELESAI#, lalu tekan Kirim.');openWA(true)});
+$('#btnCopy').addEventListener('click',()=>{const box=$('#codeBox');copyText(box.value+'\n#SELESAI#',box,'Kode tersalin. Tempel di chat pribadi WA Asesor Khansa (0858 4006 8229).')});
+$('#btnWA').addEventListener('click',async()=>{const code=$('#codeBox').value;let f=null;
+  try{f=new File([code+'\n#SELESAI#\n'],codeFileName(),{type:'text/plain'})}catch(e){}
+  if(f&&navigator.canShare&&navigator.canShare({files:[f]})){
+    try{await navigator.share({files:[f],title:'Kode Biodata KLHR 2026'});$('#sentRow').hidden=false;toast('Pastikan file terkirim ke chat Asesor Khansa.');return}
+    catch(e){if(e&&e.name==='AbortError')return}}
+  if(copySync(code+'\n#SELESAI#')){markCopied();toast('Kode tersalin. Di WhatsApp: tekan lama kolom pesan → Tempel → Kirim.');openWA(false);return}
+  copyAsync(code+'\n#SELESAI#').then(ok=>{if(ok){markCopied();$('#cpMsg').innerHTML='<b>Kode sudah tersalin.</b> Ketuk tombol hijau untuk membuka chat Asesor Khansa, lalu tekan lama kolom pesan → Tempel → Kirim.';$('#cpBox').value=code;$('#cpModal').hidden=false;$('#cpWA').hidden=false}else manualCopy(true)})});
 function codeFileName(){return 'Kode_Biodata_KLHR2026_'+String((S.a&&S.a.nama)||'peserta').replace(/[^A-Za-z0-9]+/g,'_').replace(/^_|_$/g,'').slice(0,40)+'.txt'}
-if(navigator.share)$('#btnShare').hidden=false;
-$('#btnShare').addEventListener('click',async()=>{const code=$('#codeBox').value;
-  try{const f=new File([code],codeFileName(),{type:'text/plain'});
-    if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'Kode Biodata KLHR 2026',text:'Kode hasil Biodata KLHR 2026 untuk Asesor Khansa'})}
-    else await navigator.share({title:'Kode Biodata KLHR 2026',text:code});
-    $('#sentRow').hidden=false;toast('Pilih WhatsApp, lalu chat Asesor Khansa (0858 4006 8229).')}catch(e){if(e&&e.name!=='AbortError')toast('Bagikan tidak didukung. Pakai Simpan sebagai file.')}});
 $('#btnFile').addEventListener('click',()=>{const code=$('#codeBox').value;
-  try{const u=URL.createObjectURL(new Blob([code],{type:'text/plain'}));const l=document.createElement('a');l.href=u;l.download=codeFileName();document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
+  try{const u=URL.createObjectURL(new Blob([code+'\n#SELESAI#\n'],{type:'text/plain'}));const l=document.createElement('a');l.href=u;l.download=codeFileName();document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
     $('#sentRow').hidden=false;toast('File tersimpan di folder Download. Kirim file itu ke WA Asesor Khansa (ikon 📎 → Dokumen).')}catch(e){manualCopy(false)}});
 $('#btnSent').addEventListener('click',()=>{$('#wipeRow').hidden=false;$('#btnSent').textContent='✅ Terima kasih, tercatat terkirim';toast('Mantap! Kode Anda tetap tersimpan di sini sebagai cadangan.')});
 $('#btnHD').addEventListener('click',phShareHD);
@@ -1143,6 +1149,8 @@ function confetti(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)re
   const P=Array.from({length:140},()=>({x:innerWidth/2,y:innerHeight*0.35,vx:(Math.random()-.5)*14,vy:Math.random()*-13-3,s:Math.random()*7+4,r:Math.random()*6,c:cols[Math.random()*cols.length|0]}));
   let n=0;(function f(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.vy+=.38;p.x+=p.vx;p.y+=p.vy;p.r+=.15;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);x.restore()});if(++n<130)requestAnimationFrame(f);else x.clearRect(0,0,c.width,c.height)})()}
 
+const SOSMED=[['sm_ig','IG'],['sm_tiktok','TikTok'],['sm_fb','FB'],['sm_yt','YouTube'],['sm_li','LinkedIn'],['sm_x','X'],['sm_lain','Lain']];
+function sosmed(a){return SOSMED.filter(([k])=>String(a[k]||'').trim()).map(([k,n])=>n+': '+String(a[k]).trim()).join(' · ')}
 
 /* ══════════ ANALISA ══════════ */
 const F=id=>ALL_FIELDS.find(f=>f.id===id);
@@ -1260,7 +1268,7 @@ function analisa(a){
   // 3.3
   const st=scOf(a,'setia')??0,ul=txt('ulasan').replace(/^["“”']+|["“”']+$/g,''),spes=ul.length>=40;
   add('3.3 Personal Touch',st>=2&&spes?'K':st>=1||spes?'C':'D',
-    `Pujian diingat: “${ul}”${spes?'':' — umum/pendek'}. Dicari khusus: ${a.setia||'—'}. Tiga kata rekan: ${a.tiga_kata||'—'}. Media sosial: ${a.digital||'—'}. Motor listrik: ${a.ev||'—'}.`,
+    `Pujian diingat: “${ul}”${spes?'':' — umum/pendek'}. Dicari khusus: ${a.setia||'—'}. Tiga kata rekan: ${a.tiga_kata||'—'}. Media sosial: ${a.digital||'—'} (${sosmed(a)||'akun tidak ditulis'}). Motor listrik: ${a.ev||'—'}.`,
     st>=2&&spes?'Ada ciri khas yang diingat orang.':'Ciri khas belum menonjol; cocokkan dengan data mystery shopping KLHR.',
     ['Kenapa menurut Anda pelanggan/rekan itu mencari Anda, bukan orang lain?','Apa satu kebiasaan Anda yang tidak dimiliki rekan lain?']);
   return L;
@@ -1298,14 +1306,14 @@ function renderRoom(){const R=$('#room');
   R.innerHTML=`<div class="dash-top"><div><h2>Biodata Peserta KLHR 2026</h2><p>${D.length} dari 51 peserta sudah masuk.</p></div>
     <div class="row"><button class="btn btn-s btn-sm" id="bList" type="button">Daftar pertanyaan & panduan analisa</button><button class="btn btn-s btn-sm" id="bCsv" type="button">Unduh CSV</button><button class="btn btn-s btn-sm" id="bZip" type="button">Unduh semua foto (ZIP)</button><button class="btn btn-danger btn-sm" id="bClr" type="button">Hapus semua</button></div></div>
    ${nCr?`<div class="crisis">⚠ ${nCr} peserta memuat kata kunci krisis. Jalankan Protokol Keselamatan hari ini (hubungi psikolog penanggung jawab). Lihat kartu bertanda merah.</div>`:''}
-   <div class="card import"><label class="lbl" for="imp" style="font-weight:700">Tempel kode hasil peserta</label><span class="hint" style="font-size:13px;color:var(--muted)">Boleh satu kode, banyak kode, atau seluruh isi chat WA. Kode <b style="font-family:var(--f-mono)">KLHR2.</b> (terenkripsi) maupun KLHR1. terbaca otomatis.</span><textarea class="in" id="imp" placeholder="KLHR2.xxxxxxxx…"></textarea><div class="row"><button class="btn btn-p btn-sm" id="bImp" type="button">Masukkan ke dasbor</button></div></div>
+   <div class="card import"><label class="lbl" for="imp" style="font-weight:700">Tempel kode hasil peserta</label><span class="hint" style="font-size:13px;color:var(--muted)">Boleh satu kode, banyak kode, seluruh isi chat WA, atau file kode .txt yang dikirim peserta. Kode <b style="font-family:var(--f-mono)">KLHR2.</b> (terenkripsi) maupun KLHR1. terbaca otomatis.</span><textarea class="in" id="imp" placeholder="KLHR2.xxxxxxxx…"></textarea><div class="row"><button class="btn btn-p btn-sm" id="bImp" type="button">Masukkan ke dasbor</button><label class="btn btn-s btn-sm" style="cursor:pointer">📄 Pilih file kode (.txt), boleh banyak<input type="file" id="impFile" accept=".txt,text/plain" multiple hidden></label></div></div>
    <div class="stats"><div class="stat"><b>${D.length}</b><small>Biodata masuk</small></div><div class="stat"><b>${cnt('H')}</b><small>Relasi: aman</small></div><div class="stat"><b>${cnt('K')}</b><small>Perlu pendalaman</small></div><div class="stat"><b>${cnt('M')}</b><small>Prioritas pendalaman</small></div><div class="stat"><b>${D.filter(e=>motiv(e.a).label==='Lemah').length}</b><small>Motivasi lemah</small></div></div>
    <div class="filters">${['Semua',...KATEGORI].map(k=>`<button type="button" class="chip ${roomFilter===k?'on':''}" data-flt="${k}">${k}</button>`).join('')}<input class="in" id="q" placeholder="Cari nama, dealer, kata kunci…" value="${esc(roomQ)}"></div>
    ${list.length?`<div class="plist">${list.map(e=>{const a=e.a,m=motiv(a),s=support(a),c=crisis(a),kl=kelayakan(a),p=proses(e);
      return `<div class="card pc" tabindex="0" role="button" data-open="${esc(e.id)}"${c.hit?' style="border-color:var(--brand);border-width:2px"':''}><div class="pc-top">${avHTML(a)}<div style="min-width:0"><b>${esc(a.nama||'Tanpa nama')}</b><small>${esc(a.dealer||'')} · ${esc(a.kategori||'')}</small></div></div>
       <div class="flags">${c.hit?'<span class="fl" style="background:var(--brand);color:#fff">⚠ Protokol Keselamatan</span>':''}${gtChip(e.g)}<span class="fl ${m.label==='Kuat'?'g':''}">Motivasi ${m.label} (${m.idx})</span>${kl.length?`<span class="fl">Kelayakan: ${kl.length} catatan</span>`:''}${s.dealer==='Rentan'?'<span class="fl">Dealer rentan</span>':''}${s.keluarga==='Rentan'?'<span class="fl">Keluarga rentan</span>':''}${['Belum berdamai','Belum ingin membahas'].includes(selfAcc(a))?'<span class="fl">SA: '+esc(selfAcc(a))+'</span>':''}${!e.g.valid?'<span class="fl">Soal logika: '+e.g.err+' salah</span>':''}${p.late?'<span class="fl">Lewat tenggat</span>':''}${okFoto(a.foto)?'':a.foto==='nanti'?'<span class="fl">📩 Foto menyusul (WA)</span>':'<span class="fl">Tanpa foto</span>'}</div></div>`}).join('')}</div>`
      :`<div class="card empty"><b>${D.length?'Tidak ada yang cocok':'Belum ada biodata masuk'}</b><span>${D.length?'Ubah filter atau kata kunci.':'Tempel kode hasil peserta di kotak di atas.'}</span></div>`}`;
-  $('#bImp').onclick=importCodes;$('#bCsv').onclick=exportCSV;$('#bZip').onclick=exportZip;$('#bList').onclick=()=>{show('vList');setHeader(true,'Daftar Pertanyaan');renderList()};
+  $('#bImp').onclick=importCodes;$('#impFile').onchange=async e=>{const fs=[...e.target.files];if(!fs.length)return;let t='';for(const f of fs){try{t+='\n'+await f.text()}catch(err){}}$('#imp').value+=t;e.target.value='';importCodes()};$('#bCsv').onclick=exportCSV;$('#bZip').onclick=exportZip;$('#bList').onclick=()=>{show('vList');setHeader(true,'Daftar Pertanyaan');renderList()};
   armDanger($('#bClr'),()=>{saveRoom([]);renderRoom();toast('Semua data dihapus dari dasbor ini')});
   R.querySelectorAll('[data-flt]').forEach(b=>b.onclick=()=>{roomFilter=b.dataset.flt;renderRoom()});
   $('#q').oninput=e=>{roomQ=e.target.value;clearTimeout(window._qt);window._qt=setTimeout(()=>{renderRoom();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)},250)};
@@ -1373,7 +1381,7 @@ function renderDetail(R){const D=roomData();const e=D.find(x=>x.id===roomSel);if
      ${meterRow('2.1 Kartu Kenangan',q(a.kenangan)+'<br><span style="color:var(--muted)">Hal kecil di luar SOP: '+esc(a.hal_kecil||'—')+'</span>')}
      ${meterRow('2.2 Proyektif Rani · kekurangan',q(a.proj_rani)+'<br>Kekurangan: '+esc(a.kekurangan||'—'))}
      ${meterRow('3.2 Inisiatif',q(a.inisiatif))}
-     ${meterRow('3.3 Personal touch · bukti '+bukti33(a),q(a.ulasan)+' · dicari khusus: '+esc(a.setia||'')+' · 3 kata: '+esc(a.tiga_kata||'')+'<br>Digital: '+esc(a.digital||'—')+' · EV: '+esc(a.ev||'—'))}
+     ${meterRow('3.3 Personal touch · bukti '+bukti33(a),q(a.ulasan)+' · dicari khusus: '+esc(a.setia||'')+' · 3 kata: '+esc(a.tiga_kata||'')+'<br>Digital: '+esc(a.digital||'—')+(sosmed(a)?' · '+esc(sosmed(a)):'')+' · EV: '+esc(a.ev||'—'))}
      ${meterRow('3.1 Saat disorot juri',esc(a.sorot||'—')+' · bila lupa langkah: '+esc(a.lupa_langkah||'—')+' · paling khawatir: '+esc(a.khawatir||'—')+'<br><span style="color:var(--muted)">Tegang: '+esc((a.tanda_tegang||[]).join(', ')||'—')+' · penenang: '+esc((a.penenang||[]).join(', ')||'—')+'</span>')}</div></div>
    <div class="probe"><h3>Bahan pendalaman untuk interview</h3><ul>${probes.map(x=>`<li>${x}</li>`).join('')}</ul></div>${secs}`;
   $('#bBack').onclick=()=>{roomView='list';renderRoom()};
